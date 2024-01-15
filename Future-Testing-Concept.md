@@ -19,5 +19,9 @@ Historically, management of the Unified Model (UM) release cycle was Met Office-
 
 ## Top-level Requirements
 
+* Similar level of protection as afforded by the existing UM approach
+* 
 
 ## Top-level Potential Solutions
+
+* 
