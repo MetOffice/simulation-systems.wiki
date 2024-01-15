@@ -19,9 +19,14 @@ Historically, management of the Unified Model (UM) release cycle was Met Office-
 
 ## Top-level Requirements
 
-* Similar level of protection as afforded by the existing UM approach
-* 
+* Overall comparable level of protection as afforded by the existing UM approach
+* Perform compute-intensive regression testing using a cloud platform
+* Perform compute-intensive regression testing using on-premise platforms
+* Continuous Integration testing for low-expense regression testing
+* Capability to synthesise testing results from all platforms for decision-making purposes
 
 ## Top-level Potential Solutions
 
-* 
+* Repository mirrors
+* Self-hosted GitHub runners
+* GitLab CI
