@@ -1,9 +1,8 @@
 This page collects details about potential testing solutions to inform further discussions.
 
 # Repository mirrors
-* GitHub enables forking repositories.
-* Mirror repositories need comply with potential license restrictions.
 * Enable using private repositories and integrating with private on-premise testing systems.
+* Mirror repositories need to comply with potential license restrictions, e.g., around repository access.
 
 # Self-hosted GitHub runners
 * Enable integration with GitHub Actions CI services and avoid having to mirror repositories.
