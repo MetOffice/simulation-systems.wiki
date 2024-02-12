@@ -45,3 +45,21 @@ Many partner sites are interested in running a subset of tests on their own plat
 ## Requirement Details
 * It is not necessary for on-site testing to integrate with GitHub, but integration should be possible if that is desired.
 * Sites need to be able to set up testing according to their site requirements around privacy, security, and regulatory compliance.
+
+
+# Continuous Integration testing for low-expense regression testing
+
+## Rationale
+
+Continuous Integration (CI) methods and tools are essential for a robust and transparent code development process, ensuring high code quality by providing immediate feedback to the developer if their changes work as expected for meeting their targets without breaking the code for other users. Low-expense tests can run frequently and without resulting in long delays in the development workflow. They are also typically fully automated, to make it as easy as possible for developers to run the tests. Platforms like GitHub and Gitlab offer highly flexible and powerful CI integration that facilitates this work.
+
+## Advantages
+* Quick to run and highly automated to ensure that all developers can (and will) run these tests.
+
+## Disadvantages
+* CI platform constraints require tests with higher resource needs to be run separately, which adds complexity to the test setup and increases maintenance efforts.
+
+## Requirement Details
+* CI tests must be available for all developers.
+* The tests must be fully automated to make running them effortless.
+* Test results must be visible to all developers, at least in case of pull requests/merge requests.
