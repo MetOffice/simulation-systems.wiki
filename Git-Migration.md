@@ -1,4 +1,4 @@
-## Simulation Systems Git Migration
+# Simulation Systems Git Migration
 
 This project is aimed to migrate the Met Office simulation systems repositories
 to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
@@ -10,7 +10,7 @@ to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
 > - Optional Write access to the [Met Office GitHub organisation](https://github.com/MetOffice) for push to remote (usually, an admin).
 > - Tools: [`fcm`](https://metomi.github.io/fcm/doc/user_guide/introduction.html), [`git`](https://git-scm.com), [`gitlify`](https://github.com/MetOffice/gitlify), [`jq`](https://jqlang.org), and [`gh`](https://cli.github.com) available on the system.
 
-## Checklist
+# Checklist
 
 1. Test `gitlify` translation tool :white_check_mark:
    - [x] Able to convert only svn trunk to Git.
@@ -72,7 +72,7 @@ to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
    - [x] Update [Simulation Systems Discussion](https://github.com/MetOffice/simulation-systems/discussions/337)
    - [x] Engage in [Simulation Systems Q&A](https://github.com/MetOffice/simulation-systems/discussions/categories/questions-and-answers)
 
-## FAQ
+# FAQ
 
 <details>
 <summary><b>How long it takes to convert svn repo to Git?</b></summary>
