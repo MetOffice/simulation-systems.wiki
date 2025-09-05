@@ -1,4 +1,4 @@
-# Git Migration
+## Simulation Systems Git Migration
 
 This project is aimed to migrate the Met Office simulation systems repositories
 to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
