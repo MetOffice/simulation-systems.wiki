@@ -16,58 +16,66 @@ subgraph ss["Simulation Systems Repositories<br>--"]
 direction TB
 
   subgraph Other[**Other**]
-  direction LR
+  direction TB
     moci@{shape: rounded, label: moci}
     monc@{shape: rounded, label: monc}
+    fab@{shape: rounded, label: fab}
+    scripts@{shape: rounded, label: SymSys_Scripts}
+    simsys@{shape: rounded, label: simulation-systems}
   end
 
   subgraph Common[**Common**]
   direction BT
-    jules-docs@{shape: doc, label: "jules-doc*" } === jules@{shape: rounded, label: jules}    
+    jules-docs@{shape: doc, label: "jules-doc*" } --- jules@{shape: rounded, label: jules}    
     ukca@{shape: rounded, label: ukca}
     casim@{shape: rounded, label: casim}
     socrates@{shape: rounded, label: socrates}
     shumlib@{shape: rounded, label: shumlib}
   end
 
-  subgraph UM[**Unified Model**]
+  subgraph UM[**Unified Model#8482;**]
   direction BT
-    um@{shape: dbl-circ, label: um} === doc@{shape: docs, label: um_doc}
+    um@{shape: rect, label: um} --- doc@{shape: docs, label: um_doc}
     gcom@{shape: rounded, label: gcom}
     aux@{shape: bow-rect, label: um_aux}
     meta@{shape: procs, label: um_meta}
     mule@{shape: rounded, label: mule}
   end
 
-  subgraph Momentum[**Momentum&reg;**]
+  subgraph Momentum[**Momentum#174;**]
   direction BT
-    apps@{shape: dbl-circ, label: lfric_apps}
+    apps@{shape: rect, label: lfric_apps}
     core@{shape: rounded, label: lfric_core}
     rose_picker@{shape: rounded, label: rose_picker}
   end
 end
 %% Style
-style ss font-size:1.3em
-style Momentum fill: #abfaabff
-style Common fill: #d7d6f8ff
-style UM fill: #facdcdff
-style mule fill: #1de01da9
-style shumlib fill: #1de01da9
-style rose_picker fill: #1de01da9
-style apps fill: #1de01da9
-style core fill: #1de01da9
-style casim fill: #1de01da9
-style ukca fill: #1de01da9
-style socrates fill: #1de01da9
-style moci fill: #1de01da9
-style monc fill: #1de01da9
-style um fill: #f7351b9f
-style gcom fill: #f7351b9f
-style aux fill: #f7351b9f
-style meta fill: #f7351b9f
-style doc fill: #f7351b9f
-style jules fill: #cfcf62ff
-style jules-docs fill: #1de01da9
+style ss font-size:1.4em
+style Momentum fill:#abfaabff
+style Common fill:#d7d6f8ff
+style UM fill:#facdcdff
+style mule fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style shumlib fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style rose_picker fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style core fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style apps fill:#1de01da9,color:#000000,text-decoration:none,font-size:1.3em
+style casim fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style ukca fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style socrates fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style moci fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style monc fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style um fill:#f7351b9f,color:#000000,text-decoration:none,font-size:1.3em
+style gcom fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
+style aux fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
+style meta fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
+style doc fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
+style jules fill:#cfcf62ff,color:#555555,text-decoration:none,font-size:1.15em
+style jules-docs fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+
+style fab fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style scripts fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.1em
+style simsys fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.1em
+
 %% Links
 click jules-docs "https://github.com/jules-lsm/jules-lsm.github.io"
 click jules "https://github.com/MetOffice/jules"
@@ -87,11 +95,17 @@ click apps "https://github.com/MetOffice/lfric_apps"
 click core "https://github.com/MetOffice/lfric_core"
 click rose_picker "https://github.com/MetOffice/rose_picker"
 
+click fab "https://github.com/MetOffice/fab"
+click scripts "https://github.com/MetOffice/SimSys_Scripts"
+click simsys "https://github.com/MetOffice/simulation-systems"
+
 %% Dependencies
-Momentum ==> Common
-UM ==> Common
-um ==> gcom & aux & meta & mule
-apps ==> core ==> rose_picker
+%%Momentum ==> Common
+%%UM ==> Common
+um --> gcom & aux & meta & mule
+um ==> Common
+apps ==> Common
+apps --> core --> rose_picker
 ```
 
 Expected visibility by late 2025 - early 2026:
