@@ -61,6 +61,7 @@ to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
    - [ ] Test Simulation System workflows with GitHub.
    - [x] Make sure tags/releases are still functional.
    - [ ] Update Working practices. (_in progress..._)
+   - [ ] Write branch migration guidelines
    - [ ] Allow limited number of developers to test their workflows.
    - [ ] Add/update Templates. (_in progress..._)
 
