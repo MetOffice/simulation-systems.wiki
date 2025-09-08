@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Git Migration](Git-Migration)
+- [Develop Strategy](Develop-Strategy)
 - [Main Status](Main-Status)
 - Future Testing
   - [Concepts](Future-Testing-Concept)
