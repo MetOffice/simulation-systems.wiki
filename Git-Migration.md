@@ -51,19 +51,21 @@ to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
    - [ ] `README.md` (_in progress..._)
    - [ ] `LICENCE` (_in progress..._)
    - [ ] `CONTRIBUTING.md` (CLA) (_in progress..._)
-   - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
+   - [ ] `CODEOWNERS`
    - [ ] Correct Copyright statements, particularly in planned open-source repositories. (_in progress..._)
+     - E.g., (C) Crown copyright, Met Office. All rights reserved.
+   - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
    - [ ] ~~Map SRS to GitHub username, where possible.~~
 
 4. Testbed
-   - [ ] Create additional `main` branches.
+   - [ ] Create additional `main` branches. (_prior to 1st release on GitHub_)
    - [ ] Test Fab (build tool) integration. (_post migration_)
    - [ ] Test Simulation System workflows with GitHub.
    - [x] Make sure tags/releases are still functional.
    - [ ] Update Working practices. (_in progress..._)
    - [ ] Write branch migration guidelines
    - [ ] Allow limited number of developers to test their workflows.
-   - [ ] Add/update Templates. (_in progress..._)
+   - [ ] Add/update Issue/PR Templates. (_in progress..._)
 
 5. During SRS freeze
    - [x] Test `trunk` and `main` are able to merge with different history.
