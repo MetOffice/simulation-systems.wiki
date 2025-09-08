@@ -17,33 +17,33 @@ direction TB
 
   subgraph Other[**Other**]
   direction LR
-    moci@{shape: rect, label: moci}
-    monc@{shape: rect, label: monc}
+    moci@{shape: rounded, label: moci}
+    monc@{shape: rounded, label: monc}
   end
 
   subgraph Common[**Common**]
   direction BT
-    jules-docs@{shape: doc, label: "jules-doc*" } === jules    
-    ukca
-    casim
-    socrates
-    shumlib
+    jules-docs@{shape: doc, label: "jules-doc*" } === jules@{shape: rounded, label: jules}    
+    ukca@{shape: rounded, label: ukca}
+    casim@{shape: rounded, label: casim}
+    socrates@{shape: rounded, label: socrates}
+    shumlib@{shape: rounded, label: shumlib}
   end
 
   subgraph UM[**Unified Model**]
-  direction TB
-    um@{shape: rect, label: um} === doc@{shape: doc, label: um_doc}
-    gcom[gcom]
-    aux@{shape: bow-rect , label: um_aux}
+  direction BT
+    um@{shape: dbl-circ, label: um} === doc@{shape: docs, label: um_doc}
+    gcom@{shape: rounded, label: gcom}
+    aux@{shape: bow-rect, label: um_aux}
     meta@{shape: procs, label: um_meta}
-    mule[mule]
+    mule@{shape: rounded, label: mule}
   end
 
   subgraph Momentum[**Momentum&reg;**]
-  direction TB
-    apps[lfric_apps]
-    core[lfric_core]
-    rose_picker
+  direction BT
+    apps@{shape: dbl-circ, label: lfric_apps}
+    core@{shape: rounded, label: lfric_core}
+    rose_picker@{shape: rounded, label: rose_picker}
   end
 end
 %% Style
