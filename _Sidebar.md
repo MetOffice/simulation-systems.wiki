@@ -1,8 +1,8 @@
-- [Home](Home.md)
-- [Git Migration](Git-Migration.md)
-- [Main Status](Main-Status.md)
+- [Home](Home)
+- [Git Migration](Git-Migration)
+- [Main Status](Main-Status)
 - Future Testing
-  - [Concepts](Future-Testing-Concept.md)
-  - [Requirements](Future-Testing-Requirement-Details.md)
-  - [Potential Solutions](Future-Testing-Potential-Solution-Details.md)
+  - [Concepts](Future-Testing-Concept)
+  - [Requirements](Future-Testing-Requirement-Details)
+  - [Potential Solutions](Future-Testing-Potential-Solution-Details)
 
