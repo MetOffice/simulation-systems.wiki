@@ -70,11 +70,11 @@ style aux fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
 style meta fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
 style doc fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
 style jules fill:#cfcf62ff,color:#555555,text-decoration:none,font-size:1.15em
-style jules-docs fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style jules-docs fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.15em
 
-style fab fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
-style scripts fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.1em
-style simsys fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.1em
+style fab fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.15em
+style scripts fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.1em
+style simsys fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.1em
 
 %% Links
 click jules-docs "https://github.com/jules-lsm/jules-lsm.github.io"
