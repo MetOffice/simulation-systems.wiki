@@ -21,6 +21,7 @@ to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
 2. Create/update GitHub repositories under [MetOffice](https://github.com/MetOffice)
    - [x] `svn:um/main` (@trunk) → [um](https://github.com/MetOffice/um) (@trunk)
    - [x] `svn:um/aux` (@trunk) → [um_aux](https://github.com/MetOffice/um_aux) (@trunk)
+     - [ ] There are some large files in the repository, consider Git-LFS
    - [x] `svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk)
    - [x] `svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk)
      - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
@@ -32,6 +33,7 @@ to Git ecosystem. See MetOffice/simulation-systems/discussions/337 for details.
      - [x] Check licence agreements, if going public. (_JULES in progress..._)
      - [ ] Plan to migrate JULES documentation here (post migration).
    - [x] `svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk)
+   - [x] `svn:socrates/spectral` (@trunk) → [spectral-data](https://github.com/MetOffice/spectral-data) (@trunk)
    - [x] `svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk)
      - [x] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
    - [x] `svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk)
