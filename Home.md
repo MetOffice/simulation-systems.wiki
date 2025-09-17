@@ -102,10 +102,10 @@ click simsys "https://github.com/MetOffice/simulation-systems"
 %% Dependencies
 %%Momentum ==> Common
 %%UM ==> Common
-um --> gcom & aux & meta & mule
-um ==> Common
-apps ==> Common
-apps --> core --> rose_picker
+gcom & aux & meta & mule --> um
+Common ==> um
+Common ==> apps
+rose_picker --> core --> apps
 ```
 
 Expected visibility by late 2025 - early 2026:
