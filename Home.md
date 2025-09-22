@@ -2,9 +2,6 @@
 
 This wiki exists as a collaborative space to discuss ideas in a structured way.
 
-~~Please do NOT use the wiki for documentation, project management etc.~~
-
-
 ```mermaid
 ---
 config:
@@ -29,7 +26,7 @@ direction TB
     jules-docs@{shape: doc, label: "jules-doc*" } --- jules@{shape: rounded, label: jules}    
     ukca@{shape: rounded, label: ukca}
     casim@{shape: rounded, label: casim}
-    socrates@{shape: rounded, label: socrates}
+    socrates-spectral@{shape: lean-r, label: socrates-spectral} --- socrates@{shape: rounded, label: socrates}
     shumlib@{shape: rounded, label: shumlib}
   end
 
@@ -62,6 +59,7 @@ style apps fill:#1de01da9,color:#000000,text-decoration:none,font-size:1.3em
 style casim fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
 style ukca fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
 style socrates fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
+style socrates-spectral fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
 style moci fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
 style monc fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
 style um fill:#f7351b9f,color:#000000,text-decoration:none,font-size:1.3em
@@ -84,6 +82,7 @@ click casim "https://github.com/MetOffice/casim"
 click moci "https://github.com/MetOffice/moci"
 click monc "https://github.com/MetOffice/monc"
 click socrates "https://github.com/MetOffice/socrates"
+click socrates-spectral "https://github.com/MetOffice/socrates-spectral"
 click shumlib "https://github.com/MetOffice/shumlib"
 click um "https://github.com/MetOffice/um"
 click gcom "https://github.com/MetOffice/gcom"
