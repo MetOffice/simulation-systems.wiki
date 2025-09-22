@@ -1,5 +1,3 @@
-# SSD Notes
-
 ## Repo Settings
 
 A record of some (non-sensitive) settings of SSD repositories, to keep consistency across all.
