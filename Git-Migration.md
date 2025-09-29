@@ -37,7 +37,7 @@ and [337](/MetOffice/simulation-systems/discussions/337) for details.
      - [x] Check licence agreements, if going public. (_JULES in progress..._)
      - [ ] Plan to migrate JULES documentation here (post migration).
    - [x] `svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk)
-   - [x] `svn:socrates/spectral` (@trunk) → [spectral-data](https://github.com/MetOffice/socrates-spectral) (@trunk)
+   - [x] `svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk)
    - [x] `svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk)
      - [x] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
    - [x] `svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk)
@@ -59,7 +59,7 @@ and [337](/MetOffice/simulation-systems/discussions/337) for details.
    - [ ] `CONTRIBUTING.md` (CLA) (_in progress..._)
    - [ ] `CODEOWNERS`
    - [ ] Correct Copyright statements, particularly in planned open-source repositories. (_in progress..._)
-     - E.g., (C) Crown copyright, Met Office. All rights reserved.
+     - E.g., (C) Crown copyright, Met Office. All rights reserved. (post migration)
    - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
    - [ ] ~~Map SRS to GitHub username, where possible.~~
 
