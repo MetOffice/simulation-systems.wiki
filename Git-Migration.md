@@ -29,7 +29,7 @@ and [337](/MetOffice/simulation-systems/discussions/337) for details.
    - [x] `svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk)
    - [x] `svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk)
      - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
-     - [ ] Implement GitHub Action to build/deploy docs: test using [texlive docker image](https://hub.docker.com/r/texlive/texlive/tags?name=2018)
+     - [ ] Implement GitHub Action to build/deploy docs: test using [texlive docker image](https://hub.docker.com/r/texlive/texlive/tags?name=2018) (in progress)
    - [x] `svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk)
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
    - [x] `svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk)
@@ -47,7 +47,7 @@ and [337](/MetOffice/simulation-systems/discussions/337) for details.
      - [x] Repository already exists: ask for admin access to the repository.
    - [x] `svn:lfric/GPL-utilities` (@trunk) → [rose_picker](https://github.com/MetOffice/rose_picker) (@trunk)
    - [x] `svn:lfric_apps/main` (@trunk) → [lfric_apps](https://github.com/MetOffice/lfric_apps) (@trunk)
-     - [ ] Propose `lfric_core` as a submodule in this repository? (post migration)
+     - ~~[ ] Propose `lfric_core` as a submodule in this repository? (post migration)~~
    - [x] `svn:monc/main` (@trunk) → [monc](https://github.com/MetOffice/monc) (@trunk)
    - [x] Check `config.json` is correct and up-to-date with MOSRS revisions.
 
