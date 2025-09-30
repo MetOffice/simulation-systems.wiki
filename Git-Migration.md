@@ -39,7 +39,12 @@ and [337](/MetOffice/simulation-systems/discussions/337) for details.
    - [x] `svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk)
    - [x] `svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk)
    - [x] `svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk)
-     - [x] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
+     - [ ] remove sensitive information
+     - [ ] Update README
+     - [ ] GitHub Actions to
+       - [ ] Compile and run Tests
+       - [ ] Generate API documentation
+     - [ ] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
    - [x] `svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk)
    - [x] `svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@trunk)
    - [x] `svn:moci/main` (@trunk) → [moci](https://github.com/MetOffice/moci) (@trunk)
