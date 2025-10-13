@@ -32,7 +32,6 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 2
-- [116](https://github.com/MetOffice/SimSys_Scripts/pull/116) add umdp3_fixer [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
