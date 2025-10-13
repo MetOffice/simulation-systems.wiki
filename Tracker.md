@@ -5,6 +5,9 @@
 ### MetOffice/git_playground
 - [72](https://github.com/MetOffice/git_playground/pull/72) added python script and github workflow for auto assigning pr reviewers [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 
+### MetOffice/simit-spack
+- [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 Number of open PRs: 6
@@ -20,6 +23,13 @@ Number of open PRs: 3
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 - [72](https://github.com/MetOffice/git_playground/pull/72) added python script and github workflow for auto assigning pr reviewers [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 - [71](https://github.com/MetOffice/git_playground/pull/71) Add caller workflow [@Pierre-siddall](https://github.com/Pierre-siddall)
+
+### MetOffice/simit-spack
+Number of open PRs: 4
+- [141](https://github.com/MetOffice/simit-spack/pull/141) Added a Fortitude Lint package to Spack [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
+- [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+- [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
+- [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
 Number of open PRs: 2
