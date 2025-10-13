@@ -3,7 +3,7 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-- [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
+- [72](https://github.com/MetOffice/git_playground/pull/72) added python script and github workflow for auto assigning pr reviewers [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
