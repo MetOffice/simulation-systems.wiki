@@ -7,9 +7,6 @@
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/simulation-systems
-- [467](https://github.com/MetOffice/simulation-systems/pull/467) Sphinx use [@jennyhickson](https://github.com/jennyhickson)
-
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 Number of open PRs: 7
@@ -35,8 +32,4 @@ Number of open PRs: 4
 ### MetOffice/SimSys_Scripts
 Number of open PRs: 1
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/simulation-systems
-Number of open PRs: 1
-- [467](https://github.com/MetOffice/simulation-systems/pull/467) Sphinx use [@jennyhickson](https://github.com/jennyhickson)
 
