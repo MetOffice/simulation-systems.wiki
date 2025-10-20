@@ -38,6 +38,7 @@ Number of open PRs: 1
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 1
+Number of open PRs: 2
+- [473](https://github.com/MetOffice/simulation-systems/pull/473) switch parent and child [@jennyhickson](https://github.com/jennyhickson)
 - [470](https://github.com/MetOffice/simulation-systems/pull/470) Misc updates [@jennyhickson](https://github.com/jennyhickson)
 
