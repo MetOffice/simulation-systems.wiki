@@ -5,6 +5,9 @@
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/git_playground
+- [86](https://github.com/MetOffice/git_playground/pull/86) Add CLA Assistant workflow configuration [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -20,7 +23,8 @@ Number of open PRs: 7
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 1
+Number of open PRs: 2
+- [86](https://github.com/MetOffice/git_playground/pull/86) Add CLA Assistant workflow configuration [@yaswant](https://github.com/yaswant)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
