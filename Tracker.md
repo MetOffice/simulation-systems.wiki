@@ -35,3 +35,7 @@ Number of open PRs: 2
 - [122](https://github.com/MetOffice/SimSys_Scripts/pull/122) GitHub extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/simulation-systems
+Number of open PRs: 1
+- [475](https://github.com/MetOffice/simulation-systems/pull/475) Update the team descriptions [@jennyhickson](https://github.com/jennyhickson)
+
