@@ -5,9 +5,6 @@
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/git_playground
-- [86](https://github.com/MetOffice/git_playground/pull/86) Add CLA Assistant workflow configuration [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -23,8 +20,7 @@ Number of open PRs: 7
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 2
-- [86](https://github.com/MetOffice/git_playground/pull/86) Add CLA Assistant workflow configuration [@yaswant](https://github.com/yaswant)
+Number of open PRs: 1
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
@@ -35,7 +31,10 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 2
-- [122](https://github.com/MetOffice/SimSys_Scripts/pull/122) GitHub extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/simulation-systems
+Number of open PRs: 1
+- [476](https://github.com/MetOffice/simulation-systems/pull/476) UMDP guidance [@jennyhickson](https://github.com/jennyhickson)
 
