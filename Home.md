@@ -107,5 +107,5 @@ Common ==> apps
 rose_picker --> core --> apps
 ```
 
-Expected visibility by late 2025 - early 2026:
+Expected release by late 2025 - early 2026:
 $\textsf{\color{#1de01d}public (Open Source) \color{#f7351b}internal (Closed Source) \color{#cfcf62}public (TBC)}$
