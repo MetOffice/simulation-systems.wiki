@@ -2,7 +2,6 @@
 ### MetOffice/fab
 - [516](https://github.com/MetOffice/fab/pull/516) #515 Added optional ignore_dependencies parameter to analyse_step. [@hiker](https://github.com/hiker)
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
-- [499](https://github.com/MetOffice/fab/pull/499) Update project description [@MatthewHambley](https://github.com/MatthewHambley)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simit-spack
@@ -10,11 +9,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-Number of open PRs: 8
+Number of open PRs: 6
 - [516](https://github.com/MetOffice/fab/pull/516) #515 Added optional ignore_dependencies parameter to analyse_step. [@hiker](https://github.com/hiker)
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
-- [507](https://github.com/MetOffice/fab/pull/507) Keep up to date with versions changes in C.I. [@MatthewHambley](https://github.com/MatthewHambley)
-- [499](https://github.com/MetOffice/fab/pull/499) Update project description [@MatthewHambley](https://github.com/MatthewHambley)
 - [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [486](https://github.com/MetOffice/fab/pull/486) Replace RuntimeErrors with custom exceptions [@t00sa](https://github.com/t00sa)
