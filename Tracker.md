@@ -1,7 +1,6 @@
 ## PRs need reviewer assignment
 ### MetOffice/fab
 - [516](https://github.com/MetOffice/fab/pull/516) #515 Added optional ignore_dependencies parameter to analyse_step. [@hiker](https://github.com/hiker)
-- [514](https://github.com/MetOffice/fab/pull/514) #512 Fix Cray ftn version number if there are no spaces. [@hiker](https://github.com/hiker)
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [499](https://github.com/MetOffice/fab/pull/499) Update project description [@MatthewHambley](https://github.com/MatthewHambley)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
@@ -11,9 +10,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-Number of open PRs: 9
+Number of open PRs: 8
 - [516](https://github.com/MetOffice/fab/pull/516) #515 Added optional ignore_dependencies parameter to analyse_step. [@hiker](https://github.com/hiker)
-- [514](https://github.com/MetOffice/fab/pull/514) #512 Fix Cray ftn version number if there are no spaces. [@hiker](https://github.com/hiker)
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [507](https://github.com/MetOffice/fab/pull/507) Keep up to date with versions changes in C.I. [@MatthewHambley](https://github.com/MatthewHambley)
 - [499](https://github.com/MetOffice/fab/pull/499) Update project description [@MatthewHambley](https://github.com/MatthewHambley)
@@ -41,4 +39,8 @@ Number of open PRs: 4
 Number of open PRs: 2
 - [122](https://github.com/MetOffice/SimSys_Scripts/pull/122) GitHub extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/simulation-systems
+Number of open PRs: 1
+- [480](https://github.com/MetOffice/simulation-systems/pull/480) trac and ticket keyword blat [@james-bruten-mo](https://github.com/james-bruten-mo)
 
