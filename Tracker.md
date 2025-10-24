@@ -4,6 +4,9 @@
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/ngmo-environments
+- [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -25,6 +28,10 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [162](https://github.com/MetOffice/lfric_core/pull/162) Remove date from all copyright statements [@stevemullerworth](https://github.com/stevemullerworth)
 
+### MetOffice/ngmo-environments
+Number of open PRs: 1
+- [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
+
 ### MetOffice/simit-spack
 Number of open PRs: 4
 - [141](https://github.com/MetOffice/simit-spack/pull/141) Added a Fortitude Lint package to Spack [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
@@ -38,6 +45,7 @@ Number of open PRs: 2
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 1
+Number of open PRs: 2
+- [482](https://github.com/MetOffice/simulation-systems/pull/482) GitHub and Trunk [@jennyhickson](https://github.com/jennyhickson)
 - [480](https://github.com/MetOffice/simulation-systems/pull/480) trac and ticket keyword blat [@james-bruten-mo](https://github.com/james-bruten-mo)
 
