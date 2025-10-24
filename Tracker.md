@@ -24,10 +24,6 @@ Number of open PRs: 6
 Number of open PRs: 1
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
-### MetOffice/lfric_core
-Number of open PRs: 1
-- [162](https://github.com/MetOffice/lfric_core/pull/162) Remove date from all copyright statements [@stevemullerworth](https://github.com/stevemullerworth)
-
 ### MetOffice/ngmo-environments
 Number of open PRs: 1
 - [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
