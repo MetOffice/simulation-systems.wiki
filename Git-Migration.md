@@ -150,3 +150,20 @@ would stull exist if the branch is deleted. Ref: https://github.com/orgs/communi
 Please refer to the timeline in [Simulation Systems Discussion](https://github.com/MetOffice/simulation-systems/discussions/337).
 We will announce the opportunity to participate during the later part of migration testbed.
 </details>
+
+Before Migration:
+|:---|:---:|:---:|:---:|:---:|:---:|
+| |
+| README.md 
+| LICENCE 
+| CONTRIBUTING 
+| CODEOWNERS 
+|  CI Checks (basic) 
+| Setup Stable & Main 
+| Test suite changes 
+| Check Repo Settings | PR & Issue templates |
+|:---|:---:|:---:|:---:|:---:|:---:|
+
+
+After Migration:
+| | Correct Copyright statements | CI Checks (if more) |
