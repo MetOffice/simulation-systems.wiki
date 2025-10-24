@@ -52,7 +52,7 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
      - [x] Repository already exists: ask for admin access to the repository.
    - [x] `svn:lfric/GPL-utilities` (@trunk) → [rose_picker](https://github.com/MetOffice/rose_picker) (@trunk)
    - [x] `svn:lfric_apps/main` (@trunk) → [lfric_apps](https://github.com/MetOffice/lfric_apps) (@trunk)
-     - ~~[ ] Propose `lfric_core` as a submodule in this repository? (post migration)~~
+     - [ ] ~~ Propose `lfric_core` as a submodule in this repository? (post migration)~~
    - [x] `svn:monc/main` (@trunk) → [monc](https://github.com/MetOffice/monc) (@trunk)
    - [x] Check `config.json` is correct and up-to-date with MOSRS revisions.
 
