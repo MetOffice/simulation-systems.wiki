@@ -44,8 +44,3 @@ Number of open PRs: 2
 - [122](https://github.com/MetOffice/SimSys_Scripts/pull/122) GitHub extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/simulation-systems
-Number of open PRs: 2
-- [482](https://github.com/MetOffice/simulation-systems/pull/482) GitHub and Trunk [@jennyhickson](https://github.com/jennyhickson)
-- [480](https://github.com/MetOffice/simulation-systems/pull/480) trac and ticket keyword blat [@james-bruten-mo](https://github.com/james-bruten-mo)
-
