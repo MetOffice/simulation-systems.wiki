@@ -29,7 +29,7 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] `svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk)
    - [x] `svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk)
      - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
-     - [ ] Implement GitHub Action to build/deploy docs: test using [texlive docker image](https://hub.docker.com/r/texlive/texlive/tags?name=2018) (in progress)
+     - [x] Implement GitHub Action to build/deploy docs: [in progress](/yaswant/um_doc/pull/1) 
    - [x] `svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk)
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
    - [x] `svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk)
@@ -39,11 +39,11 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] `svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk)
    - [x] `svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk)
    - [x] `svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk)
-     - [ ] remove sensitive information
+     - [x] remove sensitive information
      - [ ] Update README
-     - [ ] GitHub Actions to
-       - [ ] Compile and run Tests
-       - [ ] Generate API documentation
+     - [x] GitHub Actions to
+       - [x] Compile and run Tests
+       - [x] Generate API documentation
      - [ ] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
    - [x] `svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk)
    - [x] `svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@trunk)
