@@ -4,7 +4,7 @@ Tickbox: &#x2611;
 
 | Task | apps | core | rose_picker | um | um_doc | um_meta | um_aux | gcom | jules | socrates | casim | ukca | socrates_spectral | moci | casim | 
 |:-----|:----:|:----:|:-----------:|:---:|:-----:|:-------:|:------:|:----:|:-----:|:--------:|:-----:|:----:|:-----------------:|:----:|:-----:|
-| Consistent labels* | &#x2611 | &#x2611 | | &#x2611 | | | | | &#x2611 | &#x2611 | &#x2611 | &#x2611 | | | &#x2611
+| Consistent labels* | &#x2611; | &#x2611; | | &#x2611; | | | | | &#x2611; | &#x2611; | &#x2611; | &#x2611; | | | &#x2611;
 | README.md | | | | | | | | | | | | | | | 
 | .gitignore | | | | | | | | | | | | | | | 
 | LICENCE | | | | | | | | | | | | | | | 
