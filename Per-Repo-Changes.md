@@ -4,6 +4,7 @@ Tickbox: &#x2611;
 
 | Task | apps | core | rose_picker | um | um_doc | um_meta | um_aux | gcom | jules | socrates | casim | ukca | socrates_spectral | moci | monc | 
 |:-----|:----:|:----:|:-----------:|:---:|:-----:|:-------:|:------:|:----:|:-----:|:--------:|:-----:|:----:|:-----------------:|:----:|:----:|
+| Consistent labels* | | | | | | | | | | | | | | |
 | README.md | | | | | | | | | | | | | | | 
 | .gitignore | | | | | | | | | | | | | | | 
 | LICENCE | | | | | | | | | | | | | | | 
@@ -27,3 +28,5 @@ Tickbox: &#x2611;
 | Correct Copyright statements | | | | | | | | | | | | | | | 
 | CI Checks (if more) | | | | | | | | | | | | | | | 
 | Wiki page migration | | | | | | | | | | | | | | | 
+
+* See https://github.com/MetOffice/simulation-systems/wiki/SSD-Notes#repo-settings for list of labels and colours
