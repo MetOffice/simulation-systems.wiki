@@ -28,6 +28,10 @@ Number of open PRs: 2
 - [88](https://github.com/MetOffice/git_playground/pull/88) trac wiki to markdown converter [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
+### MetOffice/lfric_apps
+Number of open PRs: 1
+- [21](https://github.com/MetOffice/lfric_apps/pull/21) add local build instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/ngmo-environments
 Number of open PRs: 1
 - [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
