@@ -49,6 +49,7 @@ Number of open PRs: 2
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 1
+Number of open PRs: 2
+- [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 - [484](https://github.com/MetOffice/simulation-systems/pull/484) Keyword flush2 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
