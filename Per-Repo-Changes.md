@@ -3,8 +3,6 @@
 Tickbox: &#x2611;
 Cross: ❌  (when not required)
 
-AGFIUGSUIFAUISGFIUGUI ADD CROSSES
-
 | Task | [apps](https://github.com/MetOffice/lfric_apps) | [core](https://github.com/MetOffice/lfric_core) | [rose_picker](https://github.com/MetOffice/rose_picker) | [um](https://github.com/MetOffice/um) | [um_doc](https://github.com/MetOffice/um_doc) | [um_meta](https://github.com/MetOffice/um_meta) | [um_aux](https://github.com/MetOffice/um_aux) | [gcom](https://github.com/MetOffice/gcom) | [jules](https://github.com/MetOffice/jules) | [socrates](https://github.com/MetOffice/socrates) | [casim](https://github.com/MetOffice/casim) | [ukca](https://github.com/MetOffice/ukca) | [socrates_spectral](https://github.com/MetOffice/socrates-spectral) | [moci](https://github.com/MetOffice/moci) | [casim](https://github.com/MetOffice/casim) | 
 |:-----|:----:|:----:|:-----------:|:---:|:-----:|:-------:|:------:|:----:|:-----:|:--------:|:-----:|:----:|:-----------------:|:----:|:-----:|
 | Consistent labels* | &#x2611; | &#x2611; | ❌ | &#x2611; | ❌ | ❌ | ❌ | ❌ | &#x2611; | &#x2611; | &#x2611; | &#x2611; | ❌ | ❌ | &#x2611;
