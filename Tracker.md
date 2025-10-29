@@ -12,6 +12,9 @@
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/simulation-systems
+- [487](https://github.com/MetOffice/simulation-systems/pull/487) update most references to trac wiki [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 Number of open PRs: 6
@@ -29,7 +32,7 @@ Number of open PRs: 2
 
 ### MetOffice/lfric_apps
 Number of open PRs: 1
-- [21](https://github.com/MetOffice/lfric_apps/pull/21) add local build instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/ngmo-environments
 Number of open PRs: 1
@@ -48,9 +51,8 @@ Number of open PRs: 2
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 4
+Number of open PRs: 3
 - [488](https://github.com/MetOffice/simulation-systems/pull/488) Formatting fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [487](https://github.com/MetOffice/simulation-systems/pull/487) update most references to trac wiki [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
-- [484](https://github.com/MetOffice/simulation-systems/pull/484) Keyword flush2 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
