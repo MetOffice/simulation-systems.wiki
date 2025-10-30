@@ -7,22 +7,22 @@ Cross: ❌  (when not required)
 
 | Task | [apps](https://github.com/MetOffice/lfric_apps) | [core](https://github.com/MetOffice/lfric_core) | [rose_picker](https://github.com/MetOffice/rose_picker) | [um](https://github.com/MetOffice/um) | [um_doc](https://github.com/MetOffice/um_doc) | [um_meta](https://github.com/MetOffice/um_meta) | [um_aux](https://github.com/MetOffice/um_aux) | [gcom](https://github.com/MetOffice/gcom) | [jules](https://github.com/MetOffice/jules) | [socrates](https://github.com/MetOffice/socrates) | [casim](https://github.com/MetOffice/casim) | [ukca](https://github.com/MetOffice/ukca) | [socrates_spectral](https://github.com/MetOffice/socrates-spectral) | [moci](https://github.com/MetOffice/moci)
 |:-----|:----:|:----:|:-----------:|:---:|:-----:|:-------:|:------:|:----:|:-----:|:--------:|:-----:|:----:|:-----------------:|:----:|
-| Consistent labels* | &#x2611; | &#x2611; | ❌ | &#x2611; | ❌ | ❌ | ❌ | ❌ | &#x2611; | &#x2611; | &#x2611; | &#x2611; | ❌ | ❌
+| Consistent labels* | &#x2611; | &#x2611; | ❌ | &#x2611; | ❌ | ❌ | ❌ | ❌ | &#x2611; | &#x2611; | &#x2611; | &#x2611; | ❌ | ❌ |
 | Tag FCM trunks with `git_migration` | | | | | | | | | &#x2611; | | | &#x2611; | | |
-| Setup Stable & Main | | | | | | | | | | | | | |
-| Check Repo Settings | | | | | | | | | | | | | |
-| Test suite changes | | | | | | | | | | | | | |
-| README.md | | | | | | | | | | | | | |
-| .gitignore | | | | | | | | | | | | | |
-| LICENCE | | | | | | | | | | | | | |
-| CONTRIBUTING | | | | | | | | | | | | | |
-| CODEOWNERS | | | | | ❌ | ❌ | ❌ | | | | | | |
-| PR & Issue templates | | | | | | | | | | | | | |
-|  CI Checks (basic) | | | | | | | | | | | | | |
-|  CI assignee & reviewers | | | | | | | | | | | | | |
-| Documentation builds | | | | | | | | | | | | | |
-| Essential Wikis | | | | | | | | | | | | | |
-| Release | | | | | | | | | | | | | |
+| Setup Stable & Main | | | | | | | | | | | | | | |
+| Check Repo Settings | | | | | | | | | | | | | | |
+| Test suite changes | | | | | | | | | | | | | | |
+| README.md | | | | | | | | | | | | | | |
+| .gitignore | | | | | | | | | | | | | | |
+| LICENCE | | | | | | | | | | | | | | |
+| CONTRIBUTING | | | | | | | | | | | | | | |
+| CODEOWNERS | | | | | ❌ | ❌ | ❌ | | | | | | | |
+| PR & Issue templates | | | | | | | | | | | | | | |
+|  CI Checks (basic) | | | | | | | | | | | | | | |
+|  CI assignee & reviewers | | | | | | | | | | | | | | |
+| Documentation builds | | | | | | | | | | | | | | |
+| Essential Wikis | | | | | | | | | | | | | | |
+| Release | | | | | | | | | | | | | | |
 
 
 
