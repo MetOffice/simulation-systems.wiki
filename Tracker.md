@@ -3,17 +3,11 @@
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/git_playground
-- [88](https://github.com/MetOffice/git_playground/pull/88) trac wiki to markdown converter [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/ngmo-environments
 - [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/simulation-systems
-- [487](https://github.com/MetOffice/simulation-systems/pull/487) update most references to trac wiki [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -26,8 +20,7 @@ Number of open PRs: 6
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 2
-- [88](https://github.com/MetOffice/git_playground/pull/88) trac wiki to markdown converter [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_apps
@@ -51,8 +44,7 @@ Number of open PRs: 2
 - [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 3
+Number of open PRs: 2
 - [488](https://github.com/MetOffice/simulation-systems/pull/488) Formatting fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [487](https://github.com/MetOffice/simulation-systems/pull/487) update most references to trac wiki [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
