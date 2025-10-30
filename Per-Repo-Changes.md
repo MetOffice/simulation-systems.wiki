@@ -9,17 +9,17 @@ Cross: ❌  (when not required)
 |:-----|:----:|:----:|:-----------:|:---:|:-----:|:-------:|:------:|:----:|:-----:|:--------:|:-----:|:----:|:-----------------:|:----:|
 | Consistent labels* | &#x2611; | &#x2611; | ❌ | &#x2611; | ❌ | ❌ | ❌ | ❌ | &#x2611; | &#x2611; | &#x2611; | &#x2611; | ❌ | ❌
 | Tag FCM trunks with `git_migration` | | | | | | | | | | | | | |
+| Setup Stable & Main | | | | | | | | | | | | | |
+| Check Repo Settings | | | | | | | | | | | | | |
+| Test suite changes | | | | | | | | | | | | | |
 | README.md | | | | | | | | | | | | | |
 | .gitignore | | | | | | | | | | | | | |
 | LICENCE | | | | | | | | | | | | | |
 | CONTRIBUTING | | | | | | | | | | | | | |
 | CODEOWNERS | | | | | ❌ | ❌ | ❌ | | | | | | |
+| PR & Issue templates | | | | | | | | | | | | | |
 |  CI Checks (basic) | | | | | | | | | | | | | |
 |  CI assignee & reviewers | | | | | | | | | | | | | |
-| Setup Stable & Main | | | | | | | | | | | | | |
-| Test suite changes | | | | | | | | | | | | | |
-| Check Repo Settings | | | | | | | | | | | | | |
-| PR & Issue templates | | | | | | | | | | | | | |
 | Documentation builds | | | | | | | | | | | | | |
 | Essential Wikis | | | | | | | | | | | | | |
 | Release | | | | | | | | | | | | | |
