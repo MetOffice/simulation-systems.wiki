@@ -24,28 +24,28 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
 
 2. Create/update GitHub repositories under [MetOffice](https://github.com/MetOffice)
    - [x] `svn:um/main` (@trunk) → [um](https://github.com/MetOffice/um) (@trunk)
-   - [x] `svn:um/aux` (@trunk) → [um_aux](https://github.com/MetOffice/um_aux) (@trunk)
+   - [x] :snowflake:`svn:um/aux` (@trunk) → [um_aux](https://github.com/MetOffice/um_aux) (@trunk) :ballot_box_with_check:
      - [ ] There are some large files in the repository, consider Git-LFS
-   - [x] `svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk)
+   - [x] :snowflake:`svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk) :ballot_box_with_check:
    - [x] `svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk)
      - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
      - [x] Implement GitHub Action to build/deploy docs: [in progress](/yaswant/um_doc/pull/1) 
-   - [x] `svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk)
+   - [x] :snowflake:`svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk) :ballot_box_with_check:
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
-   - [x] `svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk)
-   - [x] `svn:jules/main` (@trunk) → [jules](https://github.com/MetOffice/jules) (@trunk)
+   - [x] :snowflake:`svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:jules/main` (@trunk) → [jules](https://github.com/MetOffice/jules) (@trunk) :ballot_box_with_check:
      - [x] Check licence agreements, if going public. (_JULES in progress..._)
      - [ ] Plan to migrate JULES documentation here (post migration).
    - [x] `svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk)
    - [x] `svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk)
-   - [x] `svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk)
+   - [x] :snowflake:`svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk) :ballot_box_with_check:
      - [x] remove sensitive information
      - [ ] Update README
      - [x] GitHub Actions to
        - [x] Compile and run Tests
        - [x] Generate API documentation
      - [ ] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
-   - [x] `svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk)
+   - [x] :snowflake:`svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk) :ballot_box_with_check:
    - [x] `svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@trunk)
    - [x] `svn:moci/main` (@trunk) → [moci](https://github.com/MetOffice/moci) (@trunk)
    - [x] `svn:lfric/LFRic` (@trunk) → [lfric_core](https://github.com/MetOffice/lfric_core) (@trunk)
