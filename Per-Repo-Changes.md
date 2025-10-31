@@ -12,7 +12,7 @@ Cross: ❌  (when not required)
 | Setup Stable & Main | | | | | | &#x2611; | &#x2611; | | &#x2611; | ❌ | | | &#x2611; | | |
 | Check Repo Settings | | | | | | &#x2611; | &#x2611;| | &#x2611; |  &#x2611; | | | &#x2611; | | |
 | Ensure Correct Code Reviewers Present | | | | | | &#x2611; | &#x2611; | | &#x2611; | ❌ | | | &#x2611; | | |
-| Test suite changes | | | | | | | | | | | | | | | |
+| Test suite changes | | | ❌ | | ❌ | ❌ | ❌ | | | ❌ | ❌ | ❌ | | ❌ | ❌ |
 | README.md | | | | | | | | | | | | | | | |
 | .gitignore | | | | | | | | | | | | | | | |
 | LICENCE | | | | | | | | | | | | | | | |
