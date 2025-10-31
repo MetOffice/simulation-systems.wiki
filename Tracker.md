@@ -24,6 +24,10 @@ Number of open PRs: 2
 - [89](https://github.com/MetOffice/git_playground/pull/89) Add CLA agreement workflows for contributor management [@yaswant](https://github.com/yaswant)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
+### MetOffice/jules
+Number of open PRs: 1
+- [1](https://github.com/MetOffice/jules/pull/1) Jules rose-stem changes for github [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/lfric_apps
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
@@ -48,4 +52,8 @@ Number of open PRs: 2
 Number of open PRs: 2
 - [488](https://github.com/MetOffice/simulation-systems/pull/488) Formatting fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
+
+### MetOffice/ukca
+Number of open PRs: 1
+- [1](https://github.com/MetOffice/ukca/pull/1) UKCA test suite port to git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
