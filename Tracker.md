@@ -1,6 +1,5 @@
 ## PRs need reviewer assignment
 ### MetOffice/fab
-- [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/ngmo-environments
@@ -32,6 +31,10 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
+### MetOffice/mule
+Number of open PRs: 1
+- [10](https://github.com/MetOffice/mule/pull/10) add 3.14 to unit testing [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/ngmo-environments
 Number of open PRs: 1
 - [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
@@ -44,9 +47,8 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 2
+Number of open PRs: 1
 - [124](https://github.com/MetOffice/SimSys_Scripts/pull/124) Minor test suite modifications [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [115](https://github.com/MetOffice/SimSys_Scripts/pull/115) Make nightly infrastructure git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 Number of open PRs: 2
