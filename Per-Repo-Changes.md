@@ -33,5 +33,6 @@ Cross: ❌  (when not required)
 | Correct Copyright statements | | | | | | | | | | | | | |
 | CI Checks (if more) | | | | | | | | | | | | | |
 | Wiki page migration | | | | | | | | | | | | | |
+| Onboard collaborators | | | | | | | | | | | | | |
 
 * See [SSD-Notes](wiki/SSD-Notes#repo-settings) for list of labels and colours
