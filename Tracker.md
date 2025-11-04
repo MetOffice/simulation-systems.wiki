@@ -22,8 +22,7 @@ Number of open PRs: 6
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 2
-- [89](https://github.com/MetOffice/git_playground/pull/89) Add CLA agreement workflows for contributor management [@yaswant](https://github.com/yaswant)
+Number of open PRs: 1
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
