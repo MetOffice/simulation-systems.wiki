@@ -2,6 +2,10 @@
 ### MetOffice/fab
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/git_playground
+- [91](https://github.com/MetOffice/git_playground/pull/91) Add james-bruten-mo to CONTRIBUTORS (CLA signed) [@app/github-actions](https://github.com/app/github-actions)
+- [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/ngmo-environments
 - [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
 
@@ -22,7 +26,9 @@ Number of open PRs: 6
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 1
+Number of open PRs: 3
+- [91](https://github.com/MetOffice/git_playground/pull/91) Add james-bruten-mo to CONTRIBUTORS (CLA signed) [@app/github-actions](https://github.com/app/github-actions)
+- [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
