@@ -34,4 +34,4 @@ Cross: ❌  (when not required)
 | CI Checks (if more) | | | | | | | | | | | | | |
 | Wiki page migration | | | | | | | | | | | | | |
 
-* See https://github.com/MetOffice/simulation-systems/wiki/SSD-Notes#repo-settings for list of labels and colours
+* See [SSD-Notes](wiki/SSD-Notes#repo-settings) for list of labels and colours
