@@ -5,9 +5,6 @@
 ### MetOffice/git_playground
 - [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/ngmo-environments
-- [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
-
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -16,8 +13,7 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-Number of open PRs: 6
-- [516](https://github.com/MetOffice/fab/pull/516) #515 Added optional ignore_dependencies parameter to analyse_step. [@hiker](https://github.com/hiker)
+Number of open PRs: 5
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
@@ -36,10 +32,6 @@ Number of open PRs: 1
 ### MetOffice/lfric_apps
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
-
-### MetOffice/ngmo-environments
-Number of open PRs: 1
-- [37](https://github.com/MetOffice/ngmo-environments/pull/37) Delete ants recipe [@ScottWales](https://github.com/ScottWales)
 
 ### MetOffice/simit-spack
 Number of open PRs: 4
