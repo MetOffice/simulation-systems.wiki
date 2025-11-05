@@ -49,7 +49,8 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 1
+Number of open PRs: 2
+- [127](https://github.com/MetOffice/SimSys_Scripts/pull/127) Fix some issues in nightly script [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [124](https://github.com/MetOffice/SimSys_Scripts/pull/124) Minor test suite modifications [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
