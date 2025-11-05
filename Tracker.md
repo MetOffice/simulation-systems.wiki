@@ -9,6 +9,7 @@
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/ukca
+- [3](https://github.com/MetOffice/ukca/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
@@ -21,7 +22,8 @@ Number of open PRs: 5
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 2
+Number of open PRs: 3
+- [92](https://github.com/MetOffice/git_playground/pull/92) refactor cla [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
@@ -46,11 +48,11 @@ Number of open PRs: 2
 - [124](https://github.com/MetOffice/SimSys_Scripts/pull/124) Minor test suite modifications [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 2
-- [488](https://github.com/MetOffice/simulation-systems/pull/488) Formatting fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
-Number of open PRs: 1
+Number of open PRs: 2
+- [3](https://github.com/MetOffice/ukca/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
