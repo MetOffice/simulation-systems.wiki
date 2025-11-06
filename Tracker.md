@@ -8,6 +8,9 @@
 ### MetOffice/jules
 - [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/ngmo-environments
+- [41](https://github.com/MetOffice/ngmo-environments/pull/41) Update NCI ifx version [@ScottWales](https://github.com/ScottWales)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
