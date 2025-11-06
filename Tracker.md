@@ -3,6 +3,7 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
+- [93](https://github.com/MetOffice/git_playground/pull/93) test change [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
@@ -32,7 +33,7 @@ Number of open PRs: 5
 
 ### MetOffice/git_playground
 Number of open PRs: 3
-- [92](https://github.com/MetOffice/git_playground/pull/92) refactor cla [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [93](https://github.com/MetOffice/git_playground/pull/93) test change [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
@@ -55,10 +56,6 @@ Number of open PRs: 4
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 - [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-
-### MetOffice/SimSys_Scripts
-Number of open PRs: 1
-- [124](https://github.com/MetOffice/SimSys_Scripts/pull/124) Minor test suite modifications [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 Number of open PRs: 1
