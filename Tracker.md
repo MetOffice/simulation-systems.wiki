@@ -42,6 +42,10 @@ Number of open PRs: 2
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
+### MetOffice/ngmo-environments
+Number of open PRs: 1
+- [41](https://github.com/MetOffice/ngmo-environments/pull/41) Update NCI ifx version [@ScottWales](https://github.com/ScottWales)
+
 ### MetOffice/simit-spack
 Number of open PRs: 4
 - [141](https://github.com/MetOffice/simit-spack/pull/141) Added a Fortitude Lint package to Spack [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
