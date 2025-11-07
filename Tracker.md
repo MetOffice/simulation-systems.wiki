@@ -50,6 +50,10 @@ Number of open PRs: 4
 - [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
+### MetOffice/SimSys_Scripts
+Number of open PRs: 1
+- [128](https://github.com/MetOffice/SimSys_Scripts/pull/128) suite_data fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simulation-systems
 Number of open PRs: 1
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
