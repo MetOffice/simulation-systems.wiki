@@ -12,6 +12,9 @@
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/SimSys_Scripts
+- [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/socrates
 - [1](https://github.com/MetOffice/socrates/pull/1) Setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
@@ -51,7 +54,8 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 1
+Number of open PRs: 2
+- [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [128](https://github.com/MetOffice/SimSys_Scripts/pull/128) suite_data fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
