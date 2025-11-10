@@ -3,25 +3,16 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
+- [97](https://github.com/MetOffice/git_playground/pull/97) Test reusable cla [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
-
-### MetOffice/jules
-- [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/SimSys_Scripts
-- [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/simulation-systems
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
-- [1](https://github.com/MetOffice/socrates/pull/1) Setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/ukca
-- [3](https://github.com/MetOffice/ukca/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
@@ -34,13 +25,13 @@ Number of open PRs: 5
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 2
+Number of open PRs: 3
+- [97](https://github.com/MetOffice/git_playground/pull/97) Test reusable cla [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-Number of open PRs: 2
-- [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [1](https://github.com/MetOffice/jules/pull/1) Jules rose-stem changes for github [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
@@ -62,12 +53,7 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
-Number of open PRs: 1
-- [1](https://github.com/MetOffice/socrates/pull/1) Setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/ukca
-Number of open PRs: 2
-- [3](https://github.com/MetOffice/ukca/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
