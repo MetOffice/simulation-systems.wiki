@@ -3,7 +3,7 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-- [97](https://github.com/MetOffice/git_playground/pull/97) Test reusable cla [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [98](https://github.com/MetOffice/git_playground/pull/98) Reusable cla [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
@@ -26,7 +26,7 @@ Number of open PRs: 5
 
 ### MetOffice/git_playground
 Number of open PRs: 3
-- [97](https://github.com/MetOffice/git_playground/pull/97) Test reusable cla [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [98](https://github.com/MetOffice/git_playground/pull/98) Reusable cla [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
@@ -56,4 +56,8 @@ Number of open PRs: 1
 ### MetOffice/ukca
 Number of open PRs: 1
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/um
+Number of open PRs: 1
+- [4](https://github.com/MetOffice/um/pull/4) changes in admin directory for git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
