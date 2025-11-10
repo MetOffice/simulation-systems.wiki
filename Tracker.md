@@ -3,8 +3,7 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-- [95](https://github.com/MetOffice/git_playground/pull/95) trigger change [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
 - [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -32,10 +31,8 @@ Number of open PRs: 5
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-Number of open PRs: 4
+Number of open PRs: 2
 - [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
-- [95](https://github.com/MetOffice/git_playground/pull/95) trigger change [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [90](https://github.com/MetOffice/git_playground/pull/90) CLA Test [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
@@ -55,9 +52,8 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 2
+Number of open PRs: 1
 - [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [128](https://github.com/MetOffice/SimSys_Scripts/pull/128) suite_data fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 Number of open PRs: 1
