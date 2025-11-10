@@ -14,6 +14,9 @@
 ### MetOffice/SimSys_Scripts
 - [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/simulation-systems
+- [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/socrates
 - [1](https://github.com/MetOffice/socrates/pull/1) Setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
