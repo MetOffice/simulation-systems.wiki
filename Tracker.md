@@ -1,6 +1,5 @@
 ## PRs need reviewer assignment
 ### MetOffice/fab
-- [520](https://github.com/MetOffice/fab/pull/520) Rename artefacts  [@Pierre-siddall](https://github.com/Pierre-siddall)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
@@ -21,7 +20,7 @@
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 Number of open PRs: 6
-- [520](https://github.com/MetOffice/fab/pull/520) Rename artefacts  [@Pierre-siddall](https://github.com/Pierre-siddall)
+- [521](https://github.com/MetOffice/fab/pull/521) Rename artefacts [@Pierre-siddall](https://github.com/Pierre-siddall)
 - [509](https://github.com/MetOffice/fab/pull/509) 468 make root inc files configurable [@hiker](https://github.com/hiker)
 - [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
