@@ -23,21 +23,21 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
      - [x] Set-up a (`scron`) job to update code/tags routinely.
 
 2. Create/update GitHub repositories under [MetOffice](https://github.com/MetOffice)
-   - [x] `svn:um/main` (@trunk) → [um](https://github.com/MetOffice/um) (@trunk)
+   - [x] :snowflake:`svn:um/main` (@trunk) → [um](https://github.com/MetOffice/um) (@trunk) :ballot_box_with_check:
    - [x] :snowflake:`svn:um/aux` (@trunk) → [um_aux](https://github.com/MetOffice/um_aux) (@trunk) :ballot_box_with_check:
      - [ ] There are some large files in the repository, consider Git-LFS
    - [x] :snowflake:`svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk) :ballot_box_with_check:
-   - [x] `svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk)
+   - [x] :snowflake:`svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk) :ballot_box_with_check:
      - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
-     - [x] Implement GitHub Action to build/deploy docs: [in progress](/yaswant/um_doc/pull/1) 
+     - [x] Implement GitHub Action to build/deploy docs: [pr#1](/yaswant/um_doc/pull/1) 
    - [x] :snowflake:`svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk) :ballot_box_with_check:
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
    - [x] :snowflake:`svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk) :ballot_box_with_check:
    - [x] :snowflake:`svn:jules/main` (@trunk) → [jules](https://github.com/MetOffice/jules) (@trunk) :ballot_box_with_check:
      - [x] Check licence agreements, if going public. (_JULES in progress..._)
-     - [ ] Plan to migrate JULES documentation here (post migration).
-   - [x] `svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk)
-   - [x] `svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk)
+     - [ ] Plan to migrate JULES documentation here. [pr#2](/MetOffice/jules/pull/2)
+   - [x] :snowflake:`svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk) :ballot_box_with_check:
    - [x] :snowflake:`svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk) :ballot_box_with_check:
      - [x] remove sensitive information
      - [ ] Update README
@@ -66,6 +66,7 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [ ] Correct Copyright statements, particularly in planned open-source repositories. (_in progress..._)
      - E.g., (C) Crown copyright, Met Office. All rights reserved. (post migration)
    - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
+   - [ ] Migrate useful wiki pages from trac to GitHub
    - [ ] ~~Map SRS to GitHub username, where possible.~~
 
 4. Testbed
