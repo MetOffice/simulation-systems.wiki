@@ -39,6 +39,10 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
+### MetOffice/lfric_core
+Number of open PRs: 1
+- [164](https://github.com/MetOffice/lfric_core/pull/164) Update issue templates [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+
 ### MetOffice/simit-spack
 Number of open PRs: 4
 - [141](https://github.com/MetOffice/simit-spack/pull/141) Added a Fortitude Lint package to Spack [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
@@ -47,7 +51,8 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 1
+Number of open PRs: 2
+- [131](https://github.com/MetOffice/SimSys_Scripts/pull/131) Implement argument namespacing  [@Pierre-siddall](https://github.com/Pierre-siddall)
 - [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
