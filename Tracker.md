@@ -8,6 +8,9 @@
 ### MetOffice/jules
 - [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/shumlib
+- [13](https://github.com/MetOffice/shumlib/pull/13) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -39,6 +42,10 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
+### MetOffice/shumlib
+Number of open PRs: 1
+- [13](https://github.com/MetOffice/shumlib/pull/13) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 Number of open PRs: 4
 - [141](https://github.com/MetOffice/simit-spack/pull/141) Added a Fortitude Lint package to Spack [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
@@ -51,12 +58,17 @@ Number of open PRs: 1
 - [131](https://github.com/MetOffice/SimSys_Scripts/pull/131) Implement argument namespacing  [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 1
+Number of open PRs: 2
+- [490](https://github.com/MetOffice/simulation-systems/pull/490) gh tweaks [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
 Number of open PRs: 1
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/um_doc
+Number of open PRs: 1
+- [3](https://github.com/MetOffice/um_doc/pull/3) Add README [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 Number of open PRs: 2
