@@ -36,8 +36,7 @@ Number of open PRs: 1
 - [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-Number of open PRs: 2
-- [24](https://github.com/MetOffice/lfric_apps/pull/24) Update issue templates [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/simit-spack
