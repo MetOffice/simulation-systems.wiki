@@ -5,6 +5,9 @@
 ### MetOffice/git_playground
 - [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
 
+### MetOffice/jules
+- [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -13,9 +16,6 @@
 
 ### MetOffice/ukca
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/um
-- [1](https://github.com/MetOffice/um/pull/1) UM rose-stem git migration [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -33,15 +33,12 @@ Number of open PRs: 2
 
 ### MetOffice/jules
 Number of open PRs: 1
-- [1](https://github.com/MetOffice/jules/pull/1) Jules rose-stem changes for github [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-Number of open PRs: 1
+Number of open PRs: 2
+- [24](https://github.com/MetOffice/lfric_apps/pull/24) Update issue templates [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
-
-### MetOffice/lfric_core
-Number of open PRs: 1
-- [164](https://github.com/MetOffice/lfric_core/pull/164) Update issue templates [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 
 ### MetOffice/simit-spack
 Number of open PRs: 4
@@ -51,9 +48,8 @@ Number of open PRs: 4
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 2
+Number of open PRs: 1
 - [131](https://github.com/MetOffice/SimSys_Scripts/pull/131) Implement argument namespacing  [@Pierre-siddall](https://github.com/Pierre-siddall)
-- [129](https://github.com/MetOffice/SimSys_Scripts/pull/129) Edit UMDP3 Fixer for Actions [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 Number of open PRs: 1
