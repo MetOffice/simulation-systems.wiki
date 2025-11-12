@@ -29,7 +29,7 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] :snowflake:`svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk) :ballot_box_with_check:
    - [x] :snowflake:`svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk) :ballot_box_with_check:
      - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
-     - [x] Implement GitHub Action to build/deploy docs: [pr#1](/yaswant/um_doc/pull/1) 
+     - [x] Implement GitHub Action to build/deploy docs: [pr#1](/MetOffice/um_doc/pull/2) 
    - [x] :snowflake:`svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk) :ballot_box_with_check:
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
    - [x] :snowflake:`svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk) :ballot_box_with_check:
