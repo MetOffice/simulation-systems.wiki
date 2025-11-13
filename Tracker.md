@@ -6,9 +6,6 @@
 - [2](https://github.com/MetOffice/gcom/pull/2) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/git_playground
-- [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/jules
 - [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
@@ -36,8 +33,7 @@ Number of open PRs: 2
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/git_playground
-Number of open PRs: 2
-- [96](https://github.com/MetOffice/git_playground/pull/96) Refactor CLA check workflow [@yaswant](https://github.com/yaswant)
+Number of open PRs: 1
 - [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
@@ -55,8 +51,7 @@ Number of open PRs: 3
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 2
-- [490](https://github.com/MetOffice/simulation-systems/pull/490) gh tweaks [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
