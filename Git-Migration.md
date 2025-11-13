@@ -28,19 +28,19 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
      - [ ] There are some large files in the repository, consider Git-LFS
    - [x] :snowflake:`svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@main) :ballot_box_with_check:
    - [x] :snowflake:`svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@main) :ballot_box_with_check:
-     - [x] Compress/convert large graphics in the repository consulting the authors/IAO~~, if possible~~.
+     - [x] Compress/convert large graphics in the repository consulting the authors/IAO.
      - [x] Implement GitHub Action to build/deploy docs: [um_doc/pull/2](/MetOffice/um_doc/pull/2) 
    - [x] :snowflake:`svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@main) :ballot_box_with_check:
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
    - [x] :snowflake:`svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@main) :ballot_box_with_check:
    - [x] :snowflake:`svn:jules/main` (@trunk) → [jules](https://github.com/MetOffice/jules) (@main) :ballot_box_with_check:
-     - [x] Check licence agreements, if going public. (_JULES in progress..._)
+     - [ ] Check licence agreements, if going public. (_JULES in progress..._)
      - [ ] Plan to migrate JULES documentation here. [jules/pull/2](/MetOffice/jules/pull/2)
    - [x] :snowflake:`svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@main) :ballot_box_with_check:
    - [x] :snowflake:`svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@main) :ballot_box_with_check:
    - [x] :snowflake:`svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@main) :ballot_box_with_check:
      - [x] remove sensitive information
-     - [ ] Update README
+     - [ ] Update README (_in progress..._)
      - [x] GitHub Actions to
        - [x] Compile and run Tests
        - [x] Generate API documentation
@@ -52,7 +52,6 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
      - [x] Repository already exists: ask for admin access to the repository.
    - [x] `svn:lfric/GPL-utilities` (@trunk) → [rose_picker](https://github.com/MetOffice/rose_picker) (@trunk)
    - [x] `svn:lfric_apps/main` (@trunk) → [lfric_apps](https://github.com/MetOffice/lfric_apps) (@trunk)
-     - [ ] ~~Propose `lfric_core` as a submodule in this repository? (post migration)~~
    - [x] `svn:monc/main` (@trunk) → [monc](https://github.com/MetOffice/monc) (@trunk)
    - [x] Check `config.json` is correct and up-to-date with MOSRS revisions.
 
@@ -68,7 +67,7 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
      - E.g., (C) Crown copyright, Met Office. All rights reserved. (post migration)
    - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
    - [ ] Migrate useful wiki pages from trac to GitHub (_in progress..._)
-   - [ ] ~~Map SRS to GitHub username, where possible.~~
+   - [ ] ~~Map SRS to GitHub username, where possible.~~ (_Ref: Ben F._)
 
 4. Testbed
    - [x] Create additional `main` branches (~rename trunk). (_prior to 1st release on GitHub_)
@@ -144,12 +143,12 @@ $ tail -n1 *.log
 <details>
 <summary><b>What happens to a tag if the corresponding branch gets deleted?</b></summary>
 A branch is simply a way to track a collection of commits. The tag and commit
-would stull exist if the branch is deleted. Ref: https://github.com/orgs/community/discussions/23918.
+would stull exist if the branch is deleted. Ref: <a href=https://github.com/orgs/community/discussions/23918>community/discussions/23918</a>.
 </details>
 
 <details>
 <summary><b>When will the developers get access to the GitHub repositories</b></summary>
-Please refer to the timeline in [Simulation Systems Discussion](https://github.com/MetOffice/simulation-systems/discussions/337).
+Please refer to the timeline in <a href=https://github.com/MetOffice/simulation-systems/discussions/337>Simulation Systems Discussion</a>.
 We will announce the opportunity to participate during the later part of migration testbed.
 </details>
 
