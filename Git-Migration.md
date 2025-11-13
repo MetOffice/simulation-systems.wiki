@@ -46,7 +46,7 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
        - [x] Generate API documentation
      - [ ] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
    - [x] :snowflake:`svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk) :ballot_box_with_check:
-   - [x] `svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@trunk)
+   - [x] :snowflake:`svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@trunk)
    - [x] `svn:moci/main` (@trunk) → [moci](https://github.com/MetOffice/moci) (@trunk)
    - [x] `svn:lfric/LFRic` (@trunk) → [lfric_core](https://github.com/MetOffice/lfric_core) (@trunk)
      - [x] Repository already exists: ask for admin access to the repository.
