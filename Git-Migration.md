@@ -23,30 +23,30 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
      - [x] Set-up a (`scron`) job to update code/tags routinely.
 
 2. Create/update GitHub repositories under [MetOffice](https://github.com/MetOffice)
-   - [x] :snowflake:`svn:um/main` (@trunk) → [um](https://github.com/MetOffice/um) (@trunk) :ballot_box_with_check:
-   - [x] :snowflake:`svn:um/aux` (@trunk) → [um_aux](https://github.com/MetOffice/um_aux) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:um/main` (@trunk) → [um](https://github.com/MetOffice/um) (@main) :ballot_box_with_check:
+   - [x] :snowflake:`svn:um/aux` (@trunk) → [um_aux](https://github.com/MetOffice/um_aux) (@main) :ballot_box_with_check:
      - [ ] There are some large files in the repository, consider Git-LFS
-   - [x] :snowflake:`svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@trunk) :ballot_box_with_check:
-   - [x] :snowflake:`svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@trunk) :ballot_box_with_check:
-     - [x] Compress/convert large graphics in the repository consulting the authors/IAO, if possible.
+   - [x] :snowflake:`svn:um/meta` (@trunk) → [um_meta](https://github.com/MetOffice/um_meta) (@main) :ballot_box_with_check:
+   - [x] :snowflake:`svn:um/doc` (@trunk) → [um_doc](https://github.com/MetOffice/um_doc) (@main) :ballot_box_with_check:
+     - [x] Compress/convert large graphics in the repository consulting the authors/IAO~~, if possible~~.
      - [x] Implement GitHub Action to build/deploy docs: [um_doc/pull/2](/MetOffice/um_doc/pull/2) 
-   - [x] :snowflake:`svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:um/mule` (@trunk) → [mule](https://github.com/MetOffice/mule) (@main) :ballot_box_with_check:
      - [x] Contact [metomi](https://github.com/metomi/mule) owner to deprecate their repository.
-   - [x] :snowflake:`svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@trunk) :ballot_box_with_check:
-   - [x] :snowflake:`svn:jules/main` (@trunk) → [jules](https://github.com/MetOffice/jules) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:gcom/main` (@trunk) → [gcom](https://github.com/MetOffice/gcom) (@main) :ballot_box_with_check:
+   - [x] :snowflake:`svn:jules/main` (@trunk) → [jules](https://github.com/MetOffice/jules) (@main) :ballot_box_with_check:
      - [x] Check licence agreements, if going public. (_JULES in progress..._)
      - [ ] Plan to migrate JULES documentation here. [jules/pull/2](/MetOffice/jules/pull/2)
-   - [x] :snowflake:`svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@trunk) :ballot_box_with_check:
-   - [x] :snowflake:`svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@trunk) :ballot_box_with_check:
-   - [x] :snowflake:`svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:socrates/main` (@trunk) → [socrates](https://github.com/MetOffice/socrates) (@main) :ballot_box_with_check:
+   - [x] :snowflake:`svn:socrates/spectral` (@trunk) → [socrates-spectral](https://github.com/MetOffice/socrates-spectral) (@main) :ballot_box_with_check:
+   - [x] :snowflake:`svn:utils/shumlib` (@trunk) → [shumlib](https://github.com/MetOffice/shumlib) (@main) :ballot_box_with_check:
      - [x] remove sensitive information
      - [ ] Update README
      - [x] GitHub Actions to
        - [x] Compile and run Tests
        - [x] Generate API documentation
      - [ ] Contact [metomi](https://github.com/metomi/shumlib) owner to deprecate their repository.
-   - [x] :snowflake:`svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@trunk) :ballot_box_with_check:
-   - [x] :snowflake:`svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@trunk) :ballot_box_with_check:
+   - [x] :snowflake:`svn:ukca/main` (@trunk) → [ukca](https://github.com/MetOffice/ukca) (@main) :ballot_box_with_check:
+   - [x] :snowflake:`svn:monc/casim` (@trunk) → [casim](https://github.com/MetOffice/casim) (@main) :ballot_box_with_check:
    - [x] `svn:moci/main` (@trunk) → [moci](https://github.com/MetOffice/moci) (@trunk)
    - [x] `svn:lfric/LFRic` (@trunk) → [lfric_core](https://github.com/MetOffice/lfric_core) (@trunk)
      - [x] Repository already exists: ask for admin access to the repository.
@@ -61,22 +61,23 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] Repository Description.
    - [ ] `README.md` (_in progress..._)
    - [ ] `LICENCE` (_in progress..._)
-   - [ ] `CONTRIBUTING.md` (CLA) (_in progress..._)
+   - [ ] ~~`CONTRIBUTING.md` (CLA) (_in progress..._)~~ Keep this in a central repository instead.
    - [ ] `CODEOWNERS`
+   - [ ] `CONTRIBUTORS`
    - [ ] Correct Copyright statements, particularly in planned open-source repositories. (_in progress..._)
      - E.g., (C) Crown copyright, Met Office. All rights reserved. (post migration)
    - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
-   - [ ] Migrate useful wiki pages from trac to GitHub
+   - [ ] Migrate useful wiki pages from trac to GitHub (_in progress..._)
    - [ ] ~~Map SRS to GitHub username, where possible.~~
 
 4. Testbed
-   - [ ] Create additional `main` branches. (_prior to 1st release on GitHub_)
+   - [x] Create additional `main` branches (~rename trunk). (_prior to 1st release on GitHub_)
    - [ ] Test Fab (build tool) integration. (_post migration_)
-   - [ ] Test Simulation System workflows with GitHub.
+   - [x] Test Simulation System workflows with GitHub.
    - [x] Make sure tags/releases are still functional.
    - [ ] Update Working practices. (_in progress..._)
-   - [ ] Write branch migration guidelines
-   - [ ] Allow limited number of developers to test their workflows.
+   - [x] Write branch migration guidelines
+   - [x] Allow limited number of developers to test their workflows.
    - [ ] Add/update Issue/PR Templates. (_in progress..._)
 
 5. During SRS freeze
