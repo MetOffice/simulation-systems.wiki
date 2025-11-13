@@ -1,7 +1,7 @@
 # Before Go Live:
 
-Tickbox: &#x2611;
-Cross: ❌  (when not required)
+Tickbox: &#x2611 (when complete) ;
+Cross: ❌ (when not required)
 
 <!-- Title | Apps | Core | RosePicker | UM | UM Doc | UM Meta | UM Aux | GCOM | Jules | JULES Internal | Socrates | Casim | UKCA | Soc_Spec | Moci | -->
 
