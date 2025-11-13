@@ -53,10 +53,6 @@ Number of open PRs: 4
 - [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
-### MetOffice/SimSys_Scripts
-Number of open PRs: 1
-- [131](https://github.com/MetOffice/SimSys_Scripts/pull/131) Implement argument namespacing  [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/simulation-systems
 Number of open PRs: 2
 - [490](https://github.com/MetOffice/simulation-systems/pull/490) gh tweaks [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -65,10 +61,6 @@ Number of open PRs: 2
 ### MetOffice/ukca
 Number of open PRs: 1
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/um_doc
-Number of open PRs: 1
-- [3](https://github.com/MetOffice/um_doc/pull/3) Add README [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 Number of open PRs: 2
