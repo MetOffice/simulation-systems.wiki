@@ -36,10 +36,6 @@ Number of open PRs: 2
 - [2](https://github.com/MetOffice/gcom/pull/2) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/git_playground
-Number of open PRs: 1
-- [83](https://github.com/MetOffice/git_playground/pull/83) Label Public PR [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/jules
 Number of open PRs: 1
 - [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
