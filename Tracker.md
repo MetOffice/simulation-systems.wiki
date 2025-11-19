@@ -20,6 +20,9 @@
 ### MetOffice/ukca
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/um
+- [4](https://github.com/MetOffice/um/pull/4) changes in admin directory for git [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 Number of open PRs: 6
