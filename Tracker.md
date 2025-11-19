@@ -5,7 +5,6 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/gcom
-- [2](https://github.com/MetOffice/gcom/pull/2) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
@@ -32,8 +31,7 @@ Number of open PRs: 6
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/gcom
-Number of open PRs: 2
-- [2](https://github.com/MetOffice/gcom/pull/2) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
