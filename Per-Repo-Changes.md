@@ -17,6 +17,7 @@ Cross: ❌ (when not required)
 | .gitignore | | | | | | | | | | | | | | | | | &#x2611; | &#x2611; |
 | LICENCE | | | | | | | | | | | | | | | | | | | |
 | CONTRIBUTING | | | | | | | | | | | | | | | | | | |
+| CLA + Workflow | | | | | | | | | | | | | | | | | | |
 | CODEOWNERS | | | | | ❌ | ❌ | ❌ | | | | | | | | | | | |
 | PR & Issue templates | | | | | | | | | | | | | | | | | | |
 |  CI Checks (basic) | | | | | | | | | | | | | | | | | | |
