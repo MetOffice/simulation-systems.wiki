@@ -21,7 +21,7 @@
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-- [4](https://github.com/MetOffice/um/pull/4) changes in admin directory for git [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [1](https://github.com/MetOffice/um/pull/1) UM rose-stem git migration [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -65,7 +65,6 @@ Number of open PRs: 1
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-Number of open PRs: 2
-- [4](https://github.com/MetOffice/um/pull/4) changes in admin directory for git [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [1](https://github.com/MetOffice/um/pull/1) UM rose-stem git migration [@james-bruten-mo](https://github.com/james-bruten-mo)
 
