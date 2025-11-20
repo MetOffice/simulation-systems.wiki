@@ -21,6 +21,7 @@
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
+- [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [1](https://github.com/MetOffice/um/pull/1) UM rose-stem git migration [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
@@ -65,6 +66,7 @@ Number of open PRs: 1
 - [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-Number of open PRs: 1
+Number of open PRs: 2
+- [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [1](https://github.com/MetOffice/um/pull/1) UM rose-stem git migration [@james-bruten-mo](https://github.com/james-bruten-mo)
 
