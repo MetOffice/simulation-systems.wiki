@@ -7,9 +7,6 @@
 ### MetOffice/gcom
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/jules
-- [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -17,11 +14,7 @@
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
-### MetOffice/ukca
-- [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/um
-- [6](https://github.com/MetOffice/um/pull/6) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
@@ -57,8 +50,7 @@ Number of open PRs: 1
 - [133](https://github.com/MetOffice/SimSys_Scripts/pull/133) add labeler script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 3
-- [497](https://github.com/MetOffice/simulation-systems/pull/497) Rewrite all working practices for git and GitHub [@jennyhickson](https://github.com/jennyhickson)
+Number of open PRs: 2
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
