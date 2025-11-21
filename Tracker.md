@@ -11,8 +11,6 @@
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simulation-systems
-- [502](https://github.com/MetOffice/simulation-systems/pull/502) Optimise gh-pages deployment action [@yaswant](https://github.com/yaswant)
-- [500](https://github.com/MetOffice/simulation-systems/pull/500) Use reusable workflow to build and deploy sphinx docs [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
@@ -52,9 +50,8 @@ Number of open PRs: 1
 - [133](https://github.com/MetOffice/SimSys_Scripts/pull/133) add labeler script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 4
+Number of open PRs: 3
 - [502](https://github.com/MetOffice/simulation-systems/pull/502) Optimise gh-pages deployment action [@yaswant](https://github.com/yaswant)
-- [500](https://github.com/MetOffice/simulation-systems/pull/500) Use reusable workflow to build and deploy sphinx docs [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
