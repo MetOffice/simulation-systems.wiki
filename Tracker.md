@@ -46,7 +46,8 @@ Number of open PRs: 1
 - [133](https://github.com/MetOffice/SimSys_Scripts/pull/133) add labeler script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 2
+Number of open PRs: 3
+- [509](https://github.com/MetOffice/simulation-systems/pull/509) Run build and deployment in a single job [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
