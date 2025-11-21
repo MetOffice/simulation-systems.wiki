@@ -31,10 +31,6 @@ Number of open PRs: 6
 Number of open PRs: 1
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/jules
-Number of open PRs: 1
-- [4](https://github.com/MetOffice/jules/pull/4) rename cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/lfric_apps
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
@@ -50,18 +46,11 @@ Number of open PRs: 1
 - [133](https://github.com/MetOffice/SimSys_Scripts/pull/133) add labeler script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 4
-- [503](https://github.com/MetOffice/simulation-systems/pull/503) formatting fix [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [502](https://github.com/MetOffice/simulation-systems/pull/502) Optimise gh-pages deployment action [@yaswant](https://github.com/yaswant)
+Number of open PRs: 2
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
-### MetOffice/ukca
-Number of open PRs: 1
-- [2](https://github.com/MetOffice/ukca/pull/2) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/um
-Number of open PRs: 2
-- [6](https://github.com/MetOffice/um/pull/6) rename rc to cylc [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 
