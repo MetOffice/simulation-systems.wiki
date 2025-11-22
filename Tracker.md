@@ -14,6 +14,9 @@
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
+### MetOffice/um_doc
+- [4](https://github.com/MetOffice/um_doc/pull/4) Improve umdp action [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/um
 - [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 
@@ -50,6 +53,10 @@ Number of open PRs: 3
 - [509](https://github.com/MetOffice/simulation-systems/pull/509) Run build and deployment in a single job [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_doc
+Number of open PRs: 1
+- [4](https://github.com/MetOffice/um_doc/pull/4) Improve umdp action [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 Number of open PRs: 1
