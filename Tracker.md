@@ -5,9 +5,6 @@
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/gcom
-- [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/ngmo-environments
 - [42](https://github.com/MetOffice/ngmo-environments/pull/42) Oneapi openmpi oasis [@davelee2804](https://github.com/davelee2804)
 
@@ -17,12 +14,6 @@
 ### MetOffice/simulation-systems
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_doc
-- [4](https://github.com/MetOffice/um_doc/pull/4) Improve umdp action [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um
-- [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -34,10 +25,6 @@ Number of open PRs: 7
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [486](https://github.com/MetOffice/fab/pull/486) Replace RuntimeErrors with custom exceptions [@t00sa](https://github.com/t00sa)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
-### MetOffice/gcom
-Number of open PRs: 1
-- [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
 Number of open PRs: 1
@@ -52,10 +39,6 @@ Number of open PRs: 3
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 - [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-
-### MetOffice/SimSys_Scripts
-Number of open PRs: 1
-- [133](https://github.com/MetOffice/SimSys_Scripts/pull/133) add labeler script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 Number of open PRs: 3
