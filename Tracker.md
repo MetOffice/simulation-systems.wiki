@@ -1,11 +1,15 @@
 ## PRs need reviewer assignment
 ### MetOffice/fab
+- [530](https://github.com/MetOffice/fab/pull/530) #529 Add support for ftn wrapper for ifx/icx. [@hiker](https://github.com/hiker)
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/gcom
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/ngmo-environments
+- [42](https://github.com/MetOffice/ngmo-environments/pull/42) Oneapi openmpi oasis [@davelee2804](https://github.com/davelee2804)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
@@ -22,7 +26,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-Number of open PRs: 6
+Number of open PRs: 7
+- [530](https://github.com/MetOffice/fab/pull/530) #529 Add support for ftn wrapper for ifx/icx. [@hiker](https://github.com/hiker)
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [523](https://github.com/MetOffice/fab/pull/523) #522 Run mypy on run_configs, fix failing run_config script. [@hiker](https://github.com/hiker)
 - [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
@@ -37,6 +42,10 @@ Number of open PRs: 1
 ### MetOffice/lfric_apps
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
+
+### MetOffice/ngmo-environments
+Number of open PRs: 1
+- [42](https://github.com/MetOffice/ngmo-environments/pull/42) Oneapi openmpi oasis [@davelee2804](https://github.com/davelee2804)
 
 ### MetOffice/simit-spack
 Number of open PRs: 3
