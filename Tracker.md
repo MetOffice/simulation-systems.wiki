@@ -1,5 +1,6 @@
 ## PRs need reviewer assignment
 ### MetOffice/fab
+- [531](https://github.com/MetOffice/fab/pull/531) 528 site specific defaults [@hiker](https://github.com/hiker)
 - [530](https://github.com/MetOffice/fab/pull/530) #529 Add support for ftn wrapper for ifx/icx. [@hiker](https://github.com/hiker)
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
@@ -17,7 +18,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-Number of open PRs: 7
+Number of open PRs: 8
+- [531](https://github.com/MetOffice/fab/pull/531) 528 site specific defaults [@hiker](https://github.com/hiker)
 - [530](https://github.com/MetOffice/fab/pull/530) #529 Add support for ftn wrapper for ifx/icx. [@hiker](https://github.com/hiker)
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [523](https://github.com/MetOffice/fab/pull/523) #522 Run mypy on run_configs, fix failing run_config script. [@hiker](https://github.com/hiker)
