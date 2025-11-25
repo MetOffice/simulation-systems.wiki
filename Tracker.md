@@ -28,6 +28,10 @@ Number of open PRs: 8
 - [486](https://github.com/MetOffice/fab/pull/486) Replace RuntimeErrors with custom exceptions [@t00sa](https://github.com/t00sa)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/jules
+Number of open PRs: 1
+- [5](https://github.com/MetOffice/jules/pull/5) Migrate JULES user guide [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/lfric_apps
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
