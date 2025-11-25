@@ -6,9 +6,6 @@
 - [492](https://github.com/MetOffice/fab/pull/492) #491 Remove imports in tools/__init__.py, added new api module  [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/jules
-- [5](https://github.com/MetOffice/jules/pull/5) Migrate JULES user guide [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/ngmo-environments
 - [42](https://github.com/MetOffice/ngmo-environments/pull/42) Oneapi openmpi oasis [@davelee2804](https://github.com/davelee2804)
 
@@ -32,9 +29,8 @@ Number of open PRs: 8
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-Number of open PRs: 2
+Number of open PRs: 1
 - [6](https://github.com/MetOffice/jules/pull/6) Migrate user_guide from jules-lsm.github.io [@yaswant](https://github.com/yaswant)
-- [5](https://github.com/MetOffice/jules/pull/5) Migrate JULES user guide [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_apps
 Number of open PRs: 1
@@ -54,10 +50,6 @@ Number of open PRs: 3
 Number of open PRs: 2
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_doc
-Number of open PRs: 1
-- [5](https://github.com/MetOffice/um_doc/pull/5) add permission [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
 Number of open PRs: 1
