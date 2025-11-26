@@ -7,6 +7,7 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/ngmo-environments
+- [43](https://github.com/MetOffice/ngmo-environments/pull/43) adding a new lfric-coupled environment that includes Oasis [@davelee2804](https://github.com/davelee2804)
 - [42](https://github.com/MetOffice/ngmo-environments/pull/42) Oneapi openmpi oasis [@davelee2804](https://github.com/davelee2804)
 
 ### MetOffice/simit-spack
@@ -37,7 +38,8 @@ Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/ngmo-environments
-Number of open PRs: 1
+Number of open PRs: 2
+- [43](https://github.com/MetOffice/ngmo-environments/pull/43) adding a new lfric-coupled environment that includes Oasis [@davelee2804](https://github.com/davelee2804)
 - [42](https://github.com/MetOffice/ngmo-environments/pull/42) Oneapi openmpi oasis [@davelee2804](https://github.com/davelee2804)
 
 ### MetOffice/simit-spack
