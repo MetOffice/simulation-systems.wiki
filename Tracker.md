@@ -5,6 +5,9 @@
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/jules
+- [7](https://github.com/MetOffice/jules/pull/7) Jules azspice stack [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -22,6 +25,10 @@ Number of open PRs: 7
 - [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 - [486](https://github.com/MetOffice/fab/pull/486) Replace RuntimeErrors with custom exceptions [@t00sa](https://github.com/t00sa)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
+
+### MetOffice/jules
+Number of open PRs: 1
+- [7](https://github.com/MetOffice/jules/pull/7) Jules azspice stack [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
 Number of open PRs: 1
