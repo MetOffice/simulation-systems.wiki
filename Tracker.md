@@ -15,6 +15,9 @@
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
+### MetOffice/um
+- [8](https://github.com/MetOffice/um/pull/8) update stack [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 Number of open PRs: 7
@@ -50,6 +53,7 @@ Number of open PRs: 2
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-Number of open PRs: 1
+Number of open PRs: 2
+- [8](https://github.com/MetOffice/um/pull/8) update stack [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 
