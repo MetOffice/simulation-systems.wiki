@@ -30,7 +30,8 @@ Number of open PRs: 7
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-Number of open PRs: 1
+Number of open PRs: 2
+- [8](https://github.com/MetOffice/jules/pull/8) Update README and Improve action cache [@yaswant](https://github.com/yaswant)
 - [7](https://github.com/MetOffice/jules/pull/7) Jules azspice stack [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
