@@ -5,11 +5,11 @@
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/jules
-- [7](https://github.com/MetOffice/jules/pull/7) Jules azspice stack [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/SimSys_Scripts
+- [137](https://github.com/MetOffice/SimSys_Scripts/pull/137) Workload display tool [@jennyhickson](https://github.com/jennyhickson)
 
 ### MetOffice/simulation-systems
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
@@ -17,7 +17,6 @@
 
 ### MetOffice/um
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
-- [8](https://github.com/MetOffice/um/pull/8) update stack [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
@@ -40,9 +39,8 @@ Number of open PRs: 2
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-Number of open PRs: 3
+Number of open PRs: 2
 - [8](https://github.com/MetOffice/jules/pull/8) Update README and Improve action cache [@yaswant](https://github.com/yaswant)
-- [7](https://github.com/MetOffice/jules/pull/7) Jules azspice stack [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
@@ -94,10 +92,13 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [1](https://github.com/MetOffice/um_doc/pull/1) add setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/um_meta
+Number of open PRs: 1
+- [1](https://github.com/MetOffice/um_meta/pull/1) Add files [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/um
-Number of open PRs: 4
+Number of open PRs: 3
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
-- [8](https://github.com/MetOffice/um/pull/8) update stack [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [3](https://github.com/MetOffice/um/pull/3) initial copy of setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
