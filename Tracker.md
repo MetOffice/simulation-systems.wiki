@@ -5,11 +5,14 @@
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/lfric_core
+- [161](https://github.com/MetOffice/lfric_core/pull/161) Lfric core git test [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-- [137](https://github.com/MetOffice/SimSys_Scripts/pull/137) Workload display tool [@jennyhickson](https://github.com/jennyhickson)
+- [138](https://github.com/MetOffice/SimSys_Scripts/pull/138) change default extension [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
@@ -39,8 +42,7 @@ Number of open PRs: 2
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-Number of open PRs: 2
-- [8](https://github.com/MetOffice/jules/pull/8) Update README and Improve action cache [@yaswant](https://github.com/yaswant)
+Number of open PRs: 1
 - [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
@@ -68,7 +70,7 @@ Number of open PRs: 3
 
 ### MetOffice/SimSys_Scripts
 Number of open PRs: 2
-- [137](https://github.com/MetOffice/SimSys_Scripts/pull/137) Workload display tool [@jennyhickson](https://github.com/jennyhickson)
+- [138](https://github.com/MetOffice/SimSys_Scripts/pull/138) change default extension [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [117](https://github.com/MetOffice/SimSys_Scripts/pull/117) Change to LFRic Macros scripts for git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
@@ -97,8 +99,7 @@ Number of open PRs: 1
 - [1](https://github.com/MetOffice/um_meta/pull/1) Add files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-Number of open PRs: 3
+Number of open PRs: 2
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
-- [5](https://github.com/MetOffice/um/pull/5) add git adds [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [3](https://github.com/MetOffice/um/pull/3) initial copy of setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
