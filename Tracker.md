@@ -5,8 +5,8 @@
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/lfric_core
-- [161](https://github.com/MetOffice/lfric_core/pull/161) Lfric core git test [@james-bruten-mo](https://github.com/james-bruten-mo)
+### MetOffice/git_playground
+- [102](https://github.com/MetOffice/git_playground/pull/102) add workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
@@ -37,22 +37,20 @@ Number of open PRs: 7
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/gcom
-Number of open PRs: 2
-- [2](https://github.com/MetOffice/gcom/pull/2) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/git_playground
+Number of open PRs: 1
+- [102](https://github.com/MetOffice/git_playground/pull/102) add workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
 Number of open PRs: 1
 - [3](https://github.com/MetOffice/jules/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-Number of open PRs: 2
-- [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
-- [20](https://github.com/MetOffice/lfric_apps/pull/20) Lfric apps rose stem [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/lfric_core
 Number of open PRs: 1
-- [161](https://github.com/MetOffice/lfric_core/pull/161) Lfric core git test [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/mule
 Number of open PRs: 1
@@ -86,17 +84,9 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [3](https://github.com/MetOffice/ukca/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/um_aux
-Number of open PRs: 1
-- [1](https://github.com/MetOffice/um_aux/pull/1) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/um_doc
 Number of open PRs: 1
 - [1](https://github.com/MetOffice/um_doc/pull/1) add setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/um_meta
-Number of open PRs: 1
-- [1](https://github.com/MetOffice/um_meta/pull/1) Add files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
 Number of open PRs: 2
