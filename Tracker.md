@@ -9,6 +9,7 @@
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
+- [141](https://github.com/MetOffice/SimSys_Scripts/pull/141) Add gh helper scripts for admin purpose [@yaswant](https://github.com/yaswant)
 - [139](https://github.com/MetOffice/SimSys_Scripts/pull/139) tidy top_level [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
@@ -46,10 +47,6 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [11](https://github.com/MetOffice/mule/pull/11) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/shumlib
-Number of open PRs: 1
-- [13](https://github.com/MetOffice/shumlib/pull/13) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/simit-spack
 Number of open PRs: 3
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
@@ -58,13 +55,12 @@ Number of open PRs: 3
 
 ### MetOffice/SimSys_Scripts
 Number of open PRs: 3
-- [140](https://github.com/MetOffice/SimSys_Scripts/pull/140) Update lfric tag [@yaswant](https://github.com/yaswant)
+- [141](https://github.com/MetOffice/SimSys_Scripts/pull/141) Add gh helper scripts for admin purpose [@yaswant](https://github.com/yaswant)
 - [139](https://github.com/MetOffice/SimSys_Scripts/pull/139) tidy top_level [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [117](https://github.com/MetOffice/SimSys_Scripts/pull/117) Change to LFRic Macros scripts for git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 3
-- [513](https://github.com/MetOffice/simulation-systems/pull/513) add note on patch paths [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 2
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
