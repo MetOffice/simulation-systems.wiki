@@ -54,7 +54,8 @@ Number of open PRs: 3
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 3
+Number of open PRs: 4
+- [142](https://github.com/MetOffice/SimSys_Scripts/pull/142) Update git-migration tag for MOCI [@yaswant](https://github.com/yaswant)
 - [141](https://github.com/MetOffice/SimSys_Scripts/pull/141) Add gh helper scripts for admin purpose [@yaswant](https://github.com/yaswant)
 - [139](https://github.com/MetOffice/SimSys_Scripts/pull/139) tidy top_level [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [117](https://github.com/MetOffice/SimSys_Scripts/pull/117) Change to LFRic Macros scripts for git [@james-bruten-mo](https://github.com/james-bruten-mo)
