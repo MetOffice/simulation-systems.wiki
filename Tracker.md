@@ -53,6 +53,10 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
+### MetOffice/lfric_core
+Number of open PRs: 1
+- [165](https://github.com/MetOffice/lfric_core/pull/165) fix extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/mule
 Number of open PRs: 1
 - [11](https://github.com/MetOffice/mule/pull/11) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
