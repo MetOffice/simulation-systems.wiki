@@ -19,6 +19,7 @@
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
+- [13](https://github.com/MetOffice/um/pull/13) Fixes for NCI site at UM 14.0 [@ScottWales](https://github.com/ScottWales)
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
 ## Open PRs (all, excluding drafts)
@@ -89,7 +90,8 @@ Number of open PRs: 1
 - [1](https://github.com/MetOffice/um_doc/pull/1) add setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-Number of open PRs: 2
+Number of open PRs: 3
+- [13](https://github.com/MetOffice/um/pull/13) Fixes for NCI site at UM 14.0 [@ScottWales](https://github.com/ScottWales)
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 - [3](https://github.com/MetOffice/um/pull/3) initial copy of setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
