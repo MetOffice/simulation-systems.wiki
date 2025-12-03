@@ -20,7 +20,6 @@
 - [4](https://github.com/MetOffice/socrates/pull/4) Update repository attributes for CDL [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-- [14](https://github.com/MetOffice/um/pull/14) Partner testing fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
 ## Open PRs (all, excluding drafts)
@@ -39,16 +38,21 @@ Number of open PRs: 7
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/gcom
-Number of open PRs: 1
+Number of open PRs: 2
+- [5](https://github.com/MetOffice/gcom/pull/5) update pr [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/jules
+Number of open PRs: 1
+- [12](https://github.com/MetOffice/jules/pull/12) update pr [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
 Number of open PRs: 1
 - [22](https://github.com/MetOffice/lfric_apps/pull/22) lfric_atm checkpoint documentation [@stevemullerworth](https://github.com/stevemullerworth)
 
-### MetOffice/mule
+### MetOffice/shumlib
 Number of open PRs: 1
-- [11](https://github.com/MetOffice/mule/pull/11) add github files [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [14](https://github.com/MetOffice/shumlib/pull/14) update pr [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 Number of open PRs: 3
@@ -74,7 +78,7 @@ Number of open PRs: 2
 
 ### MetOffice/ukca
 Number of open PRs: 1
-- [3](https://github.com/MetOffice/ukca/pull/3) add initial files [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [7](https://github.com/MetOffice/ukca/pull/7) update pr [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um_doc
 Number of open PRs: 1
