@@ -16,6 +16,9 @@
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
+### MetOffice/socrates
+- [4](https://github.com/MetOffice/socrates/pull/4) Update repository attributes for CDL [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/um
 - [13](https://github.com/MetOffice/um/pull/13) Fixes for NCI site at UM 14.0 [@ScottWales](https://github.com/ScottWales)
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
@@ -66,7 +69,8 @@ Number of open PRs: 2
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-Number of open PRs: 1
+Number of open PRs: 2
+- [4](https://github.com/MetOffice/socrates/pull/4) Update repository attributes for CDL [@yaswant](https://github.com/yaswant)
 - [1](https://github.com/MetOffice/socrates/pull/1) Setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/ukca
