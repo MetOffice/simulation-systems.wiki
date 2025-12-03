@@ -12,6 +12,7 @@
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
+- [141](https://github.com/MetOffice/SimSys_Scripts/pull/141) Add gh helper scripts for admin purpose [@yaswant](https://github.com/yaswant)
 - [139](https://github.com/MetOffice/SimSys_Scripts/pull/139) tidy top_level [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
@@ -72,7 +73,6 @@ Number of open PRs: 2
 - [1](https://github.com/MetOffice/socrates/pull/1) Setup files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-Number of open PRs: 2
-- [14](https://github.com/MetOffice/um/pull/14) Partner testing fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
