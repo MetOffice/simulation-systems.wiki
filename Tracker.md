@@ -12,12 +12,10 @@
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simulation-systems
+- [518](https://github.com/MetOffice/simulation-systems/pull/518) change to rsync [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [516](https://github.com/MetOffice/simulation-systems/pull/516) step by step instructions for SSH commit signing [@mo-marqh](https://github.com/mo-marqh)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
-
-### MetOffice/socrates
-- [4](https://github.com/MetOffice/socrates/pull/4) Update repository attributes for CDL [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
@@ -61,10 +59,6 @@ Number of open PRs: 4
 - [516](https://github.com/MetOffice/simulation-systems/pull/516) step by step instructions for SSH commit signing [@mo-marqh](https://github.com/mo-marqh)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
-
-### MetOffice/socrates
-Number of open PRs: 1
-- [4](https://github.com/MetOffice/socrates/pull/4) Update repository attributes for CDL [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 Number of open PRs: 1
