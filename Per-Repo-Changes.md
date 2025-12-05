@@ -22,10 +22,8 @@ Cross: ❌ (when not required)
 | PR template |&#x2611; | &#x2611;| |&#x2611; |&#x2611; | |&#x2611; |&#x2611; |&#x2611; |❌| &#x2611;| &#x2611;|&#x2611; | &#x2611;| &#x2611;| |&#x2611; | &#x2611;|
 | Issue templates | &#x2611;| &#x2611;| | | | | | | | | | | | | | | | |
 |  CI Checks (basic) |&#x2611; |&#x2611; | | | | | | |&#x2611; |❌ | | |&#x2611; |❌ | | | &#x2611;| &#x2611;|
-|  CI assignee | | | | | | | | | | | | | | | | | | |
 |  CI CR approved | &#x2611;|&#x2611; | | &#x2611;| &#x2611;| | | | &#x2611;| ❌|&#x2611; |&#x2611; |&#x2611; | | | | &#x2611;|&#x2611; |
 | Documentation builds |&#x2611; | &#x2611;|❌ |&#x2611; |❌ | ❌| | | &#x2611;|❌ | | | |❌ | | | &#x2611;|&#x2611; |
-| Essential Wikis | | | | | | | | | | | | | | | | | | |
 | Release | | | | | | | | | | | | | | | | | |  |
 
 
@@ -37,5 +35,6 @@ Cross: ❌ (when not required)
 | CI Checks (if more) | | | | | | | | | | | | | |
 | Wiki page migration | | | | | | | | | | | | | |
 | Onboard collaborators | | | | | | | | | | | | | |
+|  CI assignee | | | | | | | | | | | | | | | | | | |
 
 * See [SSD-Notes](wiki/SSD-Notes#repo-settings) for list of labels and colours
