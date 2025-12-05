@@ -48,10 +48,6 @@ Number of open PRs: 3
 - [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
-### MetOffice/SimSys_Scripts
-Number of open PRs: 1
-- [145](https://github.com/MetOffice/SimSys_Scripts/pull/145) Default group [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/simulation-systems
 Number of open PRs: 3
 - [516](https://github.com/MetOffice/simulation-systems/pull/516) step by step instructions for SSH commit signing [@mo-marqh](https://github.com/mo-marqh)
