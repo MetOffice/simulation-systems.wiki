@@ -38,9 +38,9 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [14](https://github.com/MetOffice/jules/pull/14) add cla files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/lfric_apps
+### MetOffice/lfric_core
 Number of open PRs: 1
-- [28](https://github.com/MetOffice/lfric_apps/pull/28) GitHub files [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [170](https://github.com/MetOffice/lfric_core/pull/170) Fix climate runs performance issue.  [@jennyhickson](https://github.com/jennyhickson)
 
 ### MetOffice/simit-spack
 Number of open PRs: 3
@@ -50,7 +50,7 @@ Number of open PRs: 3
 
 ### MetOffice/SimSys_Scripts
 Number of open PRs: 1
-- [117](https://github.com/MetOffice/SimSys_Scripts/pull/117) Change to LFRic Macros scripts for git [@james-bruten-mo](https://github.com/james-bruten-mo)
+- [145](https://github.com/MetOffice/SimSys_Scripts/pull/145) Default group [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 Number of open PRs: 3
