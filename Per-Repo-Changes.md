@@ -19,10 +19,11 @@ Cross: ❌ (when not required)
 | CONTRIBUTING | | | | | | | | | | | | | | | | | | |
 | CLA + Workflow | | | | | | | | | | | | | | | | | | |
 | CODEOWNERS | | | | | ❌ | ❌ | ❌ | | | | | | | | | | | |
-| PR & Issue templates | | | | | | | | | | | | | | | | | | |
-|  CI Checks (basic) | | | | | | | | | | | | | | | | | | |
+| PR template |&#x2611; | &#x2611;| |&#x2611; |&#x2611; | |&#x2611; |&#x2611; |&#x2611; |❌| &#x2611;| &#x2611;|&#x2611; | &#x2611;| &#x2611;| |&#x2611; | &#x2611;|
+| Issue templates | &#x2611;| &#x2611;| | | | | | | | | | | | | | | | |
+|  CI Checks (basic) | | | | | | | | | | | | | | | | | &#x2611;| &#x2611;|
 |  CI assignee & reviewers | | | | | | | | | | | | | | | | | | |
-| Documentation builds | | | | | | | | | | | | | | | | | | |
+| Documentation builds |&#x2611; | &#x2611;|❌ |&#x2611; |❌ | ❌| | | &#x2611;|❌ | | | |❌ | | | &#x2611;|&#x2611; |
 | Essential Wikis | | | | | | | | | | | | | | | | | | |
 | Release | | | | | | | | | | | | | | | | | |  |
 
