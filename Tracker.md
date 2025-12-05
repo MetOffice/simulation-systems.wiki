@@ -35,7 +35,8 @@ Number of open PRs: 1
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-Number of open PRs: 1
+Number of open PRs: 2
+- [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 - [14](https://github.com/MetOffice/jules/pull/14) add cla files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_core
