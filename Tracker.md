@@ -39,10 +39,6 @@ Number of open PRs: 2
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 - [14](https://github.com/MetOffice/jules/pull/14) add cla files [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/lfric_core
-Number of open PRs: 1
-- [170](https://github.com/MetOffice/lfric_core/pull/170) Fix climate runs performance issue.  [@jennyhickson](https://github.com/jennyhickson)
-
 ### MetOffice/simit-spack
 Number of open PRs: 3
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
