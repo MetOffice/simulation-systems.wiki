@@ -8,11 +8,13 @@
 ### MetOffice/gcom
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/jules
+- [13](https://github.com/MetOffice/jules/pull/13) Jules release8 [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simulation-systems
-- [516](https://github.com/MetOffice/simulation-systems/pull/516) step by step instructions for SSH commit signing [@mo-marqh](https://github.com/mo-marqh)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
@@ -35,7 +37,8 @@ Number of open PRs: 1
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-Number of open PRs: 3
+Number of open PRs: 4
+- [16](https://github.com/MetOffice/jules/pull/16) add approvals section [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 - [14](https://github.com/MetOffice/jules/pull/14) add cla files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [13](https://github.com/MetOffice/jules/pull/13) Jules release8 [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -51,9 +54,8 @@ Number of open PRs: 3
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 4
+Number of open PRs: 3
 - [524](https://github.com/MetOffice/simulation-systems/pull/524) add git faqs [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [516](https://github.com/MetOffice/simulation-systems/pull/516) step by step instructions for SSH commit signing [@mo-marqh](https://github.com/mo-marqh)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
