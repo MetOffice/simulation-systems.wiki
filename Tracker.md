@@ -41,8 +41,7 @@ Number of open PRs: 1
 - [105](https://github.com/MetOffice/git_playground/pull/105) Test improved cla-check from growss develop [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-Number of open PRs: 4
-- [16](https://github.com/MetOffice/jules/pull/16) add approvals section [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 3
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 - [14](https://github.com/MetOffice/jules/pull/14) add cla files [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [13](https://github.com/MetOffice/jules/pull/13) Jules release8 [@james-bruten-mo](https://github.com/james-bruten-mo)
