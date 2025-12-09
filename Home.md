@@ -17,7 +17,7 @@ direction TB
     moci@{shape: rounded, label: moci}
     monc@{shape: rounded, label: monc}
     fab@{shape: rounded, label: fab}
-    scripts@{shape: rounded, label: SymSys_Scripts}
+    scripts@{shape: rounded, label: SimSys_Scripts}
     simsys@{shape: rounded, label: simulation-systems}
   end
 
