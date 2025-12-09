@@ -58,29 +58,25 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] :snowflake:`svn:monc/main` (@trunk) → [monc](/MetOffice/monc) (@trunk) :ballot_box_with_check:
    - [x] Check `config.json` is correct and up-to-date with MOSRS revisions.
 
-3. General updates for all repositories (during migration)
+3. :white_check_mark: General updates for all repositories (during migration)
    - [x] All _private_ with specific team access only.
    - [x] Repository Description.
-   - [ ] `README.md` (_in progress..._)
-   - [ ] `LICENCE` (_in progress..._)
-   - [ ] Contributor Licence Agreement (CLA) checks. (_in progress..._)
-   - [ ] ~~`CONTRIBUTING.md` (CLA) (_in progress..._)~~ Keep this in a central repository instead.
-   - [ ] `CODEOWNERS`
-   - [ ] `CONTRIBUTORS`
-   - [ ] Correct Copyright statements, particularly in planned open-source repositories. (_in progress..._)
+   - [x] `README.md`
+   - [x] `LICENCE`
+   - [x] Contributor Licence Agreement (CLA) checks (Momentum-CA from MetOffice/Momentum).
+   - [x] `CONTRIBUTORS.md`
+   - [x] Correct Copyright statements, particularly in planned open-source repositories.
      - E.g., _(C) Crown copyright, Met Office. All rights reserved._ (post migration)
-   - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
-   - [ ] Migrate useful wiki pages from trac to GitHub (_in progress..._)
    - [ ] ~~Map SRS to GitHub username, where possible.~~ (_Ref: Ben F._)
-   - [ ] Add/update Issue/PR Templates. (_in progress..._)
+   - [x] Add/update Issue/PR Templates.
 
-4. Testbed
+4. :white_check_mark: Testbed
    - [x] Create additional `main` branches (~rename trunk). (_prior to 1st release on GitHub_)   
    - [x] Test Simulation System workflows with GitHub.
    - [x] Make sure tags/releases are still functional.   
    - [x] Update Working practices.
      - [x] Write branch migration guidelines.
-   - [ ] Partner testing -- Allow limited number of developers to test their workflows. (_in progress..._)
+   - [x] Partner testing -- Allow limited number of developers to test their workflows.
 
 5. :white_check_mark: During SRS freeze
    - [x] Test `trunk` and `main` are able to merge with different history.
@@ -91,11 +87,14 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] Engage in [Simulation Systems Q&A](/MetOffice/simulation-systems/discussions/categories/questions-and-answers)
 
 7. Post Migration
-  - [ ] Test Fab (build tool) integration.
-  - [ ] Review Crown copyright statements on all Momentum&reg; codebase.
-  - [ ] Consider Git-LFS for large files in the [um_aux](/MetOffice/um_aux) repository.
-  - [ ] Contact [metomi](/metomi/shumlib) owner to deprecate their repository.
-  - [ ] Contact [metomi](/metomi/mule) owner to deprecate their repository.
+   - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
+   - [ ] Migrate useful wiki pages from trac to GitHub (_in progress..._)
+   - [ ] Test Fab (build tool) integration.
+   - [ ] Review Crown copyright statements on all Momentum&reg; codebase.
+   - [ ] Consider Git-LFS for large files in the [um_aux](/MetOffice/um_aux) repository.
+   - [ ] Contact [metomi](/metomi/shumlib) owner to deprecate their repository.
+   - [ ] Contact [metomi](/metomi/mule) owner to deprecate their repository.
+   - [ ] `CODEOWNERS` in all repos? (tbc)
 
 # FAQ
 
