@@ -36,6 +36,10 @@ Number of open PRs: 7
 Number of open PRs: 1
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/git_playground
+Number of open PRs: 1
+- [105](https://github.com/MetOffice/git_playground/pull/105) Test improved cla-check from growss develop [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/jules
 Number of open PRs: 4
 - [16](https://github.com/MetOffice/jules/pull/16) add approvals section [@james-bruten-mo](https://github.com/james-bruten-mo)
