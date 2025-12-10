@@ -41,6 +41,14 @@ Number of open PRs: 1
 Number of open PRs: 1
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
+### MetOffice/lfric_apps
+Number of open PRs: 1
+- [35](https://github.com/MetOffice/lfric_apps/pull/35) Prerelease v3.0 [@jennyhickson](https://github.com/jennyhickson)
+
+### MetOffice/lfric_core
+Number of open PRs: 1
+- [174](https://github.com/MetOffice/lfric_core/pull/174) Pre release vn3.0 [@jennyhickson](https://github.com/jennyhickson)
+
 ### MetOffice/simit-spack
 Number of open PRs: 3
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
@@ -53,7 +61,12 @@ Number of open PRs: 3
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
-### MetOffice/um
+### MetOffice/um_meta
 Number of open PRs: 1
+- [3](https://github.com/MetOffice/um_meta/pull/3) vn14.0 metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/um
+Number of open PRs: 2
+- [16](https://github.com/MetOffice/um/pull/16) Vn14 release [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
