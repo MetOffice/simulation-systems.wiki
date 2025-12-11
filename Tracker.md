@@ -59,13 +59,11 @@ Number of open PRs: 3
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 3
-- [524](https://github.com/MetOffice/simulation-systems/pull/524) add git faqs [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 2
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 - [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-Number of open PRs: 2
-- [17](https://github.com/MetOffice/um/pull/17) Main to Stable, vn14.0 [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
