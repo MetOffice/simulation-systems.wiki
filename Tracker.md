@@ -16,7 +16,9 @@
 
 ### MetOffice/simulation-systems
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
-- [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_doc
+- [6](https://github.com/MetOffice/um_doc/pull/6) update for vn14.0 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
@@ -59,9 +61,14 @@ Number of open PRs: 3
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/simulation-systems
-Number of open PRs: 2
+Number of open PRs: 3
+- [530](https://github.com/MetOffice/simulation-systems/pull/530) Local deploy config [@yaswant](https://github.com/yaswant)
+- [529](https://github.com/MetOffice/simulation-systems/pull/529) Add GitHub Copilot instructions [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
-- [485](https://github.com/MetOffice/simulation-systems/pull/485) Add Momentum Contributor Licence Agreement (CLA) document [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_doc
+Number of open PRs: 1
+- [6](https://github.com/MetOffice/um_doc/pull/6) update for vn14.0 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
 Number of open PRs: 1
