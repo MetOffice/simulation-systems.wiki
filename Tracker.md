@@ -11,6 +11,9 @@
 ### MetOffice/lfric_apps
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
+### MetOffice/lfric_core
+- [182](https://github.com/MetOffice/lfric_core/pull/182) Codeowners update [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
@@ -49,7 +52,8 @@ Number of open PRs: 1
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-Number of open PRs: 1
+Number of open PRs: 2
+- [182](https://github.com/MetOffice/lfric_core/pull/182) Codeowners update [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 - [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/simit-spack
@@ -59,7 +63,8 @@ Number of open PRs: 3
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 1
+Number of open PRs: 2
+- [147](https://github.com/MetOffice/SimSys_Scripts/pull/147) Workload debug [@jennyhickson](https://github.com/jennyhickson)
 - [146](https://github.com/MetOffice/SimSys_Scripts/pull/146) switch rsyncs [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
