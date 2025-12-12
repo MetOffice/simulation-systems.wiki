@@ -9,16 +9,14 @@
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
+- [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+- [43](https://github.com/MetOffice/lfric_apps/pull/43) fix local build script [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
-
-### MetOffice/lfric_core
-- [182](https://github.com/MetOffice/lfric_core/pull/182) Codeowners update [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simulation-systems
-- [530](https://github.com/MetOffice/simulation-systems/pull/530) Local deploy config [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 
 ### MetOffice/um
@@ -48,12 +46,13 @@ Number of open PRs: 1
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-Number of open PRs: 1
+Number of open PRs: 3
+- [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+- [43](https://github.com/MetOffice/lfric_apps/pull/43) fix local build script [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-Number of open PRs: 2
-- [182](https://github.com/MetOffice/lfric_core/pull/182) Codeowners update [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+Number of open PRs: 1
 - [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/simit-spack
