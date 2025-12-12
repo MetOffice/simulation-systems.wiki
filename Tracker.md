@@ -15,6 +15,7 @@
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simulation-systems
+- [530](https://github.com/MetOffice/simulation-systems/pull/530) Local deploy config [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 
 ### MetOffice/um_doc
@@ -60,8 +61,13 @@ Number of open PRs: 3
 - [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 - [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
+### MetOffice/SimSys_Scripts
+Number of open PRs: 1
+- [146](https://github.com/MetOffice/SimSys_Scripts/pull/146) switch rsyncs [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simulation-systems
-Number of open PRs: 3
+Number of open PRs: 4
+- [531](https://github.com/MetOffice/simulation-systems/pull/531) update um release instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [530](https://github.com/MetOffice/simulation-systems/pull/530) Local deploy config [@yaswant](https://github.com/yaswant)
 - [529](https://github.com/MetOffice/simulation-systems/pull/529) Add GitHub Copilot instructions [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
@@ -71,6 +77,7 @@ Number of open PRs: 1
 - [6](https://github.com/MetOffice/um_doc/pull/6) update for vn14.0 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-Number of open PRs: 1
+Number of open PRs: 2
+- [19](https://github.com/MetOffice/um/pull/19) remove git add [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
