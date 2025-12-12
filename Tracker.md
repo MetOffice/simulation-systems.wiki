@@ -18,9 +18,6 @@
 - [530](https://github.com/MetOffice/simulation-systems/pull/530) Local deploy config [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 
-### MetOffice/um_doc
-- [6](https://github.com/MetOffice/um_doc/pull/6) update for vn14.0 [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/um
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
@@ -72,12 +69,7 @@ Number of open PRs: 4
 - [529](https://github.com/MetOffice/simulation-systems/pull/529) Add GitHub Copilot instructions [@yaswant](https://github.com/yaswant)
 - [494](https://github.com/MetOffice/simulation-systems/pull/494) style: apply PEP8 formatting [@Ekubbo](https://github.com/Ekubbo)
 
-### MetOffice/um_doc
-Number of open PRs: 1
-- [6](https://github.com/MetOffice/um_doc/pull/6) update for vn14.0 [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/um
-Number of open PRs: 2
-- [19](https://github.com/MetOffice/um/pull/19) remove git add [@james-bruten-mo](https://github.com/james-bruten-mo)
+Number of open PRs: 1
 - [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
 
