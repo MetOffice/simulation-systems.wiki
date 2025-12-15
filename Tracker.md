@@ -10,7 +10,6 @@
 
 ### MetOffice/lfric_apps
 - [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-- [43](https://github.com/MetOffice/lfric_apps/pull/43) fix local build script [@james-bruten-mo](https://github.com/james-bruten-mo)
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/simit-spack
