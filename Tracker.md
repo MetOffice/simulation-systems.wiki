@@ -50,7 +50,8 @@ Number of open PRs: 2
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-Number of open PRs: 1
+Number of open PRs: 2
+- [185](https://github.com/MetOffice/lfric_core/pull/185) Add some words about the reason for testing [@MatthewHambley](https://github.com/MatthewHambley)
 - [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/mule
