@@ -172,8 +172,8 @@ One option is to recreate the fork from upstream and manually add branches. Howe
 
 <i>My upstream private repo became public, which detached my fork. I have open PRs I need to preserve. Please reattach my fork to the original network.</i><br/>
 
-Upstream URL: https://github.com/MetOffice/&lt;repo-name&gt;<br/>
-Fork URL: https://github.com/&lt;user&gt;/&lt;repo-name&gt;
+Upstream URL: https://github.com/MetOffice/{repo-name}<br/>
+Fork URL: https://github.com/{user}/{repo-name}
 </p>
 
 This process should usually get resolved within a day.
