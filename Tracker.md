@@ -6,11 +6,10 @@
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/lfric_apps
-- [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
-- [52](https://github.com/MetOffice/lfric_apps/pull/52) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-- [51](https://github.com/MetOffice/lfric_apps/pull/51) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-- [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-- [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
+- [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+- [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+- [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+- [54](https://github.com/MetOffice/lfric_apps/pull/54) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
@@ -42,16 +41,16 @@ Number of open PRs: 1
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-Number of open PRs: 5
+Number of open PRs: 6
+- [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+- [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+- [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+- [54](https://github.com/MetOffice/lfric_apps/pull/54) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 - [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
-- [52](https://github.com/MetOffice/lfric_apps/pull/52) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-- [51](https://github.com/MetOffice/lfric_apps/pull/51) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-- [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-Number of open PRs: 2
-- [185](https://github.com/MetOffice/lfric_core/pull/185) Add some words about the reason for testing [@MatthewHambley](https://github.com/MatthewHambley)
+Number of open PRs: 1
 - [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/mule
