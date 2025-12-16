@@ -9,6 +9,7 @@
 - [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
+- [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 - [52](https://github.com/MetOffice/lfric_apps/pull/52) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [51](https://github.com/MetOffice/lfric_apps/pull/51) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
@@ -47,7 +48,8 @@ Number of open PRs: 1
 - [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-Number of open PRs: 4
+Number of open PRs: 5
+- [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 - [52](https://github.com/MetOffice/lfric_apps/pull/52) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [51](https://github.com/MetOffice/lfric_apps/pull/51) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
