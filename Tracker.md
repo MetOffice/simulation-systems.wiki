@@ -5,18 +5,12 @@
 - [526](https://github.com/MetOffice/fab/pull/526) 525 allow autodetect of fortran compiler wrapper [@hiker](https://github.com/hiker)
 - [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/gcom
-- [1](https://github.com/MetOffice/gcom/pull/1) gcom test suite git [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/lfric_apps
 - [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 - [52](https://github.com/MetOffice/lfric_apps/pull/52) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [51](https://github.com/MetOffice/lfric_apps/pull/51) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 - [44](https://github.com/MetOffice/lfric_apps/pull/44) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 - [36](https://github.com/MetOffice/lfric_apps/pull/36) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
-
-### MetOffice/mule
-- [14](https://github.com/MetOffice/mule/pull/14) add shumlib testing [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 - [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
