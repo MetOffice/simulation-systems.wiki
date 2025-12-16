@@ -161,3 +161,21 @@ Please refer to the timeline in <a href=/MetOffice/simulation-systems/discussion
 We will announce the opportunity to participate during the later part of migration testbed.
 </details>
 
+<details>
+<summary><b>My forked repository got detached from upstream repository following a visibility change (private to public) upstream</b></summary>
+<p>
+The "detached" state is a security feature to isolate private forks when the upstream parent becomes public. <b>Only GitHub staff have the administrative privileges required to manually re-link the repository network while preserving existing PR data and history</b>.
+</p>
+
+<p>
+One option is to recreate the fork from upstream and manually add branches. However, if you already have a lots of develop branches/PRs, its probably best to contact GitHub Support and <a href='https://support.github.com/contact?legacy&subject=Attach%20Fork&tags=rr-forks'>Submit a ticket to reattach your fork with upstream</a> with the following message:<br/>
+
+<i>My upstream private repo became public, which detached my fork. I have open PRs I need to preserve. Please reattach my fork to the original network.</i><br/>
+
+Upstream URL: https://github.com/MetOffice/&lt;repo-name&gt;<br/>
+Fork URL: https://github.com/&lt;user&gt;/&lt;repo-name&gt;
+</p>
+
+This process should usually get resolved within a day.
+
+</details>
