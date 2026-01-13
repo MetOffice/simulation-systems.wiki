@@ -1,145 +1,172 @@
+
 ## PRs need reviewer assignment
-### MetOffice/fab
-- [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
-### MetOffice/gcom
-- [8](https://github.com/MetOffice/gcom/pull/8) 7 - Add routines needed for nudging [@mo-andymalcolm](https://github.com/mo-andymalcolm)
-
-### MetOffice/git_playground
-- [110](https://github.com/MetOffice/git_playground/pull/110) Demonstrate from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [109](https://github.com/MetOffice/git_playground/pull/109) make a change [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/lfric_apps
-- [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
-- [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
-
-### MetOffice/lfric_core
-- [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
-- [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
-- [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
-
-### MetOffice/simit-spack
-- [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/SimSys_Scripts
-- [158](https://github.com/MetOffice/SimSys_Scripts/pull/158) Fix suite report [@Pierre-siddall](https://github.com/Pierre-siddall)
-
-### MetOffice/um
-- [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
-
+| MetOffice/fab |
+|---|
+| [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa) |
+|---|
+| MetOffice/gcom |
+|---|
+| [8](https://github.com/MetOffice/gcom/pull/8) 7 - Add routines needed for nudging [@mo-andymalcolm](https://github.com/mo-andymalcolm) |
+|---|
+| MetOffice/git_playground |
+|---|
+| [110](https://github.com/MetOffice/git_playground/pull/110) Demonstrate from stable [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [109](https://github.com/MetOffice/git_playground/pull/109) make a change [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
+| MetOffice/lfric_apps |
+|---|
+| [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh) |
+| [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian) |
+|---|
+| MetOffice/lfric_core |
+|---|
+| [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone) |
+| [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh) |
+| [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner) |
+|---|
+| MetOffice/simit-spack |
+|---|
+| [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa) |
+|---|
+| MetOffice/SimSys_Scripts |
+|---|
+| [158](https://github.com/MetOffice/SimSys_Scripts/pull/158) Fix suite report [@Pierre-siddall](https://github.com/Pierre-siddall) |
+|---|
+| MetOffice/um |
+|---|
+| [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker) |
+|---|
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-Number of open PRs: 1
-- [7](https://github.com/MetOffice/casim/pull/7) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [7](https://github.com/MetOffice/casim/pull/7) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/fab
-Number of open PRs: 4
-- [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
-- [531](https://github.com/MetOffice/fab/pull/531) 528 site specific defaults [@hiker](https://github.com/hiker)
-- [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
-- [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
+|Number of open PRs: 4|
+|---|
+| [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley) |
+| [531](https://github.com/MetOffice/fab/pull/531) 528 site specific defaults [@hiker](https://github.com/hiker) |
+| [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker) |
+| [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa) |
+|---|
 ### MetOffice/gcom
-Number of open PRs: 2
-- [9](https://github.com/MetOffice/gcom/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [8](https://github.com/MetOffice/gcom/pull/8) 7 - Add routines needed for nudging [@mo-andymalcolm](https://github.com/mo-andymalcolm)
-
+|Number of open PRs: 2|
+|---|
+| [9](https://github.com/MetOffice/gcom/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [8](https://github.com/MetOffice/gcom/pull/8) 7 - Add routines needed for nudging [@mo-andymalcolm](https://github.com/mo-andymalcolm) |
+|---|
 ### MetOffice/git_playground
-Number of open PRs: 3
-- [110](https://github.com/MetOffice/git_playground/pull/110) Demonstrate from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [109](https://github.com/MetOffice/git_playground/pull/109) make a change [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 3|
+|---|
+| [110](https://github.com/MetOffice/git_playground/pull/110) Demonstrate from stable [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [109](https://github.com/MetOffice/git_playground/pull/109) make a change [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/jules
-Number of open PRs: 2
-- [27](https://github.com/MetOffice/jules/pull/27) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
-
+|Number of open PRs: 2|
+|---|
+| [27](https://github.com/MetOffice/jules/pull/27) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH) |
+|---|
 ### MetOffice/lfric_apps
-Number of open PRs: 19
-- [117](https://github.com/MetOffice/lfric_apps/pull/117) Add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
-- [95](https://github.com/MetOffice/lfric_apps/pull/95) extract_science.py rebuild fix [@bblay-mo](https://github.com/bblay-mo)
-- [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
-- [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
-- [83](https://github.com/MetOffice/lfric_apps/pull/83) Update UKCA initialisation for dust only to include segment size [@oakleybrunt](https://github.com/oakleybrunt)
-- [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
-- [80](https://github.com/MetOffice/lfric_apps/pull/80) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO)
-- [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
-- [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall)
-- [72](https://github.com/MetOffice/lfric_apps/pull/72) Introducing cache for adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-- [71](https://github.com/MetOffice/lfric_apps/pull/71) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-- [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-- [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-- [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-- [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-- [54](https://github.com/MetOffice/lfric_apps/pull/54) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
-- [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
-
+|Number of open PRs: 19|
+|---|
+| [117](https://github.com/MetOffice/lfric_apps/pull/117) Add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426) |
+| [95](https://github.com/MetOffice/lfric_apps/pull/95) extract_science.py rebuild fix [@bblay-mo](https://github.com/bblay-mo) |
+| [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt) |
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh) |
+| [83](https://github.com/MetOffice/lfric_apps/pull/83) Update UKCA initialisation for dust only to include segment size [@oakleybrunt](https://github.com/oakleybrunt) |
+| [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh) |
+| [80](https://github.com/MetOffice/lfric_apps/pull/80) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO) |
+| [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh) |
+| [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall) |
+| [72](https://github.com/MetOffice/lfric_apps/pull/72) Introducing cache for adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO) |
+| [71](https://github.com/MetOffice/lfric_apps/pull/71) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO) |
+| [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu) |
+| [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent) |
+| [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent) |
+| [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) |
+| [54](https://github.com/MetOffice/lfric_apps/pull/54) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner) |
+| [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian) |
+|---|
 ### MetOffice/lfric_core
-Number of open PRs: 10
-- [214](https://github.com/MetOffice/lfric_core/pull/214) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
-- [211](https://github.com/MetOffice/lfric_core/pull/211) Reformat pull request template [@yaswant](https://github.com/yaswant)
-- [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
-- [202](https://github.com/MetOffice/lfric_core/pull/202) Verniered time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
-- [201](https://github.com/MetOffice/lfric_core/pull/201) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO)
-- [200](https://github.com/MetOffice/lfric_core/pull/200) new caliper locations from performance indicator 2025 [@mo-marqh](https://github.com/mo-marqh)
-- [198](https://github.com/MetOffice/lfric_core/pull/198) Reusing xt xmap [@mike-hobson](https://github.com/mike-hobson)
-- [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
-- [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
-
+|Number of open PRs: 10|
+|---|
+| [214](https://github.com/MetOffice/lfric_core/pull/214) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone) |
+| [211](https://github.com/MetOffice/lfric_core/pull/211) Reformat pull request template [@yaswant](https://github.com/yaswant) |
+| [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh) |
+| [202](https://github.com/MetOffice/lfric_core/pull/202) Verniered time calipers pi25 [@mo-marqh](https://github.com/mo-marqh) |
+| [201](https://github.com/MetOffice/lfric_core/pull/201) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO) |
+| [200](https://github.com/MetOffice/lfric_core/pull/200) new caliper locations from performance indicator 2025 [@mo-marqh](https://github.com/mo-marqh) |
+| [198](https://github.com/MetOffice/lfric_core/pull/198) Reusing xt xmap [@mike-hobson](https://github.com/mike-hobson) |
+| [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner) |
+| [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong) |
+|---|
 ### MetOffice/moci
-Number of open PRs: 1
-- [9](https://github.com/MetOffice/moci/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [9](https://github.com/MetOffice/moci/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/monc
-Number of open PRs: 1
-- [1](https://github.com/MetOffice/monc/pull/1) add files for monc [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [1](https://github.com/MetOffice/monc/pull/1) add files for monc [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/mule
-Number of open PRs: 1
-- [15](https://github.com/MetOffice/mule/pull/15) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [15](https://github.com/MetOffice/mule/pull/15) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/shumlib
-Number of open PRs: 1
-- [17](https://github.com/MetOffice/shumlib/pull/17) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [17](https://github.com/MetOffice/shumlib/pull/17) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/simit-spack
-Number of open PRs: 4
-- [149](https://github.com/MetOffice/simit-spack/pull/149) WIP gitlab & xios3 [@mo-marqh](https://github.com/mo-marqh)
-- [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-- [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
-- [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-
+|Number of open PRs: 4|
+|---|
+| [149](https://github.com/MetOffice/simit-spack/pull/149) WIP gitlab & xios3 [@mo-marqh](https://github.com/mo-marqh) |
+| [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa) |
+| [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick) |
+| [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent) |
+|---|
 ### MetOffice/SimSys_Scripts
-Number of open PRs: 5
-- [162](https://github.com/MetOffice/SimSys_Scripts/pull/162) bump timeout [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [160](https://github.com/MetOffice/SimSys_Scripts/pull/160) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [158](https://github.com/MetOffice/SimSys_Scripts/pull/158) Fix suite report [@Pierre-siddall](https://github.com/Pierre-siddall)
-- [155](https://github.com/MetOffice/SimSys_Scripts/pull/155) Milestone manager [@jennyhickson](https://github.com/jennyhickson)
-- [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
-
+|Number of open PRs: 5|
+|---|
+| [162](https://github.com/MetOffice/SimSys_Scripts/pull/162) bump timeout [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [160](https://github.com/MetOffice/SimSys_Scripts/pull/160) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [158](https://github.com/MetOffice/SimSys_Scripts/pull/158) Fix suite report [@Pierre-siddall](https://github.com/Pierre-siddall) |
+| [155](https://github.com/MetOffice/SimSys_Scripts/pull/155) Milestone manager [@jennyhickson](https://github.com/jennyhickson) |
+| [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp) |
+|---|
 ### MetOffice/simulation-systems
-Number of open PRs: 1
-- [551](https://github.com/MetOffice/simulation-systems/pull/551) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [551](https://github.com/MetOffice/simulation-systems/pull/551) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/socrates
-Number of open PRs: 1
-- [11](https://github.com/MetOffice/socrates/pull/11) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [11](https://github.com/MetOffice/socrates/pull/11) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/um_aux
-Number of open PRs: 1
-- [2](https://github.com/MetOffice/um_aux/pull/2) Add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [2](https://github.com/MetOffice/um_aux/pull/2) Add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/um_doc
-Number of open PRs: 1
-- [10](https://github.com/MetOffice/um_doc/pull/10) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-
+|Number of open PRs: 1|
+|---|
+| [10](https://github.com/MetOffice/um_doc/pull/10) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+|---|
 ### MetOffice/um
-Number of open PRs: 2
-- [21](https://github.com/MetOffice/um/pull/21) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-- [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker)
-
+|Number of open PRs: 2|
+|---|
+| [21](https://github.com/MetOffice/um/pull/21) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo) |
+| [10](https://github.com/MetOffice/um/pull/10) Add fab script [@hiker](https://github.com/hiker) |
+|---|
