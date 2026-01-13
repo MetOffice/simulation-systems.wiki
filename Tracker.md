@@ -5,11 +5,6 @@
 |:---
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/gcom
-|Num PRs: 1
-|:---
-| [8](https://github.com/MetOffice/gcom/pull/8) 7 - Add routines needed for nudging [@mo-andymalcolm](https://github.com/mo-andymalcolm)
-
 ### MetOffice/git_playground
 |Num PRs: 3
 |:---
