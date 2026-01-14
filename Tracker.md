@@ -34,11 +34,6 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [158](https://github.com/MetOffice/SimSys_Scripts/pull/158) Fix suite report [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/um
 |Num PRs: 1
 |:---
@@ -78,7 +73,7 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
 | [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
@@ -95,7 +90,6 @@
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall)
 | [72](https://github.com/MetOffice/lfric_apps/pull/72) Introducing cache for adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-| [71](https://github.com/MetOffice/lfric_apps/pull/71) Fixing adjoint failures with transport log_space config variable set to true [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 | [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -104,8 +98,9 @@
 | [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 10
+|Number of open PRs: 11
 |:---
+| [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [214](https://github.com/MetOffice/lfric_core/pull/214) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [211](https://github.com/MetOffice/lfric_core/pull/211) Reformat pull request template [@yaswant](https://github.com/yaswant)
@@ -148,20 +143,22 @@
 ### MetOffice/SimSys_Scripts
 |Number of open PRs: 5
 |:---
+| [164](https://github.com/MetOffice/SimSys_Scripts/pull/164) Refactor run_command error handling [@yaswant](https://github.com/yaswant)
 | [162](https://github.com/MetOffice/SimSys_Scripts/pull/162) bump timeout [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [160](https://github.com/MetOffice/SimSys_Scripts/pull/160) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [158](https://github.com/MetOffice/SimSys_Scripts/pull/158) Fix suite report [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [155](https://github.com/MetOffice/SimSys_Scripts/pull/155) Milestone manager [@jennyhickson](https://github.com/jennyhickson)
 | [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [555](https://github.com/MetOffice/simulation-systems/pull/555) add changes [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [551](https://github.com/MetOffice/simulation-systems/pull/551) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/socrates
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [12](https://github.com/MetOffice/socrates/pull/12) Tidy up references to FCM [@mo-jmanners](https://github.com/mo-jmanners)
 | [11](https://github.com/MetOffice/socrates/pull/11) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um_aux
