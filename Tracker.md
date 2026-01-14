@@ -13,8 +13,9 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [121](https://github.com/MetOffice/lfric_apps/pull/121) get errors from extract_source [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 
@@ -74,8 +75,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 19
+|Number of open PRs: 20
 |:---
+| [121](https://github.com/MetOffice/lfric_apps/pull/121) get errors from extract_source [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [117](https://github.com/MetOffice/lfric_apps/pull/117) Add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
 | [95](https://github.com/MetOffice/lfric_apps/pull/95) extract_science.py rebuild fix [@bblay-mo](https://github.com/bblay-mo)
