@@ -15,18 +15,24 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 11
 |:---
+| [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
+| [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
+| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
+| [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -35,6 +41,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [164](https://github.com/MetOffice/SimSys_Scripts/pull/164) Refactor run_command error handling [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -78,9 +89,12 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 25
+|Number of open PRs: 28
 |:---
-| [140](https://github.com/MetOffice/lfric_apps/pull/140) Add workflow to block direct merges to the stable branch [@yaswant](https://github.com/yaswant)
+| [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
+| [143](https://github.com/MetOffice/lfric_apps/pull/143) Fix coupled model with 32bit compilation [@timgraham-Met](https://github.com/timgraham-Met)
+| [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
