@@ -15,7 +15,7 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-|Num PRs: 10
+|Num PRs: 11
 |:---
 | [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
@@ -26,11 +26,13 @@
 | [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
+| [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
 | [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 6
 |:---
+| [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
 | [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -59,8 +61,9 @@
 | [7](https://github.com/MetOffice/casim/pull/7) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [541](https://github.com/MetOffice/fab/pull/541) Test picasso build [@yaswant](https://github.com/yaswant)
 | [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
 | [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
@@ -89,7 +92,7 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 28
+|Number of open PRs: 29
 |:---
 | [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
@@ -113,6 +116,7 @@
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall)
 | [72](https://github.com/MetOffice/lfric_apps/pull/72) Introducing cache for adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
 | [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 | [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -121,8 +125,9 @@
 | [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 13
+|Number of open PRs: 14
 |:---
+| [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
 | [220](https://github.com/MetOffice/lfric_core/pull/220) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 | [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
