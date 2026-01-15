@@ -1,8 +1,10 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 1
+|Num PRs: 3
 |:---
+| [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
+| [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
@@ -47,8 +49,10 @@
 | [7](https://github.com/MetOffice/casim/pull/7) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/fab
-|Number of open PRs: 4
+|Number of open PRs: 6
 |:---
+| [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
+| [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
 | [531](https://github.com/MetOffice/fab/pull/531) 528 site specific defaults [@hiker](https://github.com/hiker)
 | [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
