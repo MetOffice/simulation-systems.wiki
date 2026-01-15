@@ -15,9 +15,8 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
-|Num PRs: 11
+|Num PRs: 10
 |:---
-| [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
@@ -30,11 +29,12 @@
 | [53](https://github.com/MetOffice/lfric_apps/pull/53) Additional PC2 optimisations for NG-ARCH [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
+| [201](https://github.com/MetOffice/lfric_core/pull/201) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/simit-spack
