@@ -10,8 +10,8 @@
 ### MetOffice/git_playground
 |Num PRs: 3
 |:---
-| [110](https://github.com/MetOffice/git_playground/pull/110) Demonstrate from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [109](https://github.com/MetOffice/git_playground/pull/109) make a change [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [115](https://github.com/MetOffice/git_playground/pull/115) Test from main [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [114](https://github.com/MetOffice/git_playground/pull/114) Test cla from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_apps
@@ -67,8 +67,8 @@
 ### MetOffice/git_playground
 |Number of open PRs: 3
 |:---
-| [110](https://github.com/MetOffice/git_playground/pull/110) Demonstrate from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [109](https://github.com/MetOffice/git_playground/pull/109) make a change [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [115](https://github.com/MetOffice/git_playground/pull/115) Test from main [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [114](https://github.com/MetOffice/git_playground/pull/114) Test cla from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
@@ -162,9 +162,8 @@
 | [551](https://github.com/MetOffice/simulation-systems/pull/551) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/socrates
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [12](https://github.com/MetOffice/socrates/pull/12) Tidy up references to FCM [@mo-jmanners](https://github.com/mo-jmanners)
 | [11](https://github.com/MetOffice/socrates/pull/11) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um_aux
