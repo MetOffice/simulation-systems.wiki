@@ -17,13 +17,13 @@
 ### MetOffice/lfric_apps
 |Num PRs: 11
 |:---
-| [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
+| [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [143](https://github.com/MetOffice/lfric_apps/pull/143) Fix coupled model with 32bit compilation [@timgraham-Met](https://github.com/timgraham-Met)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
-| [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
@@ -87,8 +87,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 30
 |:---
+| [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [144](https://github.com/MetOffice/lfric_apps/pull/144) buffer_size_factor: fix broken XIOS attribute name in XML configs [@mo-marqh](https://github.com/mo-marqh)
 | [143](https://github.com/MetOffice/lfric_apps/pull/143) Fix coupled model with 32bit compilation [@timgraham-Met](https://github.com/timgraham-Met)
@@ -166,9 +167,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [162](https://github.com/MetOffice/SimSys_Scripts/pull/162) bump timeout [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [160](https://github.com/MetOffice/SimSys_Scripts/pull/160) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [155](https://github.com/MetOffice/SimSys_Scripts/pull/155) Milestone manager [@jennyhickson](https://github.com/jennyhickson)
 | [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
