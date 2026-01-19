@@ -20,8 +20,9 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 9
+|Num PRs: 10
 |:---
+| [156](https://github.com/MetOffice/lfric_apps/pull/156) Align jedi_lfric_tests linear model/adjoint testing to adjoint_tests and linear_model [@tom-j-h](https://github.com/tom-j-h)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
@@ -96,6 +97,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [156](https://github.com/MetOffice/lfric_apps/pull/156) Align jedi_lfric_tests linear model/adjoint testing to adjoint_tests and linear_model [@tom-j-h](https://github.com/tom-j-h)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -125,11 +127,11 @@
 | [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [54](https://github.com/MetOffice/lfric_apps/pull/54) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 16
 |:---
+| [227](https://github.com/MetOffice/lfric_core/pull/227) Avoid `panel_decomposition_mod` causing a divide-by-zero [@tom-j-h](https://github.com/tom-j-h)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
 | [220](https://github.com/MetOffice/lfric_core/pull/220) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
