@@ -42,6 +42,11 @@
 | [201](https://github.com/MetOffice/lfric_core/pull/201) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
+### MetOffice/moci
+|Num PRs: 1
+|:---
+| [16](https://github.com/MetOffice/moci/pull/16) Add CR checking workflow to CI/CD Pipeline [@Pierre-siddall](https://github.com/Pierre-siddall)
+
 ### MetOffice/simit-spack
 |Num PRs: 1
 |:---
@@ -142,8 +147,9 @@
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/moci
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [16](https://github.com/MetOffice/moci/pull/16) Add CR checking workflow to CI/CD Pipeline [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [9](https://github.com/MetOffice/moci/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/monc
