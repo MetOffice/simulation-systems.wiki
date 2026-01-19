@@ -20,15 +20,13 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 11
+|Num PRs: 9
 |:---
-| [155](https://github.com/MetOffice/lfric_apps/pull/155) Sign contributors [@mo-alistairp](https://github.com/mo-alistairp)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
-| [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
@@ -48,6 +46,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -93,7 +96,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [155](https://github.com/MetOffice/lfric_apps/pull/155) Sign contributors [@mo-alistairp](https://github.com/mo-alistairp)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -123,6 +125,7 @@
 | [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [54](https://github.com/MetOffice/lfric_apps/pull/54) Removing populate_graph_lfricinputs.cylc [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
@@ -144,8 +147,9 @@
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/moci
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [17](https://github.com/MetOffice/moci/pull/17) Move pylint.rc [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [9](https://github.com/MetOffice/moci/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/monc
