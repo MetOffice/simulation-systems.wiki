@@ -20,16 +20,22 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 10
+|Num PRs: 16
 |:---
+| [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [156](https://github.com/MetOffice/lfric_apps/pull/156) Align jedi_lfric_tests linear model/adjoint testing to adjoint_tests and linear_model [@tom-j-h](https://github.com/tom-j-h)
+| [154](https://github.com/MetOffice/lfric_apps/pull/154) Linear 32bit [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
+| [117](https://github.com/MetOffice/lfric_apps/pull/117) Add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
+| [83](https://github.com/MetOffice/lfric_apps/pull/83) Update UKCA initialisation for dust only to include segment size [@oakleybrunt](https://github.com/oakleybrunt)
+| [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
+| [80](https://github.com/MetOffice/lfric_apps/pull/80) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
@@ -97,7 +103,9 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [156](https://github.com/MetOffice/lfric_apps/pull/156) Align jedi_lfric_tests linear model/adjoint testing to adjoint_tests and linear_model [@tom-j-h](https://github.com/tom-j-h)
+| [154](https://github.com/MetOffice/lfric_apps/pull/154) Linear 32bit [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -125,11 +133,9 @@
 | [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
 | [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 | [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [56](https://github.com/MetOffice/lfric_apps/pull/56) Transmute explicit no Transformation list and global.py [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [55](https://github.com/MetOffice/lfric_apps/pull/55) Generation of lfric2lfric lbcs [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 15
 |:---
 | [227](https://github.com/MetOffice/lfric_core/pull/227) Avoid `panel_decomposition_mod` causing a divide-by-zero [@tom-j-h](https://github.com/tom-j-h)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
@@ -144,7 +150,6 @@
 | [202](https://github.com/MetOffice/lfric_core/pull/202) Verniered time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [201](https://github.com/MetOffice/lfric_core/pull/201) Timing Mod wrapper rewrite [@jedbakerMO](https://github.com/jedbakerMO)
 | [200](https://github.com/MetOffice/lfric_core/pull/200) new caliper locations from performance indicator 2025 [@mo-marqh](https://github.com/mo-marqh)
-| [198](https://github.com/MetOffice/lfric_core/pull/198) Reusing xt xmap [@mike-hobson](https://github.com/mike-hobson)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
