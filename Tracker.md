@@ -149,9 +149,8 @@
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/moci
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [17](https://github.com/MetOffice/moci/pull/17) Move pylint.rc [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [9](https://github.com/MetOffice/moci/pull/9) add project workflow [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/monc
