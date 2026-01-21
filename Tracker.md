@@ -59,6 +59,11 @@
 |:---
 | [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
 
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [14](https://github.com/MetOffice/socrates/pull/14) Update Total Internal Partition Sums for HITRAN2024 [@mo-jmanners](https://github.com/mo-jmanners)
+
 ### MetOffice/um
 |Num PRs: 1
 |:---
@@ -96,6 +101,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [173](https://github.com/MetOffice/lfric_apps/pull/173) update jedi owners [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -125,7 +131,6 @@
 | [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 13
@@ -161,6 +166,11 @@
 |Number of open PRs: 1
 |:---
 | [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
+
+### MetOffice/socrates
+|Number of open PRs: 1
+|:---
+| [14](https://github.com/MetOffice/socrates/pull/14) Update Total Internal Partition Sums for HITRAN2024 [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/um
 |Number of open PRs: 1
