@@ -28,16 +28,17 @@
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
-| [83](https://github.com/MetOffice/lfric_apps/pull/83) Update UKCA initialisation for dust only to include segment size [@oakleybrunt](https://github.com/oakleybrunt)
 | [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
+| [211](https://github.com/MetOffice/lfric_core/pull/211) Reformat pull request template [@yaswant](https://github.com/yaswant)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
@@ -113,20 +114,21 @@
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
 | [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
-| [95](https://github.com/MetOffice/lfric_apps/pull/95) extract_science.py rebuild fix [@bblay-mo](https://github.com/bblay-mo)
 | [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
-| [83](https://github.com/MetOffice/lfric_apps/pull/83) Update UKCA initialisation for dust only to include segment size [@oakleybrunt](https://github.com/oakleybrunt)
 | [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall)
 | [72](https://github.com/MetOffice/lfric_apps/pull/72) Introducing cache for adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
+| [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
+| [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 13
+|Number of open PRs: 14
 |:---
+| [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
 | [228](https://github.com/MetOffice/lfric_core/pull/228) Update exchange_map_collection with copyright header [@mike-hobson](https://github.com/mike-hobson)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
