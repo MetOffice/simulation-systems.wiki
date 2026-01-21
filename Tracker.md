@@ -20,9 +20,12 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 10
+|Num PRs: 12
 |:---
+| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
+| [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [163](https://github.com/MetOffice/lfric_apps/pull/163) C224 adjoint tests in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [161](https://github.com/MetOffice/lfric_apps/pull/161) Adjoint test initialised from realistic increment in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
@@ -31,14 +34,13 @@
 | [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
 |:---
+| [229](https://github.com/MetOffice/lfric_core/pull/229) Allow computation and storage of height at W0 [@tommbendall](https://github.com/tommbendall)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
-| [211](https://github.com/MetOffice/lfric_core/pull/211) Reformat pull request template [@yaswant](https://github.com/yaswant)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
@@ -94,7 +96,11 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
+| [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
+| [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [163](https://github.com/MetOffice/lfric_apps/pull/163) C224 adjoint tests in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [162](https://github.com/MetOffice/lfric_apps/pull/162) Reenable incremental builds [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [161](https://github.com/MetOffice/lfric_apps/pull/161) Adjoint test initialised from realistic increment in jelf [@tom-j-h](https://github.com/tom-j-h)
@@ -120,15 +126,13 @@
 | [79](https://github.com/MetOffice/lfric_apps/pull/79) Time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
 | [75](https://github.com/MetOffice/lfric_apps/pull/75) update gitignore [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [74](https://github.com/MetOffice/lfric_apps/pull/74) Fix Gungho Plots [@tommbendall](https://github.com/tommbendall)
-| [72](https://github.com/MetOffice/lfric_apps/pull/72) Introducing cache for adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-| [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
-| [65](https://github.com/MetOffice/lfric_apps/pull/65) Stochastic Physics CPU and GPU Optimizations - NGARCH [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-| [57](https://github.com/MetOffice/lfric_apps/pull/57) Some of Boundary Layer PSyclone-d [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 14
+|Number of open PRs: 13
 |:---
+| [233](https://github.com/MetOffice/lfric_core/pull/233) Verniered Calipers performance 25 core [@mo-marqh](https://github.com/mo-marqh)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
+| [229](https://github.com/MetOffice/lfric_core/pull/229) Allow computation and storage of height at W0 [@tommbendall](https://github.com/tommbendall)
 | [228](https://github.com/MetOffice/lfric_core/pull/228) Update exchange_map_collection with copyright header [@mike-hobson](https://github.com/mike-hobson)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
@@ -136,10 +140,7 @@
 | [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
-| [211](https://github.com/MetOffice/lfric_core/pull/211) Reformat pull request template [@yaswant](https://github.com/yaswant)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
-| [202](https://github.com/MetOffice/lfric_core/pull/202) Verniered time calipers pi25 [@mo-marqh](https://github.com/mo-marqh)
-| [200](https://github.com/MetOffice/lfric_core/pull/200) new caliper locations from performance indicator 2025 [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
@@ -157,9 +158,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [155](https://github.com/MetOffice/SimSys_Scripts/pull/155) Milestone manager [@jennyhickson](https://github.com/jennyhickson)
 | [153](https://github.com/MetOffice/SimSys_Scripts/pull/153) Umdp3 checker in python [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/um
