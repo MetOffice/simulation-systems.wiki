@@ -20,14 +20,12 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 12
+|Num PRs: 10
 |:---
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
-| [163](https://github.com/MetOffice/lfric_apps/pull/163) C224 adjoint tests in jelf [@tom-j-h](https://github.com/tom-j-h)
-| [161](https://github.com/MetOffice/lfric_apps/pull/161) Adjoint test initialised from realistic increment in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [99](https://github.com/MetOffice/lfric_apps/pull/99) Gregory-Rowntree convection - PSyclone optimisation and conversion from CELL_COLUMN to DOMAIN kernel [@ricky-lv426](https://github.com/ricky-lv426)
