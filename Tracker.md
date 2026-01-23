@@ -7,6 +7,13 @@
 | [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/git_playground
+|Num PRs: 3
+|:---
+| [115](https://github.com/MetOffice/git_playground/pull/115) Test from main [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [114](https://github.com/MetOffice/git_playground/pull/114) Test cla from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/jules
 |Num PRs: 1
 |:---
@@ -15,11 +22,11 @@
 ### MetOffice/lfric_apps
 |Num PRs: 10
 |:---
-| [177](https://github.com/MetOffice/lfric_apps/pull/177) Solver improvements [@thomasmelvin](https://github.com/thomasmelvin)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [173](https://github.com/MetOffice/lfric_apps/pull/173) update jedi owners [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
+| [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [163](https://github.com/MetOffice/lfric_apps/pull/163) C224 adjoint tests in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
@@ -27,19 +34,13 @@
 | [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Num PRs: 6
+|Num PRs: 5
 |:---
-| [233](https://github.com/MetOffice/lfric_core/pull/233) Verniered Calipers performance 25 core [@mo-marqh](https://github.com/mo-marqh)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
-
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [1](https://github.com/MetOffice/monc/pull/1) add files for monc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 |Num PRs: 1
@@ -73,12 +74,6 @@
 | [115](https://github.com/MetOffice/git_playground/pull/115) Test from main [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [114](https://github.com/MetOffice/git_playground/pull/114) Test cla from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/jules
-|Number of open PRs: 2
-|:---
-| [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
-| [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
@@ -115,10 +110,9 @@
 | [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 14
 |:---
 | [237](https://github.com/MetOffice/lfric_core/pull/237) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
-| [233](https://github.com/MetOffice/lfric_core/pull/233) Verniered Calipers performance 25 core [@mo-marqh](https://github.com/mo-marqh)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [229](https://github.com/MetOffice/lfric_core/pull/229) Allow computation and storage of height at W0 [@tommbendall](https://github.com/tommbendall)
@@ -150,11 +144,6 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 | [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-
-### MetOffice/socrates
-|Number of open PRs: 1
-|:---
-| [14](https://github.com/MetOffice/socrates/pull/14) Update Total Internal Partition Sums for HITRAN2024 [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/um
 |Number of open PRs: 1
