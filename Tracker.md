@@ -156,6 +156,11 @@
 | [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
+### MetOffice/SimSys_Scripts
+|Number of open PRs: 1
+|:---
+| [168](https://github.com/MetOffice/SimSys_Scripts/pull/168) Copy overwrite changes [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/socrates
 |Number of open PRs: 1
 |:---
