@@ -81,9 +81,8 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [35](https://github.com/MetOffice/jules/pull/35) Rose stem fixes for cehwl site [@ppharris](https://github.com/ppharris)
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
