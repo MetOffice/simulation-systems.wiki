@@ -20,12 +20,11 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 11
+|Num PRs: 10
 |:---
 | [183](https://github.com/MetOffice/lfric_apps/pull/183) Remove use of deprecated XIOS context API [@EdHone](https://github.com/EdHone)
 | [173](https://github.com/MetOffice/lfric_apps/pull/173) update jedi owners [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
@@ -120,8 +119,9 @@
 | [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 16
 |:---
+| [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
 | [244](https://github.com/MetOffice/lfric_core/pull/244) Correction to team in code owner file [@tommbendall](https://github.com/tommbendall)
 | [237](https://github.com/MetOffice/lfric_core/pull/237) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
