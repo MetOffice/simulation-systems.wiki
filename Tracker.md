@@ -21,12 +21,11 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 10
+|Num PRs: 9
 |:---
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
-| [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
@@ -171,6 +170,11 @@
 |Number of open PRs: 1
 |:---
 | [168](https://github.com/MetOffice/SimSys_Scripts/pull/168) Copy overwrite changes [@james-bruten-mo](https://github.com/james-bruten-mo)
+
+### MetOffice/simulation-systems
+|Number of open PRs: 1
+|:---
+| [565](https://github.com/MetOffice/simulation-systems/pull/565) Update README to add SimSys repository list [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
 |Number of open PRs: 1
