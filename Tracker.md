@@ -15,29 +15,30 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 11
+|Num PRs: 12
 |:---
-| [173](https://github.com/MetOffice/lfric_apps/pull/173) update jedi owners [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
-| [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [156](https://github.com/MetOffice/lfric_apps/pull/156) Align jedi_lfric_tests linear model/adjoint testing to adjoint_tests and linear_model [@tom-j-h](https://github.com/tom-j-h)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
+| [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
 | [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
+| [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [244](https://github.com/MetOffice/lfric_core/pull/244) Correction to team in code owner file [@tommbendall](https://github.com/tommbendall)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -51,6 +52,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [14](https://github.com/MetOffice/socrates/pull/14) Update Total Internal Partition Sums for HITRAN2024 [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -81,8 +87,9 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
@@ -93,7 +100,6 @@
 | [177](https://github.com/MetOffice/lfric_apps/pull/177) Solver improvements [@thomasmelvin](https://github.com/thomasmelvin)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [174](https://github.com/MetOffice/lfric_apps/pull/174) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
-| [173](https://github.com/MetOffice/lfric_apps/pull/173) update jedi owners [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -119,17 +125,18 @@
 | [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
 | [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
+| [82](https://github.com/MetOffice/lfric_apps/pull/82) Performance test config [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
 |:---
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
-| [244](https://github.com/MetOffice/lfric_core/pull/244) Correction to team in code owner file [@tommbendall](https://github.com/tommbendall)
 | [237](https://github.com/MetOffice/lfric_core/pull/237) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [229](https://github.com/MetOffice/lfric_core/pull/229) Allow computation and storage of height at W0 [@tommbendall](https://github.com/tommbendall)
 | [228](https://github.com/MetOffice/lfric_core/pull/228) Update exchange_map_collection with copyright header [@mike-hobson](https://github.com/mike-hobson)
+| [223](https://github.com/MetOffice/lfric_core/pull/223) Add GH_SCALAR_ARRAY to argument_mod [@mo-alistairp](https://github.com/mo-alistairp)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
 | [220](https://github.com/MetOffice/lfric_core/pull/220) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
