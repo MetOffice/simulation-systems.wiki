@@ -40,11 +40,6 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
-### MetOffice/moci
-|Num PRs: 1
-|:---
-| [19](https://github.com/MetOffice/moci/pull/19) Move shell out commands into separate library [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/monc
 |Num PRs: 1
 |:---
@@ -150,11 +145,6 @@
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
 
-### MetOffice/moci
-|Number of open PRs: 1
-|:---
-| [19](https://github.com/MetOffice/moci/pull/19) Move shell out commands into separate library [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/monc
 |Number of open PRs: 1
 |:---
@@ -169,8 +159,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [169](https://github.com/MetOffice/SimSys_Scripts/pull/169) Suite merge script [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [168](https://github.com/MetOffice/SimSys_Scripts/pull/168) Copy overwrite changes [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
