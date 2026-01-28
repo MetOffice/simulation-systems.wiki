@@ -22,13 +22,12 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 12
+|Num PRs: 11
 |:---
 | [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
 | [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
@@ -130,8 +129,9 @@
 | [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 19
 |:---
+| [251](https://github.com/MetOffice/lfric_core/pull/251) Mpifort makefile [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
 | [248](https://github.com/MetOffice/lfric_core/pull/248) Add support for the test suite on monsoon 3 [@t00sa](https://github.com/t00sa)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
