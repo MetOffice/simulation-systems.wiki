@@ -24,6 +24,8 @@
 ### MetOffice/lfric_apps
 |Num PRs: 11
 |:---
+| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
+| [190](https://github.com/MetOffice/lfric_apps/pull/190) Update gitattributes diff to fortran-free-form [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
 | [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
@@ -33,35 +35,25 @@
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
-| [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
-| [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 5
 |:---
+| [253](https://github.com/MetOffice/lfric_core/pull/253) Change gitattributes diff to fortran-free-form [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
+| [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
-
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [1](https://github.com/MetOffice/monc/pull/1) add files for monc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/SimSys_Scripts
+### MetOffice/ukca
 |Num PRs: 1
 |:---
-| [169](https://github.com/MetOffice/SimSys_Scripts/pull/169) Suite merge script [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/socrates
-|Num PRs: 1
-|:---
-| [14](https://github.com/MetOffice/socrates/pull/14) Update Total Internal Partition Sums for HITRAN2024 [@mo-jmanners](https://github.com/mo-jmanners)
+| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -88,16 +80,21 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
+| [39](https://github.com/MetOffice/jules/pull/39) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
+| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
+| [190](https://github.com/MetOffice/lfric_apps/pull/190) Update gitattributes diff to fortran-free-form [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
+| [186](https://github.com/MetOffice/lfric_apps/pull/186) Log to rank zero only by default [@tommbendall](https://github.com/tommbendall)
 | [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
 | [182](https://github.com/MetOffice/lfric_apps/pull/182) Linear and adjoint boundary layer physics [@tom-j-h](https://github.com/tom-j-h)
 | [177](https://github.com/MetOffice/lfric_apps/pull/177) Solver improvements [@thomasmelvin](https://github.com/thomasmelvin)
@@ -123,15 +120,11 @@
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
-| [133](https://github.com/MetOffice/lfric_apps/pull/133) #81: Fix unallocated arrays in `ukca_volcanic_so2` [@mcdalvi](https://github.com/mcdalvi)
-| [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
-| [123](https://github.com/MetOffice/lfric_apps/pull/123) Align `adjoint_tests` to `linear_model` [@tom-j-h](https://github.com/tom-j-h)
-| [94](https://github.com/MetOffice/lfric_apps/pull/94) Bug in AOD diagnostics [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 19
+|Number of open PRs: 18
 |:---
-| [251](https://github.com/MetOffice/lfric_core/pull/251) Mpifort makefile [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [253](https://github.com/MetOffice/lfric_core/pull/253) Change gitattributes diff to fortran-free-form [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
 | [248](https://github.com/MetOffice/lfric_core/pull/248) Add support for the test suite on monsoon 3 [@t00sa](https://github.com/t00sa)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
@@ -144,17 +137,11 @@
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
 | [220](https://github.com/MetOffice/lfric_core/pull/220) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
-| [218](https://github.com/MetOffice/lfric_core/pull/218) Small fixes to better enable running with XIOS 3 [@EdHone](https://github.com/EdHone)
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [175](https://github.com/MetOffice/lfric_core/pull/175) Reworked Configuration Namelist Access API [@mo-rickywong](https://github.com/mo-rickywong)
-
-### MetOffice/monc
-|Number of open PRs: 1
-|:---
-| [1](https://github.com/MetOffice/monc/pull/1) add files for monc [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 |Number of open PRs: 4
@@ -174,4 +161,9 @@
 |Number of open PRs: 1
 |:---
 | [14](https://github.com/MetOffice/socrates/pull/14) Update Total Internal Partition Sums for HITRAN2024 [@mo-jmanners](https://github.com/mo-jmanners)
+
+### MetOffice/ukca
+|Number of open PRs: 1
+|:---
+| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
