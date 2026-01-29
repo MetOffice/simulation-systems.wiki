@@ -22,18 +22,16 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 10
+|Num PRs: 8
 |:---
-| [198](https://github.com/MetOffice/lfric_apps/pull/198) Only build docs when docs files changed [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
+| [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
 | [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
-| [158](https://github.com/MetOffice/lfric_apps/pull/158) Add a COSP timestep so diagnostics can be sampled less often [@mo-jmanners](https://github.com/mo-jmanners)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -158,8 +156,10 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 3
 |:---
+| [172](https://github.com/MetOffice/SimSys_Scripts/pull/172) Linter fixes to umdp3 checker [@r-sharp](https://github.com/r-sharp)
+| [171](https://github.com/MetOffice/SimSys_Scripts/pull/171) Refactor workload.py [@jennyhickson](https://github.com/jennyhickson)
 | [169](https://github.com/MetOffice/SimSys_Scripts/pull/169) Suite merge script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/ukca
