@@ -16,9 +16,10 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-|Num PRs: 2
+|Num PRs: 3
 |:---
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
+| [39](https://github.com/MetOffice/jules/pull/39) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
@@ -87,6 +88,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [198](https://github.com/MetOffice/lfric_apps/pull/198) Only build docs when docs files changed [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
@@ -116,7 +118,6 @@
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 | [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
-| [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
