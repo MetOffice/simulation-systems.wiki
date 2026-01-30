@@ -22,23 +22,22 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 8
+|Num PRs: 9
 |:---
+| [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
-| [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
+| [181](https://github.com/MetOffice/lfric_apps/pull/181) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/lfric_core
-|Num PRs: 6
+|Num PRs: 4
 |:---
-| [256](https://github.com/MetOffice/lfric_core/pull/256) Only build docs when docs files changed [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
-| [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 | [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -88,8 +87,9 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [203](https://github.com/MetOffice/lfric_apps/pull/203) Add standard suites [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [198](https://github.com/MetOffice/lfric_apps/pull/198) Only build docs when docs files changed [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
@@ -117,12 +117,11 @@
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 | [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-| [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
 |:---
-| [256](https://github.com/MetOffice/lfric_core/pull/256) Only build docs when docs files changed [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [261](https://github.com/MetOffice/lfric_core/pull/261) Add tag to avoid vernier CCE MPI bug [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [254](https://github.com/MetOffice/lfric_core/pull/254) Improve partitioner unit tests [@mike-hobson](https://github.com/mike-hobson)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
@@ -168,7 +167,8 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [33](https://github.com/MetOffice/um/pull/33) update readme with standard suites [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [30](https://github.com/MetOffice/um/pull/30) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
