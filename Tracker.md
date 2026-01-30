@@ -24,10 +24,10 @@
 ### MetOffice/lfric_apps
 |Num PRs: 9
 |:---
+| [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
-| [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
 | [181](https://github.com/MetOffice/lfric_apps/pull/181) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
@@ -46,6 +46,16 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [171](https://github.com/MetOffice/SimSys_Scripts/pull/171) Refactor workload.py [@jennyhickson](https://github.com/jennyhickson)
+
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
 |Num PRs: 1
@@ -93,8 +103,6 @@
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
-| [187](https://github.com/MetOffice/lfric_apps/pull/187) Improve negative mass error message [@tommbendall](https://github.com/tommbendall)
-| [186](https://github.com/MetOffice/lfric_apps/pull/186) Log to rank zero only by default [@tommbendall](https://github.com/tommbendall)
 | [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
 | [182](https://github.com/MetOffice/lfric_apps/pull/182) Linear and adjoint boundary layer physics [@tom-j-h](https://github.com/tom-j-h)
 | [181](https://github.com/MetOffice/lfric_apps/pull/181) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
@@ -117,6 +125,8 @@
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
 | [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
+| [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
@@ -160,6 +170,11 @@
 |:---
 | [173](https://github.com/MetOffice/SimSys_Scripts/pull/173) Tweaks to get VSCode's internal linters to quit whinging and make the… [@r-sharp](https://github.com/r-sharp)
 | [171](https://github.com/MetOffice/SimSys_Scripts/pull/171) Refactor workload.py [@jennyhickson](https://github.com/jennyhickson)
+
+### MetOffice/socrates
+|Number of open PRs: 1
+|:---
+| [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
 |Number of open PRs: 1
