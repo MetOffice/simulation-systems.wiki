@@ -16,10 +16,9 @@
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/jules
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
-| [39](https://github.com/MetOffice/jules/pull/39) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
@@ -35,8 +34,9 @@
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 6
 |:---
+| [256](https://github.com/MetOffice/lfric_core/pull/256) Only build docs when docs files changed [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
@@ -157,11 +157,10 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [172](https://github.com/MetOffice/SimSys_Scripts/pull/172) Linter fixes to umdp3 checker [@r-sharp](https://github.com/r-sharp)
+| [173](https://github.com/MetOffice/SimSys_Scripts/pull/173) Tweaks to get VSCode's internal linters to quit whinging and make the… [@r-sharp](https://github.com/r-sharp)
 | [171](https://github.com/MetOffice/SimSys_Scripts/pull/171) Refactor workload.py [@jennyhickson](https://github.com/jennyhickson)
-| [169](https://github.com/MetOffice/SimSys_Scripts/pull/169) Suite merge script [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/ukca
 |Number of open PRs: 1
