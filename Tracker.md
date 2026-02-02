@@ -22,14 +22,10 @@
 | [29](https://github.com/MetOffice/jules/pull/29) Bug fix for a correct calculation of Newton-Raphson [issue 28] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 9
+|Num PRs: 5
 |:---
-| [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
-| [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
-| [181](https://github.com/MetOffice/lfric_apps/pull/181) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
-| [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
@@ -92,7 +88,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [203](https://github.com/MetOffice/lfric_apps/pull/203) Add standard suites [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [204](https://github.com/MetOffice/lfric_apps/pull/204) Add science guide section to documentation. [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -102,7 +98,6 @@
 | [182](https://github.com/MetOffice/lfric_apps/pull/182) Linear and adjoint boundary layer physics [@tom-j-h](https://github.com/tom-j-h)
 | [181](https://github.com/MetOffice/lfric_apps/pull/181) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [177](https://github.com/MetOffice/lfric_apps/pull/177) Solver improvements [@thomasmelvin](https://github.com/thomasmelvin)
-| [176](https://github.com/MetOffice/lfric_apps/pull/176) Calipers performance25 [@mo-marqh](https://github.com/mo-marqh)
 | [174](https://github.com/MetOffice/lfric_apps/pull/174) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
@@ -122,6 +117,7 @@
 | [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
+| [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
