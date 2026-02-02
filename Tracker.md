@@ -47,11 +47,6 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [171](https://github.com/MetOffice/SimSys_Scripts/pull/171) Refactor workload.py [@jennyhickson](https://github.com/jennyhickson)
-
 ### MetOffice/socrates
 |Num PRs: 1
 |:---
@@ -166,10 +161,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
 | [173](https://github.com/MetOffice/SimSys_Scripts/pull/173) Tweaks to get VSCode's internal linters to quit whinging and make the… [@r-sharp](https://github.com/r-sharp)
-| [171](https://github.com/MetOffice/SimSys_Scripts/pull/171) Refactor workload.py [@jennyhickson](https://github.com/jennyhickson)
 
 ### MetOffice/socrates
 |Number of open PRs: 1
@@ -182,8 +176,7 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [33](https://github.com/MetOffice/um/pull/33) update readme with standard suites [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [30](https://github.com/MetOffice/um/pull/30) Migrate metadata jules_model_environment remainder of jules_surface to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
