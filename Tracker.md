@@ -21,12 +21,11 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 5
 |:---
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [162](https://github.com/MetOffice/lfric_apps/pull/162) Reenable incremental builds [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
@@ -35,8 +34,8 @@
 |:---
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
+| [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
-| [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/simit-spack
 |Num PRs: 1
@@ -153,8 +152,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [177](https://github.com/MetOffice/SimSys_Scripts/pull/177) further tidies to git extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [173](https://github.com/MetOffice/SimSys_Scripts/pull/173) Tweaks to get VSCode's internal linters to quit whinging and make the… [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/socrates
