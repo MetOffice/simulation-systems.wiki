@@ -21,19 +21,19 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
+| [228](https://github.com/MetOffice/lfric_core/pull/228) Update exchange_map_collection with copyright header [@mike-hobson](https://github.com/mike-hobson)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
@@ -51,6 +51,11 @@
 |Num PRs: 1
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
+
+### MetOffice/um
+|Num PRs: 1
+|:---
+| [34](https://github.com/MetOffice/um/pull/34) Add umdp3 checker to rose stem [@r-sharp](https://github.com/r-sharp)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -85,6 +90,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [209](https://github.com/MetOffice/lfric_apps/pull/209) Weekly test fix - remove duplicate iodef.xml entry for `cell_area` field [@EdHone](https://github.com/EdHone)
+| [208](https://github.com/MetOffice/lfric_apps/pull/208) Update Apps to work with purge of intermediate configuration object api on lfric core [@mo-rickywong](https://github.com/mo-rickywong)
 | [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -113,12 +120,11 @@
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
-| [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
 |:---
+| [262](https://github.com/MetOffice/lfric_core/pull/262) Purge Intermediate Api access to configuration object from in favor of new config_type object [@mo-rickywong](https://github.com/mo-rickywong)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [254](https://github.com/MetOffice/lfric_core/pull/254) Improve partitioner unit tests [@mike-hobson](https://github.com/mike-hobson)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
@@ -136,7 +142,6 @@
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [212](https://github.com/MetOffice/lfric_core/pull/212) Take XIOS file frequency configuration from iodef.xml where possible [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
-| [187](https://github.com/MetOffice/lfric_core/pull/187) Adding logging to tweak_iodef [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/moci
 |Number of open PRs: 1
@@ -166,4 +171,9 @@
 |Number of open PRs: 1
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
+
+### MetOffice/um
+|Number of open PRs: 1
+|:---
+| [34](https://github.com/MetOffice/um/pull/34) Add umdp3 checker to rose stem [@r-sharp](https://github.com/r-sharp)
 
