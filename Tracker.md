@@ -23,15 +23,17 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect [issue 33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 8
+|Num PRs: 10
 |:---
 | [214](https://github.com/MetOffice/lfric_apps/pull/214) Performance comparison and performance tests [@mo-marqh](https://github.com/mo-marqh)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
+| [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
@@ -45,11 +47,6 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [178](https://github.com/MetOffice/SimSys_Scripts/pull/178) Finish milestone [@jennyhickson](https://github.com/jennyhickson)
 
 ### MetOffice/socrates
 |Num PRs: 1
@@ -126,15 +123,16 @@
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
-| [145](https://github.com/MetOffice/lfric_apps/pull/145) Speed-up of adjoint transport [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [142](https://github.com/MetOffice/lfric_apps/pull/142) Floating-point precision conversions in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
+| [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 18
 |:---
+| [264](https://github.com/MetOffice/lfric_core/pull/264) Fix jedi config [@mo-rickywong](https://github.com/mo-rickywong)
 | [262](https://github.com/MetOffice/lfric_core/pull/262) Purge Intermediate Api access to configuration object from in favor of new config_type object [@mo-rickywong](https://github.com/mo-rickywong)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [254](https://github.com/MetOffice/lfric_core/pull/254) Improve partitioner unit tests [@mike-hobson](https://github.com/mike-hobson)
@@ -143,6 +141,7 @@
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
 | [237](https://github.com/MetOffice/lfric_core/pull/237) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
+| [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [229](https://github.com/MetOffice/lfric_core/pull/229) Allow computation and storage of height at W0 [@tommbendall](https://github.com/tommbendall)
 | [223](https://github.com/MetOffice/lfric_core/pull/223) Add GH_SCALAR_ARRAY to argument_mod [@mo-alistairp](https://github.com/mo-alistairp)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
