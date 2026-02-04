@@ -27,10 +27,10 @@
 |:---
 | [214](https://github.com/MetOffice/lfric_apps/pull/214) Performance comparison and performance tests [@mo-marqh](https://github.com/mo-marqh)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
-| [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
+| [154](https://github.com/MetOffice/lfric_apps/pull/154) Linear 32bit [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
@@ -47,6 +47,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [178](https://github.com/MetOffice/SimSys_Scripts/pull/178) Finish milestone [@jennyhickson](https://github.com/jennyhickson)
 
 ### MetOffice/socrates
 |Num PRs: 1
@@ -103,7 +108,6 @@
 | [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
-| [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [184](https://github.com/MetOffice/lfric_apps/pull/184) Modify LFRic Apps files that call native/coordinate Jacobian files [@mo-rickywong](https://github.com/mo-rickywong)
 | [182](https://github.com/MetOffice/lfric_apps/pull/182) Linear and adjoint boundary layer physics [@tom-j-h](https://github.com/tom-j-h)
@@ -128,6 +132,7 @@
 | [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
+| [101](https://github.com/MetOffice/lfric_apps/pull/101) Remove redundant options and restructure code in ex_coef to be easier to follow and modify further in future [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
@@ -181,7 +186,8 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [35](https://github.com/MetOffice/um/pull/35) Fix to the diagnostics when running the Gregorian calendar [@marcstring](https://github.com/marcstring)
 | [34](https://github.com/MetOffice/um/pull/34) Add umdp3 checker to rose stem [@r-sharp](https://github.com/r-sharp)
 
