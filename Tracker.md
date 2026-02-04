@@ -9,8 +9,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [117](https://github.com/MetOffice/git_playground/pull/117) check signature [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [115](https://github.com/MetOffice/git_playground/pull/115) Test from main [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [114](https://github.com/MetOffice/git_playground/pull/114) Test cla from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -24,7 +25,7 @@
 ### MetOffice/lfric_apps
 |Num PRs: 8
 |:---
-| [209](https://github.com/MetOffice/lfric_apps/pull/209) Weekly test fix - remove duplicate iodef.xml entry for `cell_area` field [@EdHone](https://github.com/EdHone)
+| [214](https://github.com/MetOffice/lfric_apps/pull/214) Performance comparison and performance tests [@mo-marqh](https://github.com/mo-marqh)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [193](https://github.com/MetOffice/lfric_apps/pull/193) Replace model rh_crit with fixed value from config in glomap_aerosol [@stevemullerworth](https://github.com/stevemullerworth)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
@@ -34,11 +35,9 @@
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 3
 |:---
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
-| [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
-| [228](https://github.com/MetOffice/lfric_core/pull/228) Update exchange_map_collection with copyright header [@mike-hobson](https://github.com/mike-hobson)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
@@ -85,8 +84,9 @@
 | [8](https://github.com/MetOffice/gcom/pull/8) 7 - Add routines needed for nudging [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ### MetOffice/git_playground
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [117](https://github.com/MetOffice/git_playground/pull/117) check signature [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [115](https://github.com/MetOffice/git_playground/pull/115) Test from main [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [114](https://github.com/MetOffice/git_playground/pull/114) Test cla from stable [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [108](https://github.com/MetOffice/git_playground/pull/108) demonstrate edited contributors [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -101,7 +101,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [209](https://github.com/MetOffice/lfric_apps/pull/209) Weekly test fix - remove duplicate iodef.xml entry for `cell_area` field [@EdHone](https://github.com/EdHone)
+| [214](https://github.com/MetOffice/lfric_apps/pull/214) Performance comparison and performance tests [@mo-marqh](https://github.com/mo-marqh)
 | [208](https://github.com/MetOffice/lfric_apps/pull/208) Update Apps to work with purge of intermediate configuration object api on lfric core [@mo-rickywong](https://github.com/mo-rickywong)
 | [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
@@ -133,7 +133,7 @@
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 16
 |:---
 | [262](https://github.com/MetOffice/lfric_core/pull/262) Purge Intermediate Api access to configuration object from in favor of new config_type object [@mo-rickywong](https://github.com/mo-rickywong)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -143,9 +143,7 @@
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
 | [237](https://github.com/MetOffice/lfric_core/pull/237) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
-| [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [229](https://github.com/MetOffice/lfric_core/pull/229) Allow computation and storage of height at W0 [@tommbendall](https://github.com/tommbendall)
-| [228](https://github.com/MetOffice/lfric_core/pull/228) Update exchange_map_collection with copyright header [@mike-hobson](https://github.com/mike-hobson)
 | [223](https://github.com/MetOffice/lfric_core/pull/223) Add GH_SCALAR_ARRAY to argument_mod [@mo-alistairp](https://github.com/mo-alistairp)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [221](https://github.com/MetOffice/lfric_core/pull/221) Fix Correction to Sampling Physics Winds [@tommbendall](https://github.com/tommbendall)
