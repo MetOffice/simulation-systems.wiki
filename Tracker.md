@@ -108,6 +108,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [227](https://github.com/MetOffice/lfric_apps/pull/227) Update checkpointing docs to include new functionality [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [214](https://github.com/MetOffice/lfric_apps/pull/214) Performance comparison and performance tests [@mo-marqh](https://github.com/mo-marqh)
 | [208](https://github.com/MetOffice/lfric_apps/pull/208) Update Apps to work with purge of intermediate configuration object api on lfric core [@mo-rickywong](https://github.com/mo-rickywong)
 | [202](https://github.com/MetOffice/lfric_apps/pull/202) Extra fields need to be written to checkpoint dump for lfric_atm glomap_mode dust_and_clim [@stevemullerworth](https://github.com/stevemullerworth)
@@ -119,7 +120,6 @@
 | [177](https://github.com/MetOffice/lfric_apps/pull/177) Solver improvements [@thomasmelvin](https://github.com/thomasmelvin)
 | [174](https://github.com/MetOffice/lfric_apps/pull/174) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [171](https://github.com/MetOffice/lfric_apps/pull/171) Added Stability with Advective Tracers [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
