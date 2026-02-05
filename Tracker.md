@@ -25,7 +25,7 @@
 ### MetOffice/lfric_apps
 |Num PRs: 10
 |:---
-| [214](https://github.com/MetOffice/lfric_apps/pull/214) Performance comparison and performance tests [@mo-marqh](https://github.com/mo-marqh)
+| [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
