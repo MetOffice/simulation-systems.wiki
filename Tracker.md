@@ -44,9 +44,8 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [29](https://github.com/MetOffice/moci/pull/29) Update rose-stem to extract MOCI and UM-related repos from Git [@ericaneininger](https://github.com/ericaneininger)
 | [28](https://github.com/MetOffice/moci/pull/28) Update Utilities/mean_nemo to handle time-varying masks and make other improvements [@dcalve](https://github.com/dcalve)
 
 ### MetOffice/simit-spack
