@@ -25,16 +25,16 @@
 ### MetOffice/lfric_apps
 |Num PRs: 10
 |:---
+| [227](https://github.com/MetOffice/lfric_apps/pull/227) Update checkpointing docs to include new functionality [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [197](https://github.com/MetOffice/lfric_apps/pull/197) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [154](https://github.com/MetOffice/lfric_apps/pull/154) Linear 32bit [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -121,14 +121,12 @@
 | [174](https://github.com/MetOffice/lfric_apps/pull/174) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [170](https://github.com/MetOffice/lfric_apps/pull/170) Update linear integration tests [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [166](https://github.com/MetOffice/lfric_apps/pull/166) Add support for monsoon 3 [@t00sa](https://github.com/t00sa)
 | [165](https://github.com/MetOffice/lfric_apps/pull/165) Allow outputting of vertical height in W0 and W2H function spaces [@tommbendall](https://github.com/tommbendall)
 | [163](https://github.com/MetOffice/lfric_apps/pull/163) C224 adjoint tests in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [162](https://github.com/MetOffice/lfric_apps/pull/162) Reenable incremental builds [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [161](https://github.com/MetOffice/lfric_apps/pull/161) Adjoint test initialised from realistic increment in jelf [@tom-j-h](https://github.com/tom-j-h)
 | [156](https://github.com/MetOffice/lfric_apps/pull/156) Align jedi_lfric_tests linear model/adjoint testing to adjoint_tests and linear_model [@tom-j-h](https://github.com/tom-j-h)
 | [154](https://github.com/MetOffice/lfric_apps/pull/154) Linear 32bit [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [153](https://github.com/MetOffice/lfric_apps/pull/153) Remove redundant info from mesh configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [149](https://github.com/MetOffice/lfric_apps/pull/149) Split mol with transport_efficiency [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [148](https://github.com/MetOffice/lfric_apps/pull/148) Stochastic Physics Fixes [@tommbendall](https://github.com/tommbendall)
@@ -138,16 +136,17 @@
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
 | [101](https://github.com/MetOffice/lfric_apps/pull/101) Remove redundant options and restructure code in ex_coef to be easier to follow and modify further in future [@Adrian-Lock](https://github.com/Adrian-Lock)
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
+| [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 17
 |:---
 | [264](https://github.com/MetOffice/lfric_core/pull/264) Fix jedi config [@mo-rickywong](https://github.com/mo-rickywong)
 | [262](https://github.com/MetOffice/lfric_core/pull/262) Purge Intermediate Api access to configuration object from in favor of new config_type object [@mo-rickywong](https://github.com/mo-rickywong)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [254](https://github.com/MetOffice/lfric_core/pull/254) Improve partitioner unit tests [@mike-hobson](https://github.com/mike-hobson)
 | [249](https://github.com/MetOffice/lfric_core/pull/249) Remove module scope access of namelist variables by coordinate/native jacobian. [@mo-rickywong](https://github.com/mo-rickywong)
-| [248](https://github.com/MetOffice/lfric_core/pull/248) Add support for the test suite on monsoon 3 [@t00sa](https://github.com/t00sa)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
 | [237](https://github.com/MetOffice/lfric_core/pull/237) Allow different meshes to have different maximum halo depths [@tommbendall](https://github.com/tommbendall)
 | [232](https://github.com/MetOffice/lfric_core/pull/232) IO_Demo benchmarking configuration [@EdHone](https://github.com/EdHone)
