@@ -38,8 +38,9 @@
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [267](https://github.com/MetOffice/lfric_core/pull/267) Add nonuniform partitioning options to docs [@jcsmeto](https://github.com/jcsmeto)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [222](https://github.com/MetOffice/lfric_core/pull/222) Fix averaging kernel used in stochastic physics filter [@tommbendall](https://github.com/tommbendall)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -136,13 +137,14 @@
 | [139](https://github.com/MetOffice/lfric_apps/pull/139) Refactor of damping layer matrix [@thomasmelvin](https://github.com/thomasmelvin)
 | [138](https://github.com/MetOffice/lfric_apps/pull/138) Decompose across panels [@thomasmelvin](https://github.com/thomasmelvin)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
-| [132](https://github.com/MetOffice/lfric_apps/pull/132) jelf adjoint test tolerance namelist variable [@tom-j-h](https://github.com/tom-j-h)
 | [101](https://github.com/MetOffice/lfric_apps/pull/101) Remove redundant options and restructure code in ex_coef to be easier to follow and modify further in future [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
+| [69](https://github.com/MetOffice/lfric_apps/pull/69) Correct the sample_physics_winds_correction option [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [267](https://github.com/MetOffice/lfric_core/pull/267) Add nonuniform partitioning options to docs [@jcsmeto](https://github.com/jcsmeto)
 | [262](https://github.com/MetOffice/lfric_core/pull/262) Purge Intermediate Api access to configuration object from in favor of new config_type object [@mo-rickywong](https://github.com/mo-rickywong)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [254](https://github.com/MetOffice/lfric_core/pull/254) Improve partitioner unit tests [@mike-hobson](https://github.com/mike-hobson)
