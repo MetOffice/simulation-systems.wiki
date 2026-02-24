@@ -87,14 +87,15 @@ to Git ecosystem. See announcements [394](/MetOffice/simulation-systems/discussi
    - [x] Engage in [Simulation Systems Q&A](/MetOffice/simulation-systems/discussions/categories/questions-and-answers)
 
 7. Post Migration
-   - [ ] Automated Code Quality checks via GitHub Action (_in progress..._)
+   - [x] Automated Code Quality checks via GitHub Action
+   - [x] Automated CLA verification via GitHub Action
    - [ ] Migrate useful wiki pages from trac to GitHub (_in progress..._)
    - [ ] Test Fab (build tool) integration.
    - [ ] Review Crown copyright statements on all Momentum&reg; codebase.
    - [ ] Consider Git-LFS for large files in the [um_aux](/MetOffice/um_aux) repository.
-   - [ ] Contact [metomi](/metomi/shumlib) owner to deprecate their repository.
-   - [ ] Contact [metomi](/metomi/mule) owner to deprecate their repository.
-   - [ ] `CODEOWNERS` in all repos? (tbc)
+   - [x] Contact [metomi](/metomi/shumlib) owner to deprecate their repository.
+   - [x] Contact [metomi](/metomi/mule) owner to deprecate their repository.
+   - [x] `CODEOWNERS` in all repos? (tbc)
 
 # FAQ
 
