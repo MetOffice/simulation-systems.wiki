@@ -1,14 +1,14 @@
 
 ## PRs need reviewer assignment
+### MetOffice/casim
+|Num PRs: 1
+|:---
+| [12](https://github.com/MetOffice/casim/pull/12) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
+
 ### MetOffice/fab
 |Num PRs: 1
 |:---
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
-### MetOffice/gcom
-|Num PRs: 1
-|:---
-| [17](https://github.com/MetOffice/gcom/pull/17) Add support for CMake [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
 |Num PRs: 2
@@ -27,10 +27,9 @@
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
-| [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/ngmo-environments
@@ -48,7 +47,17 @@
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
+### MetOffice/um
+|Num PRs: 1
+|:---
+| [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
+
 ## Open PRs (all, excluding drafts)
+### MetOffice/casim
+|Number of open PRs: 1
+|:---
+| [12](https://github.com/MetOffice/casim/pull/12) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
+
 ### MetOffice/fab
 |Number of open PRs: 7
 |:---
@@ -108,7 +117,7 @@
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 12
+|Number of open PRs: 11
 |:---
 | [309](https://github.com/MetOffice/lfric_core/pull/309) Correct bug in global mesh [@mike-hobson](https://github.com/mike-hobson)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
@@ -119,7 +128,6 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
 | [238](https://github.com/MetOffice/lfric_core/pull/238) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
-| [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
