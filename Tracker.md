@@ -126,10 +126,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
 | [211](https://github.com/MetOffice/SimSys_Scripts/pull/211) added fortitude launcher script [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [207](https://github.com/MetOffice/SimSys_Scripts/pull/207) Change fcm diff error message [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/simulation-systems
 |Number of open PRs: 1
@@ -147,8 +146,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [46](https://github.com/MetOffice/um/pull/46) Trop max height update [@GAndrsn](https://github.com/GAndrsn)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
