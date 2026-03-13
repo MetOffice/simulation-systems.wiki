@@ -38,11 +38,6 @@
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
-### MetOffice/rose_picker
-|Num PRs: 1
-|:---
-| [7](https://github.com/MetOffice/rose_picker/pull/7) initial steps to add rose picker to pypi [@cameronbateman-mo](https://github.com/cameronbateman-mo)
-
 ### MetOffice/simit-spack
 |Num PRs: 1
 |:---
@@ -79,7 +74,7 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 30
 |:---
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [363](https://github.com/MetOffice/lfric_apps/pull/363) Fix/289 improve sw lw radiation omp scaling [@jirudaya](https://github.com/jirudaya)
@@ -106,13 +101,14 @@
 | [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
+| [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 11
+|Number of open PRs: 12
 |:---
 | [309](https://github.com/MetOffice/lfric_core/pull/309) Correct bug in global mesh [@mike-hobson](https://github.com/mike-hobson)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
@@ -122,6 +118,7 @@
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
+| [238](https://github.com/MetOffice/lfric_core/pull/238) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [231](https://github.com/MetOffice/lfric_core/pull/231) Enable reading for cyclic data files using temporal controller [@EdHone](https://github.com/EdHone)
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -130,11 +127,6 @@
 |Number of open PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-
-### MetOffice/rose_picker
-|Number of open PRs: 1
-|:---
-| [7](https://github.com/MetOffice/rose_picker/pull/7) initial steps to add rose picker to pypi [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 
 ### MetOffice/simit-spack
 |Number of open PRs: 3
@@ -159,9 +151,8 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [28](https://github.com/MetOffice/ukca/pull/28) Add search_reactants label [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
