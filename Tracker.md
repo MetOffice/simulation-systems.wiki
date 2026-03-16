@@ -12,12 +12,11 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -34,6 +33,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [211](https://github.com/MetOffice/SimSys_Scripts/pull/211) added fortitude launcher script [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/socrates
 |Num PRs: 2
@@ -98,6 +102,7 @@
 | [313](https://github.com/MetOffice/lfric_apps/pull/313) update bdy imp3 by hand, remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [311](https://github.com/MetOffice/lfric_apps/pull/311) Remove finalise method from adjoint lookup tables [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [279](https://github.com/MetOffice/lfric_apps/pull/279) Extract external metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [277](https://github.com/MetOffice/lfric_apps/pull/277) Safely compute height fields for continuous function spaces [@tommbendall](https://github.com/tommbendall)
 | [238](https://github.com/MetOffice/lfric_apps/pull/238) Lfric2lfric: interpolate W2 fields [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [231](https://github.com/MetOffice/lfric_apps/pull/231) Adjust the bdy_lyr local script, and housekeeping [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -109,14 +114,15 @@
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 11
+|Number of open PRs: 13
 |:---
+| [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [309](https://github.com/MetOffice/lfric_core/pull/309) Correct bug in global mesh [@mike-hobson](https://github.com/mike-hobson)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
 | [303](https://github.com/MetOffice/lfric_core/pull/303) Infrastructure for PMSL calculation [@iboutle](https://github.com/iboutle)
+| [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [284](https://github.com/MetOffice/lfric_core/pull/284) Safely compute height fields for continuous function spaces [@tommbendall](https://github.com/tommbendall)
 | [276](https://github.com/MetOffice/lfric_core/pull/276) removed creation of xmap in generate_redistribution_map [@shreybh1](https://github.com/shreybh1)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
