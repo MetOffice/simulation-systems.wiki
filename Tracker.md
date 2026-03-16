@@ -1,10 +1,5 @@
 
 ## PRs need reviewer assignment
-### MetOffice/casim
-|Num PRs: 1
-|:---
-| [12](https://github.com/MetOffice/casim/pull/12) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/fab
 |Num PRs: 1
 |:---
@@ -40,6 +35,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [24](https://github.com/MetOffice/socrates/pull/24) Fix fortitude linting issues [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ukca
 |Num PRs: 1
@@ -148,8 +148,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [24](https://github.com/MetOffice/socrates/pull/24) Fix fortitude linting issues [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
