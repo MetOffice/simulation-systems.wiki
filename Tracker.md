@@ -12,12 +12,11 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -80,6 +79,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [374](https://github.com/MetOffice/lfric_apps/pull/374) Correct logic for the vertical SL scheme [@thomasmelvin](https://github.com/thomasmelvin)
 | [371](https://github.com/MetOffice/lfric_apps/pull/371) switch monsoon family [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [363](https://github.com/MetOffice/lfric_apps/pull/363) Fix/289 improve sw lw radiation omp scaling [@jirudaya](https://github.com/jirudaya)
@@ -109,16 +109,14 @@
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 12
+|Number of open PRs: 11
 |:---
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
 | [303](https://github.com/MetOffice/lfric_core/pull/303) Infrastructure for PMSL calculation [@iboutle](https://github.com/iboutle)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [284](https://github.com/MetOffice/lfric_core/pull/284) Safely compute height fields for continuous function spaces [@tommbendall](https://github.com/tommbendall)
 | [276](https://github.com/MetOffice/lfric_core/pull/276) removed creation of xmap in generate_redistribution_map [@shreybh1](https://github.com/shreybh1)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -140,8 +138,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 | [213](https://github.com/MetOffice/SimSys_Scripts/pull/213) add option for html output [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [211](https://github.com/MetOffice/SimSys_Scripts/pull/211) added fortitude launcher script [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
