@@ -12,17 +12,17 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
-| [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
@@ -48,22 +48,11 @@
 | [23](https://github.com/MetOffice/socrates/pull/23) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ukca
-|Num PRs: 2
-|:---
-| [27](https://github.com/MetOffice/ukca/pull/27) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
-| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
-
-### MetOffice/um
 |Num PRs: 1
 |:---
-| [60](https://github.com/MetOffice/um/pull/60) Fix fortitude linting errors [@Pierre-siddall](https://github.com/Pierre-siddall)
+| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ## Open PRs (all, excluding drafts)
-### MetOffice/casim
-|Number of open PRs: 1
-|:---
-| [12](https://github.com/MetOffice/casim/pull/12) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/fab
 |Number of open PRs: 7
 |:---
@@ -151,8 +140,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [213](https://github.com/MetOffice/SimSys_Scripts/pull/213) add option for html output [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [211](https://github.com/MetOffice/SimSys_Scripts/pull/211) added fortitude launcher script [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/simulation-systems
@@ -174,10 +164,11 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
 | [60](https://github.com/MetOffice/um/pull/60) Fix fortitude linting errors [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
+| [56](https://github.com/MetOffice/um/pull/56) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [46](https://github.com/MetOffice/um/pull/46) Trop max height update [@GAndrsn](https://github.com/GAndrsn)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
