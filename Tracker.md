@@ -12,11 +12,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
-| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -79,8 +78,10 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [376](https://github.com/MetOffice/lfric_apps/pull/376) Revert "Lfric2lfric: interpolate W2 fields" [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [374](https://github.com/MetOffice/lfric_apps/pull/374) Correct logic for the vertical SL scheme [@thomasmelvin](https://github.com/thomasmelvin)
 | [371](https://github.com/MetOffice/lfric_apps/pull/371) switch monsoon family [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [368](https://github.com/MetOffice/lfric_apps/pull/368) Refactor fast physics [@iboutle](https://github.com/iboutle)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [363](https://github.com/MetOffice/lfric_apps/pull/363) Fix/289 improve sw lw radiation omp scaling [@jirudaya](https://github.com/jirudaya)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
@@ -107,8 +108,6 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
-| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 11
