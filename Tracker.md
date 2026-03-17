@@ -12,12 +12,13 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -105,7 +106,6 @@
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [279](https://github.com/MetOffice/lfric_apps/pull/279) Extract external metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [277](https://github.com/MetOffice/lfric_apps/pull/277) Safely compute height fields for continuous function spaces [@tommbendall](https://github.com/tommbendall)
-| [238](https://github.com/MetOffice/lfric_apps/pull/238) Lfric2lfric: interpolate W2 fields [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [231](https://github.com/MetOffice/lfric_apps/pull/231) Adjust the bdy_lyr local script, and housekeeping [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [225](https://github.com/MetOffice/lfric_apps/pull/225) Remove all usage of namelist collection object modeldb%configuration from LFRic Apps (Full Purge) [@mo-rickywong](https://github.com/mo-rickywong)
 | [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -115,6 +115,7 @@
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 | [150](https://github.com/MetOffice/lfric_apps/pull/150) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
+| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 13
