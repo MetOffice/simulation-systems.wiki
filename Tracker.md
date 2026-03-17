@@ -53,6 +53,11 @@
 | [27](https://github.com/MetOffice/ukca/pull/27) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
+### MetOffice/um
+|Num PRs: 1
+|:---
+| [60](https://github.com/MetOffice/um/pull/60) Fix fortitude linting errors [@Pierre-siddall](https://github.com/Pierre-siddall)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
 |Number of open PRs: 1
@@ -118,10 +123,9 @@
 | [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 13
+|Number of open PRs: 12
 |:---
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
-| [309](https://github.com/MetOffice/lfric_core/pull/309) Correct bug in global mesh [@mike-hobson](https://github.com/mike-hobson)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
 | [303](https://github.com/MetOffice/lfric_core/pull/303) Infrastructure for PMSL calculation [@iboutle](https://github.com/iboutle)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -170,8 +174,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [60](https://github.com/MetOffice/um/pull/60) Fix fortitude linting errors [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [46](https://github.com/MetOffice/um/pull/46) Trop max height update [@GAndrsn](https://github.com/GAndrsn)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
