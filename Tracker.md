@@ -5,11 +5,6 @@
 |:---
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/gcom
-|Num PRs: 1
-|:---
-| [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
-
 ### MetOffice/git_playground
 |Num PRs: 1
 |:---
@@ -22,9 +17,8 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [374](https://github.com/MetOffice/lfric_apps/pull/374) Correct logic for the vertical SL scheme [@thomasmelvin](https://github.com/thomasmelvin)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
@@ -52,6 +46,11 @@
 |:---
 | [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 
+### MetOffice/simulation-systems
+|Num PRs: 1
+|:---
+| [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/socrates
 |Num PRs: 2
 |:---
@@ -76,10 +75,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/gcom
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
 | [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
-| [22](https://github.com/MetOffice/gcom/pull/22) Add CI workflow [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
 |Number of open PRs: 1
@@ -143,6 +141,11 @@
 | [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
+### MetOffice/moci
+|Number of open PRs: 1
+|:---
+| [40](https://github.com/MetOffice/moci/pull/40) Move shellouts [@Pierre-siddall](https://github.com/Pierre-siddall)
+
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
 |:---
@@ -156,15 +159,15 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
 | [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 | [213](https://github.com/MetOffice/SimSys_Scripts/pull/213) add option for html output [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [211](https://github.com/MetOffice/SimSys_Scripts/pull/211) added fortitude launcher script [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
