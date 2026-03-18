@@ -5,6 +5,11 @@
 |:---
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/gcom
+|Num PRs: 1
+|:---
+| [22](https://github.com/MetOffice/gcom/pull/22) Add CI workflow [@t00sa](https://github.com/t00sa)
+
 ### MetOffice/git_playground
 |Num PRs: 1
 |:---
@@ -71,7 +76,7 @@
 ### MetOffice/gcom
 |Number of open PRs: 1
 |:---
-| [17](https://github.com/MetOffice/gcom/pull/17) Add support for CMake [@t00sa](https://github.com/t00sa)
+| [22](https://github.com/MetOffice/gcom/pull/22) Add CI workflow [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
 |Number of open PRs: 1
