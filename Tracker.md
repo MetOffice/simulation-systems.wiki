@@ -46,12 +46,6 @@
 |:---
 | [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 
-### MetOffice/socrates
-|Num PRs: 2
-|:---
-| [24](https://github.com/MetOffice/socrates/pull/24) Fix fortitude linting issues [@Pierre-siddall](https://github.com/Pierre-siddall)
-| [23](https://github.com/MetOffice/socrates/pull/23) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
@@ -122,7 +116,7 @@
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 11
+|Number of open PRs: 10
 |:---
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
@@ -133,7 +127,6 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) 240 add skeleton fab script [@hiker](https://github.com/hiker)
 | [238](https://github.com/MetOffice/lfric_core/pull/238) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
-| [217](https://github.com/MetOffice/lfric_core/pull/217) Adding fortitude [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
@@ -166,9 +159,8 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [24](https://github.com/MetOffice/socrates/pull/24) Fix fortitude linting issues [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [23](https://github.com/MetOffice/socrates/pull/23) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
