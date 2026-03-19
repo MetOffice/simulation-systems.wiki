@@ -17,11 +17,12 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
+| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -100,7 +101,6 @@
 | [352](https://github.com/MetOffice/lfric_apps/pull/352) Improve moisture conservation diagnostics [@iboutle](https://github.com/iboutle)
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [342](https://github.com/MetOffice/lfric_apps/pull/342) Replicate `COMPUTE_ANNEXED_DOFS` in adjoint namelist for PSyKAl lite code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [341](https://github.com/MetOffice/lfric_apps/pull/341) Remove algebra PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [339](https://github.com/MetOffice/lfric_apps/pull/339) Move transmute build to assist github actions for CO approvals [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -118,6 +118,7 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
+| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 10
