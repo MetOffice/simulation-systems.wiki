@@ -46,11 +46,6 @@
 |:---
 | [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 
-### MetOffice/simulation-systems
-|Num PRs: 1
-|:---
-| [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/socrates
 |Num PRs: 2
 |:---
