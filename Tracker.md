@@ -17,12 +17,13 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -89,7 +90,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [387](https://github.com/MetOffice/lfric_apps/pull/387) Lfric2lfric stencil fix [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [374](https://github.com/MetOffice/lfric_apps/pull/374) Correct logic for the vertical SL scheme [@thomasmelvin](https://github.com/thomasmelvin)
@@ -119,6 +119,7 @@
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 10
