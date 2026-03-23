@@ -20,9 +20,9 @@
 |Num PRs: 4
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
-| [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -40,11 +40,6 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ukca
 |Num PRs: 1
@@ -108,12 +103,12 @@
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [279](https://github.com/MetOffice/lfric_apps/pull/279) Extract external metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [225](https://github.com/MetOffice/lfric_apps/pull/225) Remove all usage of namelist collection object modeldb%configuration from LFRic Apps (Full Purge) [@mo-rickywong](https://github.com/mo-rickywong)
-| [220](https://github.com/MetOffice/lfric_apps/pull/220) Remove j and block ex coef [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [201](https://github.com/MetOffice/lfric_apps/pull/201) Lfric2lfric multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 10
@@ -152,9 +147,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [215](https://github.com/MetOffice/SimSys_Scripts/pull/215) Mirror repo name [@ericaneininger](https://github.com/ericaneininger)
 | [213](https://github.com/MetOffice/SimSys_Scripts/pull/213) add option for html output [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
