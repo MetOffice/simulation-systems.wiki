@@ -5,11 +5,6 @@
 |:---
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/git_playground
-|Num PRs: 1
-|:---
-| [135](https://github.com/MetOffice/git_playground/pull/135) Tidy documentation [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/jules
 |Num PRs: 2
 |:---
