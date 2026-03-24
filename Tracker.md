@@ -12,9 +12,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
-| [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
+| [375](https://github.com/MetOffice/lfric_apps/pull/375) Fix to calculation of shear [@tommbendall](https://github.com/tommbendall)
+| [372](https://github.com/MetOffice/lfric_apps/pull/372) Take care when setting tile fractions at single precision [@tommbendall](https://github.com/tommbendall)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
@@ -25,11 +26,6 @@
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
-
-### MetOffice/moci
-|Num PRs: 1
-|:---
-| [40](https://github.com/MetOffice/moci/pull/40) Move shellouts [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -96,7 +92,6 @@
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [341](https://github.com/MetOffice/lfric_apps/pull/341) Remove algebra PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [339](https://github.com/MetOffice/lfric_apps/pull/339) Move transmute build to assist github actions for CO approvals [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -108,11 +103,13 @@
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
+| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
 | [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 10
+|Number of open PRs: 11
 |:---
+| [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
 | [303](https://github.com/MetOffice/lfric_core/pull/303) Infrastructure for PMSL calculation [@iboutle](https://github.com/iboutle)
@@ -146,6 +143,11 @@
 | [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
+### MetOffice/SimSys_Scripts
+|Number of open PRs: 1
+|:---
+| [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
+
 ### MetOffice/simulation-systems
 |Number of open PRs: 2
 |:---
@@ -153,8 +155,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [27](https://github.com/MetOffice/socrates/pull/27) Update gas list (and gas data) with additional species [@nichollsh](https://github.com/nichollsh)
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
