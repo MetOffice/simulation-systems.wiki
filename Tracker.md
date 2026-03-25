@@ -46,11 +46,6 @@
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
-### MetOffice/um
-|Num PRs: 1
-|:---
-| [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
-
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 |Number of open PRs: 7
