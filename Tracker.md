@@ -12,11 +12,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
-| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -34,6 +33,11 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
+
+### MetOffice/simulation-systems
+|Num PRs: 1
+|:---
+| [607](https://github.com/MetOffice/simulation-systems/pull/607) Add fortitude instructions [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 
 ### MetOffice/ukca
 |Num PRs: 1
@@ -72,6 +76,8 @@
 | [384](https://github.com/MetOffice/lfric_apps/pull/384) Align the boundary layer segment size [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [381](https://github.com/MetOffice/lfric_apps/pull/381) Fix possible divide-by-zero error in MoL code [@tommbendall](https://github.com/tommbendall)
+| [380](https://github.com/MetOffice/lfric_apps/pull/380) Fix rare issue with transport of tracers when substepping [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [375](https://github.com/MetOffice/lfric_apps/pull/375) Fix to calculation of shear [@tommbendall](https://github.com/tommbendall)
 | [374](https://github.com/MetOffice/lfric_apps/pull/374) Correct logic for the vertical SL scheme [@thomasmelvin](https://github.com/thomasmelvin)
@@ -88,6 +94,7 @@
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [313](https://github.com/MetOffice/lfric_apps/pull/313) update bdy imp3 by hand, remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -95,17 +102,16 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 | [179](https://github.com/MetOffice/lfric_apps/pull/179) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
-| [172](https://github.com/MetOffice/lfric_apps/pull/172) mosrs ticket 1048 - adding openmp directives to chunking of ukca full domain passing  [@RobWatersMet](https://github.com/RobWatersMet)
-| [137](https://github.com/MetOffice/lfric_apps/pull/137) 118 ostia ice ancils [@timgraham-Met](https://github.com/timgraham-Met)
-| [90](https://github.com/MetOffice/lfric_apps/pull/90) File metadata and Forecast reference Time Scalar to reduce post processing from lfric core [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 11
+|Number of open PRs: 13
 |:---
+| [314](https://github.com/MetOffice/lfric_core/pull/314) Remove logging duplicate namelists with no profile names [@oakleybrunt](https://github.com/oakleybrunt)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
 | [303](https://github.com/MetOffice/lfric_core/pull/303) Infrastructure for PMSL calculation [@iboutle](https://github.com/iboutle)
+| [290](https://github.com/MetOffice/lfric_core/pull/290) Allow applications partitioning meshes to specify partition constraints (imposed by multigrid) [@mo-rickywong](https://github.com/mo-rickywong)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [276](https://github.com/MetOffice/lfric_core/pull/276) removed creation of xmap in generate_redistribution_map [@shreybh1](https://github.com/shreybh1)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
