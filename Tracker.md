@@ -35,11 +35,6 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/simulation-systems
-|Num PRs: 1
-|:---
-| [607](https://github.com/MetOffice/simulation-systems/pull/607) Add fortitude instructions [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
