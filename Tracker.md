@@ -14,7 +14,7 @@
 ### MetOffice/lfric_apps
 |Num PRs: 3
 |:---
-| [372](https://github.com/MetOffice/lfric_apps/pull/372) Take care when setting tile fractions at single precision [@tommbendall](https://github.com/tommbendall)
+| [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
@@ -36,8 +36,9 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/ukca
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [27](https://github.com/MetOffice/ukca/pull/27) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ## Open PRs (all, excluding drafts)
@@ -76,10 +77,10 @@
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [381](https://github.com/MetOffice/lfric_apps/pull/381) Fix possible divide-by-zero error in MoL code [@tommbendall](https://github.com/tommbendall)
 | [380](https://github.com/MetOffice/lfric_apps/pull/380) Fix rare issue with transport of tracers when substepping [@tommbendall](https://github.com/tommbendall)
+| [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [375](https://github.com/MetOffice/lfric_apps/pull/375) Fix to calculation of shear [@tommbendall](https://github.com/tommbendall)
 | [374](https://github.com/MetOffice/lfric_apps/pull/374) Correct logic for the vertical SL scheme [@thomasmelvin](https://github.com/thomasmelvin)
-| [372](https://github.com/MetOffice/lfric_apps/pull/372) Take care when setting tile fractions at single precision [@tommbendall](https://github.com/tommbendall)
 | [368](https://github.com/MetOffice/lfric_apps/pull/368) Refactor fast physics [@iboutle](https://github.com/iboutle)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [363](https://github.com/MetOffice/lfric_apps/pull/363) Fix/289 improve sw lw radiation omp scaling [@jirudaya](https://github.com/jirudaya)
@@ -101,9 +102,8 @@
 | [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 13
+|Number of open PRs: 12
 |:---
-| [314](https://github.com/MetOffice/lfric_core/pull/314) Remove logging duplicate namelists with no profile names [@oakleybrunt](https://github.com/oakleybrunt)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
