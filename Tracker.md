@@ -140,9 +140,8 @@
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [607](https://github.com/MetOffice/simulation-systems/pull/607) Add fortitude instructions [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
