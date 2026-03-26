@@ -6,8 +6,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
@@ -39,6 +40,11 @@
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
+### MetOffice/um
+|Num PRs: 1
+|:---
+| [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 |Number of open PRs: 7
@@ -57,8 +63,9 @@
 | [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
 | [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [50](https://github.com/MetOffice/jules/pull/50) JULES Contributor Licence Agreement [@yaswant](https://github.com/yaswant)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
@@ -68,6 +75,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [398](https://github.com/MetOffice/lfric_apps/pull/398) Add parallel adjoint tests [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [397](https://github.com/MetOffice/lfric_apps/pull/397) Add control for XIOS logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [393](https://github.com/MetOffice/lfric_apps/pull/393) Bugfix to bimodal cloud scheme [@iboutle](https://github.com/iboutle)
@@ -97,7 +105,6 @@
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [313](https://github.com/MetOffice/lfric_apps/pull/313) update bdy imp3 by hand, remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [279](https://github.com/MetOffice/lfric_apps/pull/279) Extract external metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 12
@@ -155,8 +162,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [56](https://github.com/MetOffice/um/pull/56) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [46](https://github.com/MetOffice/um/pull/46) Trop max height update [@GAndrsn](https://github.com/GAndrsn)
