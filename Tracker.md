@@ -12,11 +12,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
-| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -36,9 +35,8 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/ukca
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [27](https://github.com/MetOffice/ukca/pull/27) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ## Open PRs (all, excluding drafts)
@@ -70,6 +68,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [398](https://github.com/MetOffice/lfric_apps/pull/398) Add parallel adjoint tests [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [397](https://github.com/MetOffice/lfric_apps/pull/397) Add control for XIOS logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [393](https://github.com/MetOffice/lfric_apps/pull/393) Bugfix to bimodal cloud scheme [@iboutle](https://github.com/iboutle)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [384](https://github.com/MetOffice/lfric_apps/pull/384) Align the boundary layer segment size [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -98,8 +98,6 @@
 | [313](https://github.com/MetOffice/lfric_apps/pull/313) update bdy imp3 by hand, remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [279](https://github.com/MetOffice/lfric_apps/pull/279) Extract external metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
-| [180](https://github.com/MetOffice/lfric_apps/pull/180) Higher-order Orography [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 12
@@ -152,9 +150,8 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [27](https://github.com/MetOffice/ukca/pull/27) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
