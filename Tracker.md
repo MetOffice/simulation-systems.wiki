@@ -75,6 +75,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [402](https://github.com/MetOffice/lfric_apps/pull/402) Impose max limit on in-cloud water-content in pc2_checks [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [398](https://github.com/MetOffice/lfric_apps/pull/398) Add parallel adjoint tests [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [397](https://github.com/MetOffice/lfric_apps/pull/397) Add control for XIOS logging [@oakleybrunt](https://github.com/oakleybrunt)
@@ -104,7 +105,6 @@
 | [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [313](https://github.com/MetOffice/lfric_apps/pull/313) update bdy imp3 by hand, remove j and update blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 12
