@@ -77,6 +77,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [403](https://github.com/MetOffice/lfric_apps/pull/403) Replace copy_field_alg_mod with real_to_real_x builtin [@mo-alistairp](https://github.com/mo-alistairp)
 | [402](https://github.com/MetOffice/lfric_apps/pull/402) Impose max limit on in-cloud water-content in pc2_checks [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
@@ -106,7 +107,6 @@
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
-| [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 12
