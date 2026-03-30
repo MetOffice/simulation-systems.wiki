@@ -27,6 +27,11 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
+### MetOffice/moci
+|Num PRs: 1
+|:---
+| [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -50,9 +55,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
-| [545](https://github.com/MetOffice/fab/pull/545) 471 exclude include improvement [@hiker](https://github.com/hiker)
 | [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
 | [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
@@ -125,6 +129,11 @@
 | [246](https://github.com/MetOffice/lfric_core/pull/246) Add skeleton fab script [@hiker](https://github.com/hiker)
 | [238](https://github.com/MetOffice/lfric_core/pull/238) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
+
+### MetOffice/moci
+|Number of open PRs: 1
+|:---
+| [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
