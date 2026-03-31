@@ -28,8 +28,9 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
 | [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
@@ -42,15 +43,19 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [28](https://github.com/MetOffice/socrates/pull/28) Add codeowners [@Pierre-siddall](https://github.com/Pierre-siddall)
+
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 
 ## Open PRs (all, excluding drafts)
@@ -92,6 +97,7 @@
 | [397](https://github.com/MetOffice/lfric_apps/pull/397) Add control for XIOS logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [393](https://github.com/MetOffice/lfric_apps/pull/393) Bugfix to bimodal cloud scheme [@iboutle](https://github.com/iboutle)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [384](https://github.com/MetOffice/lfric_apps/pull/384) Align the boundary layer segment size [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -112,11 +118,11 @@
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 12
+|Number of open PRs: 13
 |:---
+| [320](https://github.com/MetOffice/lfric_core/pull/320) Replace sleep intrinsic with C bindings [@EdHone](https://github.com/EdHone)
 | [317](https://github.com/MetOffice/lfric_core/pull/317) Replace copy_field_alg_mod with real_to_real_x  [@mo-alistairp](https://github.com/mo-alistairp)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
@@ -131,8 +137,9 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
 | [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
@@ -164,8 +171,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [28](https://github.com/MetOffice/socrates/pull/28) Add codeowners [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [27](https://github.com/MetOffice/socrates/pull/27) Update gas list (and gas data) with additional species [@nichollsh](https://github.com/nichollsh)
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
