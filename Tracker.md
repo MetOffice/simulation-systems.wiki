@@ -26,6 +26,12 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
+### MetOffice/moci
+|Num PRs: 2
+|:---
+| [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
+| [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -131,8 +137,10 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 2
+|Number of open PRs: 4
 |:---
+| [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
+| [48](https://github.com/MetOffice/moci/pull/48) Add metadata for the build_pp app [@ericaneininger](https://github.com/ericaneininger)
 | [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
 | [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
 
