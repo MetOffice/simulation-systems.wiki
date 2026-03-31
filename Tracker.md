@@ -74,8 +74,9 @@
 | [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 8
 |:---
+| [94](https://github.com/MetOffice/jules/pull/94) Fix setuptools error while creating venv via pip [@yaswant](https://github.com/yaswant)
 | [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
 | [87](https://github.com/MetOffice/jules/pull/87) Add code owners to CODEOWNERS file  [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
@@ -168,8 +169,9 @@
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadat policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
