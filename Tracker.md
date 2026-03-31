@@ -50,8 +50,8 @@
 ### MetOffice/um
 |Num PRs: 2
 |:---
+| [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
-| [56](https://github.com/MetOffice/um/pull/56) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -175,8 +175,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [56](https://github.com/MetOffice/um/pull/56) Add initial QA checks to CI/CD pipeline. [@Pierre-siddall](https://github.com/Pierre-siddall)
