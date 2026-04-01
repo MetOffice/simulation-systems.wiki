@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
@@ -13,9 +14,8 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
@@ -26,6 +26,11 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
+### MetOffice/moci
+|Num PRs: 1
+|:---
+| [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -35,11 +40,6 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/socrates
-|Num PRs: 1
-|:---
-| [27](https://github.com/MetOffice/socrates/pull/27) Update gas list (and gas data) with additional species [@nichollsh](https://github.com/nichollsh)
 
 ### MetOffice/ukca
 |Num PRs: 1
@@ -53,8 +53,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
 | [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
@@ -68,9 +69,8 @@
 | [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
-| [94](https://github.com/MetOffice/jules/pull/94) Fix setuptools error while creating venv via pip [@yaswant](https://github.com/yaswant)
 | [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
 | [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [50](https://github.com/MetOffice/jules/pull/50) JULES Contributor Licence Agreement [@yaswant](https://github.com/yaswant)
