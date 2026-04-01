@@ -120,8 +120,9 @@
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 14
+|Number of open PRs: 15
 |:---
+| [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [320](https://github.com/MetOffice/lfric_core/pull/320) Replace sleep intrinsic with C bindings [@EdHone](https://github.com/EdHone)
 | [317](https://github.com/MetOffice/lfric_core/pull/317) Replace copy_field_alg_mod with real_to_real_x  [@mo-alistairp](https://github.com/mo-alistairp)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
