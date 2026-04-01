@@ -27,10 +27,9 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
-| [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -88,6 +87,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [403](https://github.com/MetOffice/lfric_apps/pull/403) Replace copy_field_alg_mod with real_to_real_x builtin [@mo-alistairp](https://github.com/mo-alistairp)
@@ -117,7 +117,6 @@
 | [341](https://github.com/MetOffice/lfric_apps/pull/341) Remove algebra PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
-| [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
@@ -139,12 +138,11 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
 | [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
 | [48](https://github.com/MetOffice/moci/pull/48) Add metadata for the build_pp app [@ericaneininger](https://github.com/ericaneininger)
 | [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
-| [46](https://github.com/MetOffice/moci/pull/46) Add utilities unittests to rose-stem [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
