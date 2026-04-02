@@ -6,9 +6,8 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
@@ -96,7 +95,6 @@
 | [393](https://github.com/MetOffice/lfric_apps/pull/393) Bugfix to bimodal cloud scheme [@iboutle](https://github.com/iboutle)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [384](https://github.com/MetOffice/lfric_apps/pull/384) Align the boundary layer segment size [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [381](https://github.com/MetOffice/lfric_apps/pull/381) Fix possible divide-by-zero error in MoL code [@tommbendall](https://github.com/tommbendall)
@@ -115,6 +113,7 @@
 | [341](https://github.com/MetOffice/lfric_apps/pull/341) Remove algebra PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
+| [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
