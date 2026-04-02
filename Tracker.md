@@ -12,9 +12,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [417](https://github.com/MetOffice/lfric_apps/pull/417) revert mistaken merge in tasks_lfric_atm.cylc [@mo-marqh](https://github.com/mo-marqh)
+| [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
@@ -44,6 +45,11 @@
 |Num PRs: 1
 |:---
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
+
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [27](https://github.com/MetOffice/socrates/pull/27) Update gas list (and gas data) with additional species [@nichollsh](https://github.com/nichollsh)
 
 ### MetOffice/ukca
 |Num PRs: 1
