@@ -46,11 +46,6 @@
 |:---
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
-### MetOffice/socrates
-|Num PRs: 1
-|:---
-| [27](https://github.com/MetOffice/socrates/pull/27) Update gas list (and gas data) with additional species [@nichollsh](https://github.com/nichollsh)
-
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
