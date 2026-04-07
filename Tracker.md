@@ -7,8 +7,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [85](https://github.com/MetOffice/jules/pull/85) Fix metstats bug [@ppharris](https://github.com/ppharris)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
@@ -59,8 +60,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [550](https://github.com/MetOffice/fab/pull/550) Honor type hinting deprecation  [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
 | [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
@@ -73,9 +75,10 @@
 | [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
 | [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
+| [85](https://github.com/MetOffice/jules/pull/85) Fix metstats bug [@ppharris](https://github.com/ppharris)
 | [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [50](https://github.com/MetOffice/jules/pull/50) JULES Contributor Licence Agreement [@yaswant](https://github.com/yaswant)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
@@ -158,9 +161,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [219](https://github.com/MetOffice/SimSys_Scripts/pull/219) Fix umdp lower and camel case checking [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
