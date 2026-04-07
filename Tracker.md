@@ -1,8 +1,10 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 1
+|Num PRs: 3
 |:---
+| [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
+| [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
@@ -58,13 +60,12 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [540](https://github.com/MetOffice/fab/pull/540) #539 Remove message about builtins. [@hiker](https://github.com/hiker)
-| [538](https://github.com/MetOffice/fab/pull/538) #469 Removed the creation of parsable_x90 files. Fixes #458. [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
-| [504](https://github.com/MetOffice/fab/pull/504) 313 unify flag handling [@hiker](https://github.com/hiker)
+| [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
 | [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
