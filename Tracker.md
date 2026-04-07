@@ -53,11 +53,6 @@
 |:---
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
-### MetOffice/um
-|Num PRs: 1
-|:---
-| [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
-
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 |Number of open PRs: 6
