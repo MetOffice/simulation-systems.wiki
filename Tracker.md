@@ -13,9 +13,8 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [417](https://github.com/MetOffice/lfric_apps/pull/417) revert mistaken merge in tasks_lfric_atm.cylc [@mo-marqh](https://github.com/mo-marqh)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
@@ -27,9 +26,8 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 | [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
@@ -76,9 +74,9 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [417](https://github.com/MetOffice/lfric_apps/pull/417) revert mistaken merge in tasks_lfric_atm.cylc [@mo-marqh](https://github.com/mo-marqh)
 | [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
+| [410](https://github.com/MetOffice/lfric_apps/pull/410) Remove hard-coded crayhost from Genoa switching [@oakleybrunt](https://github.com/oakleybrunt)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [403](https://github.com/MetOffice/lfric_apps/pull/403) Replace copy_field_alg_mod with real_to_real_x builtin [@mo-alistairp](https://github.com/mo-alistairp)
@@ -104,8 +102,8 @@
 | [352](https://github.com/MetOffice/lfric_apps/pull/352) Improve moisture conservation diagnostics [@iboutle](https://github.com/iboutle)
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [341](https://github.com/MetOffice/lfric_apps/pull/341) Remove algebra PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
+| [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
