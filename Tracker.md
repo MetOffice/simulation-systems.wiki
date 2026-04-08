@@ -13,10 +13,9 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [417](https://github.com/MetOffice/lfric_apps/pull/417) revert mistaken merge in tasks_lfric_atm.cylc [@mo-marqh](https://github.com/mo-marqh)
-| [383](https://github.com/MetOffice/lfric_apps/pull/383) Bit reproducible checkpoint/restart of stochastic physics SPT and SKEB schemes [@stevemullerworth](https://github.com/stevemullerworth)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
@@ -28,9 +27,10 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 1
+|Num PRs: 2
 |:---
-| [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
+| [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+| [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -54,19 +54,13 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
-| [550](https://github.com/MetOffice/fab/pull/550) Honor type hinting deprecation  [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
 | [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
 | [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
-### MetOffice/gcom
-|Number of open PRs: 1
-|:---
-| [25](https://github.com/MetOffice/gcom/pull/25) Rename modules with clashing names [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
 |Number of open PRs: 7
@@ -134,7 +128,7 @@
 ### MetOffice/moci
 |Number of open PRs: 2
 |:---
-| [49](https://github.com/MetOffice/moci/pull/49) Postproc updates for UKESM2 [@marcstring](https://github.com/marcstring)
+| [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 | [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
 
 ### MetOffice/ngmo-environments
