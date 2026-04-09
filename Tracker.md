@@ -76,7 +76,6 @@
 | [403](https://github.com/MetOffice/lfric_apps/pull/403) Replace copy_field_alg_mod with real_to_real_x builtin [@mo-alistairp](https://github.com/mo-alistairp)
 | [402](https://github.com/MetOffice/lfric_apps/pull/402) Impose max limit on in-cloud water-content in pc2_checks [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
-| [398](https://github.com/MetOffice/lfric_apps/pull/398) Add parallel adjoint tests [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [397](https://github.com/MetOffice/lfric_apps/pull/397) Add control for XIOS logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [393](https://github.com/MetOffice/lfric_apps/pull/393) Bugfix to bimodal cloud scheme [@iboutle](https://github.com/iboutle)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
@@ -93,14 +92,15 @@
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [363](https://github.com/MetOffice/lfric_apps/pull/363) Fix/289 improve sw lw radiation omp scaling [@jirudaya](https://github.com/jirudaya)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
-| [352](https://github.com/MetOffice/lfric_apps/pull/352) Improve moisture conservation diagnostics [@iboutle](https://github.com/iboutle)
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
+| [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 14
+|Number of open PRs: 15
 |:---
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [317](https://github.com/MetOffice/lfric_core/pull/317) Replace copy_field_alg_mod with real_to_real_x  [@mo-alistairp](https://github.com/mo-alistairp)
@@ -112,6 +112,7 @@
 | [290](https://github.com/MetOffice/lfric_core/pull/290) Allow applications partitioning meshes to specify partition constraints (imposed by multigrid) [@mo-rickywong](https://github.com/mo-rickywong)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [258](https://github.com/MetOffice/lfric_core/pull/258) Add fortitude to CI/CD pipeline [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) Add skeleton fab script [@hiker](https://github.com/hiker)
 | [238](https://github.com/MetOffice/lfric_core/pull/238) New function space options for coordinate fields [@tommbendall](https://github.com/tommbendall)
