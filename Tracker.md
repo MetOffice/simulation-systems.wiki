@@ -38,6 +38,11 @@
 |:---
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
+
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
