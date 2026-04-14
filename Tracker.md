@@ -111,8 +111,10 @@
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 17
 |:---
+| [331](https://github.com/MetOffice/lfric_core/pull/331) Reformat stop calls to avoid model stopping without error code [@EdHone](https://github.com/EdHone)
+| [330](https://github.com/MetOffice/lfric_core/pull/330) Temporal reading configuration for io_demo [@EdHone](https://github.com/EdHone)
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [317](https://github.com/MetOffice/lfric_core/pull/317) Replace copy_field_alg_mod with real_to_real_x  [@mo-alistairp](https://github.com/mo-alistairp)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
