@@ -14,9 +14,16 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
-### MetOffice/lfric_core
-|Num PRs: 5
+### MetOffice/lfric_apps
+|Num PRs: 2
 |:---
+| [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [434](https://github.com/MetOffice/lfric_apps/pull/434) Tidying up lfricinputs [@mo-lottieturner](https://github.com/mo-lottieturner)
+
+### MetOffice/lfric_core
+|Num PRs: 6
+|:---
+| [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [290](https://github.com/MetOffice/lfric_core/pull/290) Allow applications partitioning meshes to specify partition constraints (imposed by multigrid) [@mo-rickywong](https://github.com/mo-rickywong)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -38,20 +45,21 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [224](https://github.com/MetOffice/SimSys_Scripts/pull/224) update suite_report to use cylc-run sources [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/socrates
 |Num PRs: 1
 |:---
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
+|Num PRs: 2
+|:---
+| [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
+| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
+
+### MetOffice/um_doc
 |Num PRs: 1
 |:---
-| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
+| [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -84,6 +92,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [434](https://github.com/MetOffice/lfric_apps/pull/434) Tidying up lfricinputs [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
 | [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
@@ -112,12 +122,11 @@
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
-| [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 16
 |:---
+| [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
 | [330](https://github.com/MetOffice/lfric_core/pull/330) Temporal reading configuration for io_demo [@EdHone](https://github.com/EdHone)
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [317](https://github.com/MetOffice/lfric_core/pull/317) Replace copy_field_alg_mod with real_to_real_x  [@mo-alistairp](https://github.com/mo-alistairp)
@@ -158,9 +167,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [224](https://github.com/MetOffice/SimSys_Scripts/pull/224) update suite_report to use cylc-run sources [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [222](https://github.com/MetOffice/SimSys_Scripts/pull/222) Lfric macros update [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
@@ -178,13 +186,20 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
-### MetOffice/um
-|Number of open PRs: 5
+### MetOffice/um_doc
+|Number of open PRs: 1
 |:---
+| [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
+
+### MetOffice/um
+|Number of open PRs: 6
+|:---
+| [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
