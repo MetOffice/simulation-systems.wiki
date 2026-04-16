@@ -60,8 +60,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [556](https://github.com/MetOffice/fab/pull/556) 555 multiple c main programs [@hiker](https://github.com/hiker)
 | [553](https://github.com/MetOffice/fab/pull/553) #311 Make Categories extendable [@hiker](https://github.com/hiker)
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
