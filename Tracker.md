@@ -85,7 +85,6 @@
 |Number of open PRs: 30
 |:---
 | [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
-| [430](https://github.com/MetOffice/lfric_apps/pull/430) Compatibility Simplify & Test space_from_metadata [@mo-marqh](https://github.com/mo-marqh)
 | [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
 | [410](https://github.com/MetOffice/lfric_apps/pull/410) Remove hard-coded crayhost from Genoa switching [@oakleybrunt](https://github.com/oakleybrunt)
@@ -114,6 +113,7 @@
 | [326](https://github.com/MetOffice/lfric_apps/pull/326) Beware Earth radius in single precision [@iboutle](https://github.com/iboutle)
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [324](https://github.com/MetOffice/lfric_apps/pull/324) Update App calls to partition type api [@mo-rickywong](https://github.com/mo-rickywong)
+| [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
