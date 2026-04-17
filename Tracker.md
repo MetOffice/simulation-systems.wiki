@@ -15,9 +15,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 2
 |:---
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [434](https://github.com/MetOffice/lfric_apps/pull/434) Tidying up lfricinputs [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -38,6 +39,11 @@
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
+### MetOffice/shumlib
+|Num PRs: 1
+|:---
+| [26](https://github.com/MetOffice/shumlib/pull/26) Add CMake support to shumlib [@t00sa](https://github.com/t00sa)
+
 ### MetOffice/simit-spack
 |Num PRs: 1
 |:---
@@ -49,8 +55,9 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [33](https://github.com/MetOffice/ukca/pull/33) add a single line to CONTRIBUTORS [@yg460-cam](https://github.com/yg460-cam)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
@@ -89,6 +96,7 @@
 | [437](https://github.com/MetOffice/lfric_apps/pull/437) Add precision option to local_build.py [@oakleybrunt](https://github.com/oakleybrunt)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [434](https://github.com/MetOffice/lfric_apps/pull/434) Tidying up lfricinputs [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [433](https://github.com/MetOffice/lfric_apps/pull/433) Add logical to allow for the fixing the duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 | [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
 | [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
@@ -114,7 +122,6 @@
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
@@ -179,8 +186,10 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 2
+|Number of open PRs: 4
 |:---
+| [33](https://github.com/MetOffice/ukca/pull/33) add a single line to CONTRIBUTORS [@yg460-cam](https://github.com/yg460-cam)
+| [32](https://github.com/MetOffice/ukca/pull/32) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 [@theabro](https://github.com/theabro)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
@@ -190,8 +199,9 @@
 | [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [71](https://github.com/MetOffice/um/pull/71) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 | [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
