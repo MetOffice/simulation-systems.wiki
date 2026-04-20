@@ -49,6 +49,11 @@
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
+### MetOffice/um_doc
+|Num PRs: 1
+|:---
+| [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
+
 ### MetOffice/um
 |Num PRs: 1
 |:---
@@ -178,8 +183,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um_doc
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
 | [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
