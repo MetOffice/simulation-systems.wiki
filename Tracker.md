@@ -16,9 +16,10 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 2
 |:---
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Num PRs: 6
@@ -56,9 +57,8 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [33](https://github.com/MetOffice/ukca/pull/33) add a single line to CONTRIBUTORS [@yg460-cam](https://github.com/yg460-cam)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
@@ -188,9 +188,8 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [33](https://github.com/MetOffice/ukca/pull/33) add a single line to CONTRIBUTORS [@yg460-cam](https://github.com/yg460-cam)
 | [32](https://github.com/MetOffice/ukca/pull/32) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 [@theabro](https://github.com/theabro)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
