@@ -16,35 +16,25 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [380](https://github.com/MetOffice/lfric_apps/pull/380) Fix rare issue with transport of tracers when substepping [@tommbendall](https://github.com/tommbendall)
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Num PRs: 6
+|Num PRs: 5
 |:---
-| [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [290](https://github.com/MetOffice/lfric_core/pull/290) Allow applications partitioning meshes to specify partition constraints (imposed by multigrid) [@mo-rickywong](https://github.com/mo-rickywong)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
-### MetOffice/moci
-|Num PRs: 1
-|:---
-| [47](https://github.com/MetOffice/moci/pull/47) update norms comparison for UM output as of UM#5034 [@ericaneininger](https://github.com/ericaneininger)
-
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-
-### MetOffice/shumlib
-|Num PRs: 1
-|:---
-| [26](https://github.com/MetOffice/shumlib/pull/26) Add CMake support to shumlib [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simit-spack
 |Num PRs: 1
@@ -94,6 +84,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [441](https://github.com/MetOffice/lfric_apps/pull/441) Separate model checksum and finalise [@ss421](https://github.com/ss421)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [437](https://github.com/MetOffice/lfric_apps/pull/437) Add precision option to local_build.py [@oakleybrunt](https://github.com/oakleybrunt)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -123,7 +114,6 @@
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
@@ -156,11 +146,6 @@
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
-### MetOffice/shumlib
-|Number of open PRs: 1
-|:---
-| [26](https://github.com/MetOffice/shumlib/pull/26) Add CMake support to shumlib [@t00sa](https://github.com/t00sa)
-
 ### MetOffice/simit-spack
 |Number of open PRs: 3
 |:---
@@ -169,9 +154,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [222](https://github.com/MetOffice/SimSys_Scripts/pull/222) Lfric macros update [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
