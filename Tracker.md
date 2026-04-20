@@ -16,16 +16,14 @@
 | [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [380](https://github.com/MetOffice/lfric_apps/pull/380) Fix rare issue with transport of tracers when substepping [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
-| [290](https://github.com/MetOffice/lfric_core/pull/290) Allow applications partitioning meshes to specify partition constraints (imposed by multigrid) [@mo-rickywong](https://github.com/mo-rickywong)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -83,7 +81,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [442](https://github.com/MetOffice/lfric_apps/pull/442) FIX: PR#363 apply macros.py [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [441](https://github.com/MetOffice/lfric_apps/pull/441) Separate model checksum and finalise [@ss421](https://github.com/ss421)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [437](https://github.com/MetOffice/lfric_apps/pull/437) Add precision option to local_build.py [@oakleybrunt](https://github.com/oakleybrunt)
@@ -104,7 +101,6 @@
 | [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [380](https://github.com/MetOffice/lfric_apps/pull/380) Fix rare issue with transport of tracers when substepping [@tommbendall](https://github.com/tommbendall)
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [368](https://github.com/MetOffice/lfric_apps/pull/368) Refactor fast physics [@iboutle](https://github.com/iboutle)
@@ -113,10 +109,13 @@
 | [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
+| [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 17
+|Number of open PRs: 18
 |:---
+| [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
 | [330](https://github.com/MetOffice/lfric_core/pull/330) Temporal reading configuration for io_demo [@EdHone](https://github.com/EdHone)
