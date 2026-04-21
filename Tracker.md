@@ -15,8 +15,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [446](https://github.com/MetOffice/lfric_apps/pull/446) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [433](https://github.com/MetOffice/lfric_apps/pull/433) Add logical to allow for the fixing the duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 
@@ -57,10 +58,11 @@
 | [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 3
 |:---
 | [71](https://github.com/MetOffice/um/pull/71) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 | [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
+| [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -88,6 +90,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [446](https://github.com/MetOffice/lfric_apps/pull/446) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
 | [444](https://github.com/MetOffice/lfric_apps/pull/444) Used getter and setter for io_value_type%data attribute [@allynt](https://github.com/allynt)
 | [441](https://github.com/MetOffice/lfric_apps/pull/441) Separate model checksum and finalise [@ss421](https://github.com/ss421)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
@@ -114,7 +117,6 @@
 | [368](https://github.com/MetOffice/lfric_apps/pull/368) Refactor fast physics [@iboutle](https://github.com/iboutle)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
-| [348](https://github.com/MetOffice/lfric_apps/pull/348) Revise and optimise PMSL calculation [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
@@ -122,6 +124,7 @@
 ### MetOffice/lfric_core
 |Number of open PRs: 19
 |:---
+| [340](https://github.com/MetOffice/lfric_core/pull/340) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
 | [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
@@ -133,7 +136,6 @@
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
-| [303](https://github.com/MetOffice/lfric_core/pull/303) Infrastructure for PMSL calculation [@iboutle](https://github.com/iboutle)
 | [290](https://github.com/MetOffice/lfric_core/pull/290) Allow applications partitioning meshes to specify partition constraints (imposed by multigrid) [@mo-rickywong](https://github.com/mo-rickywong)
 | [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -161,8 +163,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [618](https://github.com/MetOffice/simulation-systems/pull/618) rename tab [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadat policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
