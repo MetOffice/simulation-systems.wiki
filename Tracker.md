@@ -7,18 +7,18 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
-| [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 2
 |:---
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [433](https://github.com/MetOffice/lfric_apps/pull/433) Add logical to allow for the fixing the duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -45,14 +45,21 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [32](https://github.com/MetOffice/ukca/pull/32) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 [@theabro](https://github.com/theabro)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
-### MetOffice/um
+### MetOffice/um_doc
 |Num PRs: 1
 |:---
+| [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
+
+### MetOffice/um
+|Num PRs: 2
+|:---
+| [71](https://github.com/MetOffice/um/pull/71) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 | [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
@@ -68,7 +75,7 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
@@ -76,7 +83,6 @@
 | [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [50](https://github.com/MetOffice/jules/pull/50) JULES Contributor Licence Agreement [@yaswant](https://github.com/yaswant)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
-| [40](https://github.com/MetOffice/jules/pull/40) Vn8.0 lsh new zw lsh full hydraulic connect (old_T#1485)[issue #33] [@caroduro](https://github.com/caroduro)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
@@ -114,8 +120,9 @@
 | [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 19
 |:---
+| [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
@@ -152,11 +159,6 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 | [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-
-### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
-|:---
-| [216](https://github.com/MetOffice/SimSys_Scripts/pull/216) Add basic pytest tests for umdp3_conformance.py [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
 |Number of open PRs: 3
