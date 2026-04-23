@@ -91,6 +91,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [450](https://github.com/MetOffice/lfric_apps/pull/450) Port PC2 cloud-scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [446](https://github.com/MetOffice/lfric_apps/pull/446) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
 | [444](https://github.com/MetOffice/lfric_apps/pull/444) Used getter and setter for io_value_type%data attribute [@allynt](https://github.com/allynt)
 | [443](https://github.com/MetOffice/lfric_apps/pull/443) Enable use of very long pathnames for IAU multifile IO [@SamanthaPullen](https://github.com/SamanthaPullen)
@@ -120,11 +121,11 @@
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [337](https://github.com/MetOffice/lfric_apps/pull/337) Read access xml [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 19
 |:---
+| [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [340](https://github.com/MetOffice/lfric_core/pull/340) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
