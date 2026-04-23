@@ -56,10 +56,11 @@
 | [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [71](https://github.com/MetOffice/um/pull/71) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
+| [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
