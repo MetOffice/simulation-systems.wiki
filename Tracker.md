@@ -128,8 +128,8 @@
 |:---
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [340](https://github.com/MetOffice/lfric_core/pull/340) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
-| [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
+| [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
 | [330](https://github.com/MetOffice/lfric_core/pull/330) Temporal reading configuration for io_demo [@EdHone](https://github.com/EdHone)
