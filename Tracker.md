@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [561](https://github.com/MetOffice/fab/pull/561) 559 support external declarations [@hiker](https://github.com/hiker)
 | [553](https://github.com/MetOffice/fab/pull/553) #311 Make Categories extendable [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
@@ -17,8 +18,8 @@
 ### MetOffice/lfric_apps
 |Num PRs: 2
 |:---
+| [453](https://github.com/MetOffice/lfric_apps/pull/453) remove source directory from housekeeping [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [433](https://github.com/MetOffice/lfric_apps/pull/433) Add logical to allow for the fixing the duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -45,29 +46,22 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [32](https://github.com/MetOffice/ukca/pull/32) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 [@theabro](https://github.com/theabro)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
-
 ### MetOffice/um
-|Num PRs: 4
+|Num PRs: 2
 |:---
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
-| [71](https://github.com/MetOffice/um/pull/71) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
-| [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 8
+|Number of open PRs: 9
 |:---
+| [561](https://github.com/MetOffice/fab/pull/561) 559 support external declarations [@hiker](https://github.com/hiker)
 | [558](https://github.com/MetOffice/fab/pull/558) 557 contained subroutines are not external [@hiker](https://github.com/hiker)
 | [556](https://github.com/MetOffice/fab/pull/556) 555 multiple c main programs [@hiker](https://github.com/hiker)
 | [553](https://github.com/MetOffice/fab/pull/553) #311 Make Categories extendable [@hiker](https://github.com/hiker)
@@ -101,7 +95,6 @@
 | [441](https://github.com/MetOffice/lfric_apps/pull/441) Separate model checksum and finalise [@ss421](https://github.com/ss421)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [433](https://github.com/MetOffice/lfric_apps/pull/433) Add logical to allow for the fixing the duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 | [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
 | [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
@@ -123,10 +116,12 @@
 | [368](https://github.com/MetOffice/lfric_apps/pull/368) Refactor fast physics [@iboutle](https://github.com/iboutle)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
+| [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 21
 |:---
+| [347](https://github.com/MetOffice/lfric_core/pull/347) Fix log field [@mike-hobson](https://github.com/mike-hobson)
 | [346](https://github.com/MetOffice/lfric_core/pull/346) remove source directory from housekeeping [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [340](https://github.com/MetOffice/lfric_core/pull/340) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
@@ -186,28 +181,24 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [32](https://github.com/MetOffice/ukca/pull/32) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 [@theabro](https://github.com/theabro)
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um_doc
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [17](https://github.com/MetOffice/um_doc/pull/17) Documentation changes for fix to N2O5 hydrolysis reactions [@theabro](https://github.com/theabro)
 | [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
-|Number of open PRs: 9
+|Number of open PRs: 7
 |:---
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
-| [71](https://github.com/MetOffice/um/pull/71) Fix duplicate heterogeneous chemistry reactions in UKCA StratTrop and CRI-Strat2 schemes [@theabro](https://github.com/theabro)
 | [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 | [64](https://github.com/MetOffice/um/pull/64) Migrate jules pftparm metadata to jules shared [@maggiehendry](https://github.com/maggiehendry)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
-| [57](https://github.com/MetOffice/um/pull/57) Add fab script [@hiker](https://github.com/hiker)
 | [46](https://github.com/MetOffice/um/pull/46) Trop max height update [@GAndrsn](https://github.com/GAndrsn)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
