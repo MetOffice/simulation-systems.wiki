@@ -16,9 +16,8 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [453](https://github.com/MetOffice/lfric_apps/pull/453) remove source directory from housekeeping [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
@@ -52,9 +51,8 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
@@ -87,7 +85,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [453](https://github.com/MetOffice/lfric_apps/pull/453) remove source directory from housekeeping [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [450](https://github.com/MetOffice/lfric_apps/pull/450) Port PC2 cloud-scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [446](https://github.com/MetOffice/lfric_apps/pull/446) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
 | [444](https://github.com/MetOffice/lfric_apps/pull/444) Used getter and setter for io_value_type%data attribute [@allynt](https://github.com/allynt)
@@ -117,16 +114,16 @@
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 20
 |:---
 | [347](https://github.com/MetOffice/lfric_core/pull/347) Fix log field [@mike-hobson](https://github.com/mike-hobson)
-| [346](https://github.com/MetOffice/lfric_core/pull/346) remove source directory from housekeeping [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [340](https://github.com/MetOffice/lfric_core/pull/340) Release management: version string and components [@mo-marqh](https://github.com/mo-marqh)
-| [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
+| [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [333](https://github.com/MetOffice/lfric_core/pull/333) Clean halo depth [@mike-hobson](https://github.com/mike-hobson)
 | [330](https://github.com/MetOffice/lfric_core/pull/330) Temporal reading configuration for io_demo [@EdHone](https://github.com/EdHone)
