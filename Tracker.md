@@ -22,11 +22,10 @@
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Lfric2um soil levels [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
-| [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
@@ -118,7 +117,7 @@
 | [340](https://github.com/MetOffice/lfric_apps/pull/340) Bdy imp4 remove j and preserve blocking loop [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 19
 |:---
 | [347](https://github.com/MetOffice/lfric_core/pull/347) Fix log field [@mike-hobson](https://github.com/mike-hobson)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
@@ -134,7 +133,6 @@
 | [311](https://github.com/MetOffice/lfric_core/pull/311) Enable interpolation of time-varying input data with temporal controller [@EdHone](https://github.com/EdHone)
 | [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
-| [285](https://github.com/MetOffice/lfric_core/pull/285) Add external rose metadata to configurator [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [246](https://github.com/MetOffice/lfric_core/pull/246) Add skeleton fab script [@hiker](https://github.com/hiker)
