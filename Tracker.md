@@ -117,8 +117,8 @@
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [368](https://github.com/MetOffice/lfric_apps/pull/368) Refactor fast physics [@iboutle](https://github.com/iboutle)
+| [367](https://github.com/MetOffice/lfric_apps/pull/367) Lfric2lfric test multi cpu [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
