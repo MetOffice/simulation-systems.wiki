@@ -53,8 +53,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [79](https://github.com/MetOffice/um/pull/79) Update ESNZ Rose Stem Configuration [@tinyendian](https://github.com/tinyendian)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 
 ## Open PRs (all, excluding drafts)
@@ -72,9 +73,8 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
-| [108](https://github.com/MetOffice/jules/pull/108) Replace NIWA Rose Stem configuration with ESNZ config for Cascade HPC [@tinyendian](https://github.com/tinyendian)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
@@ -184,8 +184,9 @@
 | [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [79](https://github.com/MetOffice/um/pull/79) Update ESNZ Rose Stem Configuration [@tinyendian](https://github.com/tinyendian)
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [67](https://github.com/MetOffice/um/pull/67) Optimisations to nudging scheme and change to GCOM8.5 [@mo-andymalcolm](https://github.com/mo-andymalcolm)
