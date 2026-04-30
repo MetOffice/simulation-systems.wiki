@@ -25,9 +25,10 @@
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [349](https://github.com/MetOffice/lfric_core/pull/349) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
+| [341](https://github.com/MetOffice/lfric_core/pull/341) Deprecate copy field halo kernel [@mo-alistairp](https://github.com/mo-alistairp)
 | [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -46,11 +47,6 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [226](https://github.com/MetOffice/SimSys_Scripts/pull/226) Add additional unit tests [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/ukca
 |Num PRs: 2
@@ -97,6 +93,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles : vn3.1.1 read nudging data [@mcdalvi](https://github.com/mcdalvi)
 | [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
 | [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -126,7 +123,6 @@
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
@@ -170,9 +166,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [226](https://github.com/MetOffice/SimSys_Scripts/pull/226) Add additional unit tests [@r-sharp](https://github.com/r-sharp)
 | [225](https://github.com/MetOffice/SimSys_Scripts/pull/225) Multithreading apply_macros [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
