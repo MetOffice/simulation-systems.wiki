@@ -96,6 +96,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [476](https://github.com/MetOffice/lfric_apps/pull/476) smooth lambda [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
 | [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -125,7 +126,6 @@
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [360](https://github.com/MetOffice/lfric_apps/pull/360) GC6 required namelist items [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
