@@ -8,12 +8,11 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [111](https://github.com/MetOffice/jules/pull/111) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
-| [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
@@ -55,9 +54,10 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
+| [79](https://github.com/MetOffice/um/pull/79) Update ESNZ Rose Stem Configuration [@tinyendian](https://github.com/tinyendian)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
@@ -92,7 +92,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles : vn3.1.1 read nudging data [@mcdalvi](https://github.com/mcdalvi)
 | [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
 | [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -106,6 +105,7 @@
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
+| [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -124,8 +124,9 @@
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 22
 |:---
+| [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [356](https://github.com/MetOffice/lfric_core/pull/356) Fix rose stem io demo and lbc demo [@mo-rickywong](https://github.com/mo-rickywong)
 | [352](https://github.com/MetOffice/lfric_core/pull/352) Enable lfric_xios_file_type to take configuration from an associated XIOS field group [@EdHone](https://github.com/EdHone)
 | [349](https://github.com/MetOffice/lfric_core/pull/349) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
@@ -137,6 +138,7 @@
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [330](https://github.com/MetOffice/lfric_core/pull/330) Temporal reading configuration for io_demo [@EdHone](https://github.com/EdHone)
+| [326](https://github.com/MetOffice/lfric_core/pull/326) Add an io_value type for integers [@stevemullerworth](https://github.com/stevemullerworth)
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
@@ -170,8 +172,9 @@
 | [225](https://github.com/MetOffice/SimSys_Scripts/pull/225) Multithreading apply_macros [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [623](https://github.com/MetOffice/simulation-systems/pull/623) Add technical guide for JULES visibility change [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadat policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
