@@ -36,6 +36,11 @@
 |:---
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
+### MetOffice/monc
+|Num PRs: 1
+|:---
+| [2](https://github.com/MetOffice/monc/pull/2) Add back expected empty output directories. [@trjr](https://github.com/trjr)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -45,11 +50,6 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/simulation-systems
-|Num PRs: 1
-|:---
-| [623](https://github.com/MetOffice/simulation-systems/pull/623) Add technical guide for JULES visibility change [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ukca
 |Num PRs: 2
@@ -156,6 +156,11 @@
 |Number of open PRs: 1
 |:---
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+
+### MetOffice/monc
+|Number of open PRs: 1
+|:---
+| [2](https://github.com/MetOffice/monc/pull/2) Add back expected empty output directories. [@trjr](https://github.com/trjr)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
