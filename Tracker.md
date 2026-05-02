@@ -58,8 +58,9 @@
 | [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [82](https://github.com/MetOffice/um/pull/82) Fix incorrect tdims usage replaced with pdims in rho_dry and rho_r2 i… [@eartfr](https://github.com/eartfr)
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [79](https://github.com/MetOffice/um/pull/79) Update ESNZ Rose Stem Configuration [@tinyendian](https://github.com/tinyendian)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
@@ -205,8 +206,9 @@
 | [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
-|Number of open PRs: 9
+|Number of open PRs: 10
 |:---
+| [82](https://github.com/MetOffice/um/pull/82) Fix incorrect tdims usage replaced with pdims in rho_dry and rho_r2 i… [@eartfr](https://github.com/eartfr)
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [79](https://github.com/MetOffice/um/pull/79) Update ESNZ Rose Stem Configuration [@tinyendian](https://github.com/tinyendian)
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
