@@ -1,10 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 3
+|Num PRs: 1
 |:---
-| [561](https://github.com/MetOffice/fab/pull/561) 559 support external declarations [@hiker](https://github.com/hiker)
-| [553](https://github.com/MetOffice/fab/pull/553) #311 Make Categories extendable [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
@@ -69,11 +67,10 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
 | [561](https://github.com/MetOffice/fab/pull/561) 559 support external declarations [@hiker](https://github.com/hiker)
 | [556](https://github.com/MetOffice/fab/pull/556) 555 multiple c main programs [@hiker](https://github.com/hiker)
-| [553](https://github.com/MetOffice/fab/pull/553) #311 Make Categories extendable [@hiker](https://github.com/hiker)
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
 | [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
