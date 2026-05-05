@@ -101,11 +101,44 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
+### MetOffice/lfric_apps
+|Number of open PRs: 30
+|:---
+| [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
+| [476](https://github.com/MetOffice/lfric_apps/pull/476) smooth lambda [@Adrian-Lock](https://github.com/Adrian-Lock)
+| [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
+| [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
+| [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [464](https://github.com/MetOffice/lfric_apps/pull/464) PC2 response to horizontal mixing [@iboutle](https://github.com/iboutle)
+| [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [458](https://github.com/MetOffice/lfric_apps/pull/458) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
+| [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
+| [455](https://github.com/MetOffice/lfric_apps/pull/455) Output Metadata Validation Testing [@mo-marqh](https://github.com/mo-marqh)
+| [444](https://github.com/MetOffice/lfric_apps/pull/444) Used getter and setter for io_value_type%data attribute [@allynt](https://github.com/allynt)
+| [443](https://github.com/MetOffice/lfric_apps/pull/443) Enable use of very long pathnames for IAU multifile IO [@SamanthaPullen](https://github.com/SamanthaPullen)
+| [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
+| [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
+| [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
+| [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
+| [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [402](https://github.com/MetOffice/lfric_apps/pull/402) Impose max limit on in-cloud water-content in pc2_checks [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
+| [397](https://github.com/MetOffice/lfric_apps/pull/397) Add control for XIOS logging [@oakleybrunt](https://github.com/oakleybrunt)
+| [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
+| [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
+| [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
+| [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 20
 |:---
 | [362](https://github.com/MetOffice/lfric_core/pull/362) Extend values doc in modeldb section [@stevemullerworth](https://github.com/stevemullerworth)
-| [360](https://github.com/MetOffice/lfric_core/pull/360) Fix core macros [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [356](https://github.com/MetOffice/lfric_core/pull/356) Fix rose stem io demo and lbc demo [@mo-rickywong](https://github.com/mo-rickywong)
