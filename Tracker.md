@@ -14,18 +14,15 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 3
 |:---
-| [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 | [455](https://github.com/MetOffice/lfric_apps/pull/455) Output Metadata Validation Testing [@mo-marqh](https://github.com/mo-marqh)
-| [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [341](https://github.com/MetOffice/lfric_core/pull/341) Deprecate copy field halo kernel [@mo-alistairp](https://github.com/mo-alistairp)
 | [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -118,7 +115,6 @@
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [431](https://github.com/MetOffice/lfric_apps/pull/431) Configure LFRic to receive meltpond fields as grid box mean [@timgraham-Met](https://github.com/timgraham-Met)
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
-| [416](https://github.com/MetOffice/lfric_apps/pull/416) Remove alg scripts which stop OMP being added to alg [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [411](https://github.com/MetOffice/lfric_apps/pull/411) 407 add fab for gravity wave [@hiker](https://github.com/hiker)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -132,11 +128,11 @@
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 | [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 19
+|Number of open PRs: 18
 |:---
-| [362](https://github.com/MetOffice/lfric_core/pull/362) Extend values doc in modeldb section [@stevemullerworth](https://github.com/stevemullerworth)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [352](https://github.com/MetOffice/lfric_core/pull/352) Enable lfric_xios_file_type to take configuration from an associated XIOS field group [@EdHone](https://github.com/EdHone)
@@ -185,9 +181,8 @@
 | [230](https://github.com/MetOffice/SimSys_Scripts/pull/230) Lfric macros jules meta [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [623](https://github.com/MetOffice/simulation-systems/pull/623) Add technical guide for JULES visibility change [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadat policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
