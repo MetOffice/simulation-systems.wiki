@@ -101,6 +101,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
 | [485](https://github.com/MetOffice/lfric_apps/pull/485) Add code for cloud-top height diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
@@ -130,7 +131,6 @@
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
-| [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
