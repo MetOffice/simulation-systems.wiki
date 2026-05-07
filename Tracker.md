@@ -27,9 +27,11 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 1
+|Num PRs: 3
 |:---
+| [54](https://github.com/MetOffice/moci/pull/54) mocilib documentation [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+| [45](https://github.com/MetOffice/moci/pull/45) Fix code quality warnings [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/monc
 |Num PRs: 1
@@ -140,8 +142,8 @@
 | [347](https://github.com/MetOffice/lfric_core/pull/347) Fix log field [@mike-hobson](https://github.com/mike-hobson)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [341](https://github.com/MetOffice/lfric_core/pull/341) Deprecate copy field halo kernel [@mo-alistairp](https://github.com/mo-alistairp)
-| [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
+| [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [326](https://github.com/MetOffice/lfric_core/pull/326) Add an io_value type for integers [@stevemullerworth](https://github.com/stevemullerworth)
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
@@ -153,9 +155,11 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 1
+|Number of open PRs: 3
 |:---
+| [54](https://github.com/MetOffice/moci/pull/54) mocilib documentation [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+| [45](https://github.com/MetOffice/moci/pull/45) Fix code quality warnings [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/monc
 |Number of open PRs: 1
@@ -166,6 +170,11 @@
 |Number of open PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
+
+### MetOffice/shumlib
+|Number of open PRs: 1
+|:---
+| [27](https://github.com/MetOffice/shumlib/pull/27) Use absolute paths to subdirectories [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simit-spack
 |Number of open PRs: 3
