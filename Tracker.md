@@ -27,11 +27,9 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 3
+|Num PRs: 1
 |:---
-| [54](https://github.com/MetOffice/moci/pull/54) mocilib documentation [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-| [45](https://github.com/MetOffice/moci/pull/45) Fix code quality warnings [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/monc
 |Num PRs: 1
@@ -47,11 +45,6 @@
 |Num PRs: 1
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [232](https://github.com/MetOffice/SimSys_Scripts/pull/232) add version_mod update func [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/ukca
 |Num PRs: 2
@@ -133,8 +126,9 @@
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 19
 |:---
+| [365](https://github.com/MetOffice/lfric_core/pull/365) Remove norm from block gcr diagnostics [@thomasmelvin](https://github.com/thomasmelvin)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [352](https://github.com/MetOffice/lfric_core/pull/352) Enable lfric_xios_file_type to take configuration from an associated XIOS field group [@EdHone](https://github.com/EdHone)
@@ -190,8 +184,10 @@
 | [230](https://github.com/MetOffice/SimSys_Scripts/pull/230) Lfric macros jules meta [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 5
 |:---
+| [626](https://github.com/MetOffice/simulation-systems/pull/626) add lfric version number update [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadat policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
