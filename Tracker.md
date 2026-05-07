@@ -14,10 +14,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
-| [455](https://github.com/MetOffice/lfric_apps/pull/455) Output Metadata Validation Testing [@mo-marqh](https://github.com/mo-marqh)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
@@ -112,7 +111,6 @@
 | [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [458](https://github.com/MetOffice/lfric_apps/pull/458) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
-| [455](https://github.com/MetOffice/lfric_apps/pull/455) Output Metadata Validation Testing [@mo-marqh](https://github.com/mo-marqh)
 | [444](https://github.com/MetOffice/lfric_apps/pull/444) Used getter and setter for io_value_type%data attribute [@allynt](https://github.com/allynt)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -130,6 +128,7 @@
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [382](https://github.com/MetOffice/lfric_apps/pull/382) Turn on bl_segment by default for lfric_atm jobs [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
+| [377](https://github.com/MetOffice/lfric_apps/pull/377) Transmute bl exp and imp kernels over domain [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
