@@ -15,9 +15,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
+| [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
@@ -152,7 +153,7 @@
 ### MetOffice/moci
 |Number of open PRs: 3
 |:---
-| [54](https://github.com/MetOffice/moci/pull/54) mocilib documentation [@Pierre-siddall](https://github.com/Pierre-siddall)
+| [54](https://github.com/MetOffice/moci/pull/54) MOCIlib documentation [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 | [45](https://github.com/MetOffice/moci/pull/45) Fix code quality warnings [@Pierre-siddall](https://github.com/Pierre-siddall)
 
