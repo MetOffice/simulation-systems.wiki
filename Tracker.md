@@ -16,9 +16,8 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
-| [493](https://github.com/MetOffice/lfric_apps/pull/493) Add in the final part of the converge_ga code [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -32,8 +31,9 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [58](https://github.com/MetOffice/moci/pull/58) Capitalise MOCI in README [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
@@ -157,8 +157,9 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [58](https://github.com/MetOffice/moci/pull/58) Capitalise MOCI in README [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 | [45](https://github.com/MetOffice/moci/pull/45) Fix code quality warnings [@Pierre-siddall](https://github.com/Pierre-siddall)
 
@@ -171,11 +172,6 @@
 |Number of open PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-
-### MetOffice/shumlib
-|Number of open PRs: 1
-|:---
-| [27](https://github.com/MetOffice/shumlib/pull/27) Use absolute paths to subdirectories [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/simit-spack
 |Number of open PRs: 3
@@ -191,9 +187,8 @@
 | [230](https://github.com/MetOffice/SimSys_Scripts/pull/230) Lfric macros jules meta [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [626](https://github.com/MetOffice/simulation-systems/pull/626) add lfric version number update [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadat policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
