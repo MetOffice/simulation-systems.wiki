@@ -16,10 +16,11 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [476](https://github.com/MetOffice/lfric_apps/pull/476) smooth lambda [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
+| [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
@@ -155,12 +156,11 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
 | [61](https://github.com/MetOffice/moci/pull/61) Adding ARCHER2 compiler script for mean_nemo [@jonnyhtw](https://github.com/jonnyhtw)
 | [59](https://github.com/MetOffice/moci/pull/59) Handle retrieve_ozone error code from Az-MASS [@jonseddon](https://github.com/jonseddon)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-| [45](https://github.com/MetOffice/moci/pull/45) Fix code quality warnings [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/monc
 |Number of open PRs: 1
