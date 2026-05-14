@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [565](https://github.com/MetOffice/fab/pull/565) 544 include LFRic_core and UM updates [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
@@ -56,10 +55,9 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
-| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
 |Num PRs: 6
@@ -73,9 +71,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 10
+|Number of open PRs: 9
 |:---
-| [565](https://github.com/MetOffice/fab/pull/565) 544 include LFRic_core and UM updates [@hiker](https://github.com/hiker)
 | [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
 | [561](https://github.com/MetOffice/fab/pull/561) 559 support external declarations [@hiker](https://github.com/hiker)
 | [556](https://github.com/MetOffice/fab/pull/556) 555 multiple c main programs [@hiker](https://github.com/hiker)
@@ -126,6 +123,7 @@
 | [428](https://github.com/MetOffice/lfric_apps/pull/428) Remove core dynamics PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
+| [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [402](https://github.com/MetOffice/lfric_apps/pull/402) Impose max limit on in-cloud water-content in pc2_checks [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -134,7 +132,6 @@
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
@@ -204,10 +201,9 @@
 | [16](https://github.com/MetOffice/socrates/pull/16) Script to generate CMIP7 future scenario solar forcing for GA9 spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
-| [21](https://github.com/MetOffice/ukca/pull/21) Segmetation in calls from lfric_apps to radaer [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um_doc
 |Number of open PRs: 1
