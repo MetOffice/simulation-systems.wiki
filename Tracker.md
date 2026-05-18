@@ -97,6 +97,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [496](https://github.com/MetOffice/lfric_apps/pull/496) Enable IAU to be used within the DA outer loop - first stage of developments [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
@@ -106,6 +107,7 @@
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
 | [476](https://github.com/MetOffice/lfric_apps/pull/476) smooth lambda [@Adrian-Lock](https://github.com/Adrian-Lock)
+| [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles : vn3.1.1 read nudging data [@mcdalvi](https://github.com/mcdalvi)
 | [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
 | [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -125,14 +127,13 @@
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
-| [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
 | [372](https://github.com/MetOffice/lfric_core/pull/372) Remove post processing core [@mo-marqh](https://github.com/mo-marqh)
 | [370](https://github.com/MetOffice/lfric_core/pull/370) Adding fortitude rules 1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
+| [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [364](https://github.com/MetOffice/lfric_core/pull/364) Polish unit tests [@MatthewHambley](https://github.com/MatthewHambley)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
