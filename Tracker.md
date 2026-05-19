@@ -15,9 +15,8 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [485](https://github.com/MetOffice/lfric_apps/pull/485) Add code for cloud-top height diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -67,9 +66,8 @@
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
 ### MetOffice/um
-|Num PRs: 6
+|Num PRs: 5
 |:---
-| [82](https://github.com/MetOffice/um/pull/82) Fix incorrect tdims usage replaced with pdims in rho_dry and rho_r2 i… [@eartfr](https://github.com/eartfr)
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [68](https://github.com/MetOffice/um/pull/68) Lessdecomp sat soil respiration function [@eleanorgb](https://github.com/eleanorgb)
@@ -107,12 +105,12 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [496](https://github.com/MetOffice/lfric_apps/pull/496) Enable IAU to be used within the DA outer loop - first stage of developments [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
-| [485](https://github.com/MetOffice/lfric_apps/pull/485) Add code for cloud-top height diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
@@ -139,8 +137,9 @@
 | [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
+| [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [372](https://github.com/MetOffice/lfric_core/pull/372) Remove post processing core [@mo-marqh](https://github.com/mo-marqh)
 | [370](https://github.com/MetOffice/lfric_core/pull/370) Adding fortitude rules 1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
@@ -212,9 +211,9 @@
 ### MetOffice/um
 |Number of open PRs: 11
 |:---
+| [86](https://github.com/MetOffice/um/pull/86) Fix or add missing or mis-matched module names [@t00sa](https://github.com/t00sa)
 | [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
-| [82](https://github.com/MetOffice/um/pull/82) Fix incorrect tdims usage replaced with pdims in rho_dry and rho_r2 i… [@eartfr](https://github.com/eartfr)
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
