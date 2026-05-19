@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
@@ -16,23 +17,23 @@
 ### MetOffice/lfric_apps
 |Num PRs: 4
 |:---
+| [485](https://github.com/MetOffice/lfric_apps/pull/485) Add code for cloud-top height diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
-| [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
+| [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [59](https://github.com/MetOffice/moci/pull/59) Handle retrieve_ozone error code from Az-MASS [@jonseddon](https://github.com/jonseddon)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
@@ -77,12 +78,10 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 9
+|Number of open PRs: 7
 |:---
 | [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
-| [561](https://github.com/MetOffice/fab/pull/561) 559 support external declarations [@hiker](https://github.com/hiker)
 | [556](https://github.com/MetOffice/fab/pull/556) 555 multiple c main programs [@hiker](https://github.com/hiker)
-| [553](https://github.com/MetOffice/fab/pull/553) #311 Make Categories extendable [@hiker](https://github.com/hiker)
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
 | [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
@@ -140,7 +139,7 @@
 | [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
 | [372](https://github.com/MetOffice/lfric_core/pull/372) Remove post processing core [@mo-marqh](https://github.com/mo-marqh)
 | [370](https://github.com/MetOffice/lfric_core/pull/370) Adding fortitude rules 1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
@@ -152,7 +151,6 @@
 | [349](https://github.com/MetOffice/lfric_core/pull/349) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [341](https://github.com/MetOffice/lfric_core/pull/341) Deprecate copy field halo kernel [@mo-alistairp](https://github.com/mo-alistairp)
-| [339](https://github.com/MetOffice/lfric_core/pull/339) Profiling kernels with additional function in psyclone tools [@mattatmet](https://github.com/mattatmet)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [326](https://github.com/MetOffice/lfric_core/pull/326) Add an io_value type for integers [@stevemullerworth](https://github.com/stevemullerworth)
@@ -166,9 +164,8 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [59](https://github.com/MetOffice/moci/pull/59) Handle retrieve_ozone error code from Az-MASS [@jonseddon](https://github.com/jonseddon)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
