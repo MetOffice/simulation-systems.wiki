@@ -34,11 +34,6 @@
 |:---
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [2](https://github.com/MetOffice/monc/pull/2) Add back expected empty output directories. [@trjr](https://github.com/trjr)
-
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -59,21 +54,10 @@
 |:---
 | [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 
-### MetOffice/ukca
-|Num PRs: 1
-|:---
-| [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
-
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
-
 ### MetOffice/um
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
-| [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [68](https://github.com/MetOffice/um/pull/68) Lessdecomp sat soil respiration function [@eleanorgb](https://github.com/eleanorgb)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
@@ -91,7 +75,7 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
-|Number of open PRs: 12
+|Number of open PRs: 11
 |:---
 | [111](https://github.com/MetOffice/jules/pull/111) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [110](https://github.com/MetOffice/jules/pull/110) Add jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -99,7 +83,6 @@
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
-| [83](https://github.com/MetOffice/jules/pull/83) fix weather generator in imogen/isimip [@eleanorgb](https://github.com/eleanorgb)
 | [72](https://github.com/MetOffice/jules/pull/72) Lessdecomp sat [@eleanorgb](https://github.com/eleanorgb)
 | [50](https://github.com/MetOffice/jules/pull/50) JULES Contributor Licence Agreement [@yaswant](https://github.com/yaswant)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
@@ -109,6 +92,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
+| [509](https://github.com/MetOffice/lfric_apps/pull/509) Read files xml [@mo-marqh](https://github.com/mo-marqh)
 | [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
 | [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
@@ -137,8 +122,6 @@
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
-| [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 23
@@ -168,14 +151,10 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [53](https://github.com/MetOffice/moci/pull/53) Azure mass archive [@ericaneininger](https://github.com/ericaneininger)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-
-### MetOffice/monc
-|Number of open PRs: 1
-|:---
-| [2](https://github.com/MetOffice/monc/pull/2) Add back expected empty output directories. [@trjr](https://github.com/trjr)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
@@ -204,24 +183,13 @@
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
-### MetOffice/ukca
-|Number of open PRs: 1
-|:---
-| [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
-
-### MetOffice/um_doc
-|Number of open PRs: 1
-|:---
-| [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
-
 ### MetOffice/um
-|Number of open PRs: 10
+|Number of open PRs: 9
 |:---
 | [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
 | [73](https://github.com/MetOffice/um/pull/73) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
-| [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [68](https://github.com/MetOffice/um/pull/68) Lessdecomp sat soil respiration function [@eleanorgb](https://github.com/eleanorgb)
 | [64](https://github.com/MetOffice/um/pull/64) Migrate jules pftparm metadata to jules shared [@maggiehendry](https://github.com/maggiehendry)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
