@@ -17,7 +17,7 @@
 ### MetOffice/lfric_apps
 |Num PRs: 3
 |:---
-| [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
+| [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
@@ -65,11 +65,15 @@
 |:---
 | [31](https://github.com/MetOffice/ukca/pull/31) Hygroscopicity MS11 ratio option [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 
+### MetOffice/um_doc
+|Num PRs: 1
+|:---
+| [16](https://github.com/MetOffice/um_doc/pull/16) Hygro ratio doc changes [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
+
 ### MetOffice/um
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [80](https://github.com/MetOffice/um/pull/80) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
-| [70](https://github.com/MetOffice/um/pull/70) Hygroscopicity MS11 ratio option UM namelist [@JoeCartonKelly-MO](https://github.com/JoeCartonKelly-MO)
 | [68](https://github.com/MetOffice/um/pull/68) Lessdecomp sat soil respiration function [@eleanorgb](https://github.com/eleanorgb)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
@@ -105,16 +109,19 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
+| [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [496](https://github.com/MetOffice/lfric_apps/pull/496) Enable IAU to be used within the DA outer loop - first stage of developments [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
+| [483](https://github.com/MetOffice/lfric_apps/pull/483) Stable diags #11, #21, #24 [@bblay-mo](https://github.com/bblay-mo)
 | [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
-| [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles : vn3.1.1 read nudging data [@mcdalvi](https://github.com/mcdalvi)
+| [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles  [@mcdalvi](https://github.com/mcdalvi)
 | [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
 | [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -132,13 +139,11 @@
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
-| [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
-| [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 23
 |:---
+| [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [372](https://github.com/MetOffice/lfric_core/pull/372) Remove post processing core [@mo-marqh](https://github.com/mo-marqh)
 | [370](https://github.com/MetOffice/lfric_core/pull/370) Adding fortitude rules 1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
