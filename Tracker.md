@@ -20,8 +20,9 @@
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 6
 |:---
+| [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
@@ -96,6 +97,7 @@
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
 | [509](https://github.com/MetOffice/lfric_apps/pull/509) Read files xml [@mo-marqh](https://github.com/mo-marqh)
 | [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
+| [504](https://github.com/MetOffice/lfric_apps/pull/504) Add theta perturbation parameters to namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
@@ -121,7 +123,6 @@
 | [427](https://github.com/MetOffice/lfric_apps/pull/427) Checkpoint the lfric_apps random seed [@stevemullerworth](https://github.com/stevemullerworth)
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
-| [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 23
