@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [569](https://github.com/MetOffice/fab/pull/569) #568 Re-introduce MISC category, and make it default for a tool. [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
