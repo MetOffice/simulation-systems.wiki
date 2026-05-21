@@ -14,14 +14,16 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
 | [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 
 ### MetOffice/lfric_core
-|Num PRs: 6
+|Num PRs: 7
 |:---
+| [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
