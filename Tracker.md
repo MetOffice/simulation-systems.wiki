@@ -171,8 +171,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
 | [230](https://github.com/MetOffice/SimSys_Scripts/pull/230) Lfric macros jules meta [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [223](https://github.com/MetOffice/SimSys_Scripts/pull/223) Fixes when merging in extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
 
