@@ -17,8 +17,8 @@
 |Num PRs: 3
 |:---
 | [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
-| [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
+| [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Num PRs: 7
@@ -35,6 +35,11 @@
 |Num PRs: 1
 |:---
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+
+### MetOffice/mule
+|Num PRs: 1
+|:---
+| [26](https://github.com/MetOffice/mule/pull/26) Secure docs workflow [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -114,7 +119,6 @@
 | [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles  [@mcdalvi](https://github.com/mcdalvi)
 | [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
-| [465](https://github.com/MetOffice/lfric_apps/pull/465) Port boundary-layer scheme documentation into lfric_apps [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [458](https://github.com/MetOffice/lfric_apps/pull/458) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
@@ -125,11 +129,11 @@
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 23
+|Number of open PRs: 22
 |:---
-| [378](https://github.com/MetOffice/lfric_core/pull/378) Better handling on unset file frequencies [@EdHone](https://github.com/EdHone)
 | [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [374](https://github.com/MetOffice/lfric_core/pull/374) Use theta perturbation parameters from namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
@@ -158,6 +162,11 @@
 |:---
 | [53](https://github.com/MetOffice/moci/pull/53) Azure mass archive [@ericaneininger](https://github.com/ericaneininger)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+
+### MetOffice/mule
+|Number of open PRs: 1
+|:---
+| [26](https://github.com/MetOffice/mule/pull/26) Secure docs workflow [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
