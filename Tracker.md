@@ -21,13 +21,12 @@
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
-|Num PRs: 8
+|Num PRs: 7
 |:---
 | [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
-| [341](https://github.com/MetOffice/lfric_core/pull/341) Deprecate copy field halo kernel [@mo-alistairp](https://github.com/mo-alistairp)
 | [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
@@ -114,7 +113,6 @@
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
 | [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles  [@mcdalvi](https://github.com/mcdalvi)
-| [471](https://github.com/MetOffice/lfric_apps/pull/471) Replace copy_field_halo_kernel_mod with PSyKAl-lite [@mo-alistairp](https://github.com/mo-alistairp)
 | [470](https://github.com/MetOffice/lfric_apps/pull/470) Add W2H fields to initial file [@mike-hobson](https://github.com/mike-hobson)
 | [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [458](https://github.com/MetOffice/lfric_apps/pull/458) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
@@ -127,9 +125,10 @@
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [404](https://github.com/MetOffice/lfric_apps/pull/404) Improved PC2 "smooth" initiation option [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
 | [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [374](https://github.com/MetOffice/lfric_core/pull/374) Use theta perturbation parameters from namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
@@ -142,7 +141,6 @@
 | [352](https://github.com/MetOffice/lfric_core/pull/352) Enable lfric_xios_file_type to take configuration from an associated XIOS field group [@EdHone](https://github.com/EdHone)
 | [349](https://github.com/MetOffice/lfric_core/pull/349) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
-| [341](https://github.com/MetOffice/lfric_core/pull/341) Deprecate copy field halo kernel [@mo-alistairp](https://github.com/mo-alistairp)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [337](https://github.com/MetOffice/lfric_core/pull/337) Made io_value_type data attribute private [@allynt](https://github.com/allynt)
 | [324](https://github.com/MetOffice/lfric_core/pull/324) Remove module scope access from LFRic Core driver/applications [@mo-rickywong](https://github.com/mo-rickywong)
