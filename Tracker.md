@@ -95,6 +95,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [519](https://github.com/MetOffice/lfric_apps/pull/519) apply macro from #77 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
 | [509](https://github.com/MetOffice/lfric_apps/pull/509) Read files xml [@mo-marqh](https://github.com/mo-marqh)
@@ -124,7 +125,6 @@
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
-| [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
