@@ -14,11 +14,10 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
-| [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 
 ### MetOffice/lfric_core
@@ -107,7 +106,6 @@
 | [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
 | [483](https://github.com/MetOffice/lfric_apps/pull/483) Stable diags #11, #21, #24 [@bblay-mo](https://github.com/bblay-mo)
-| [482](https://github.com/MetOffice/lfric_apps/pull/482) Only use mp_czero_rp if using the RP2B scheme [@marcstring](https://github.com/marcstring)
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
 | [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles  [@mcdalvi](https://github.com/mcdalvi)
@@ -124,6 +122,7 @@
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
