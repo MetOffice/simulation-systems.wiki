@@ -14,9 +14,8 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
@@ -57,8 +56,9 @@
 | [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [87](https://github.com/MetOffice/um/pull/87) Further nudging updates [@iboutle](https://github.com/iboutle)
 | [68](https://github.com/MetOffice/um/pull/68) Lessdecomp sat soil respiration function [@eleanorgb](https://github.com/eleanorgb)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
