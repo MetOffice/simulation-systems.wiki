@@ -13,6 +13,13 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
+### MetOffice/lfric_apps
+|Num PRs: 3
+|:---
+| [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
+| [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
+
 ### MetOffice/lfric_core
 |Num PRs: 6
 |:---
@@ -49,19 +56,41 @@
 |:---
 | [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 
+### MetOffice/um
+|Num PRs: 4
+|:---
+| [87](https://github.com/MetOffice/um/pull/87) Further nudging updates [@iboutle](https://github.com/iboutle)
+| [68](https://github.com/MetOffice/um/pull/68) Lessdecomp sat soil respiration function [@eleanorgb](https://github.com/eleanorgb)
+| [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
+| [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 3
 |:---
 | [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
-| [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
-| [504](https://github.com/MetOffice/fab/pull/504) Unify flag handling [@hiker](https://github.com/hiker)
 | [497](https://github.com/MetOffice/fab/pull/497) 418 pkg confg [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
+
+### MetOffice/jules
+|Number of open PRs: 11
+|:---
+| [111](https://github.com/MetOffice/jules/pull/111) Biogenic heating of soil decomposition [@caroduro](https://github.com/caroduro)
+| [110](https://github.com/MetOffice/jules/pull/110) Add jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [107](https://github.com/MetOffice/jules/pull/107) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
+| [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
+| [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
+| [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
+| [72](https://github.com/MetOffice/jules/pull/72) Lessdecomp sat [@eleanorgb](https://github.com/eleanorgb)
+| [50](https://github.com/MetOffice/jules/pull/50) JULES Contributor Licence Agreement [@yaswant](https://github.com/yaswant)
+| [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
+| [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
+| [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
 | [509](https://github.com/MetOffice/lfric_apps/pull/509) Read files xml [@mo-marqh](https://github.com/mo-marqh)
@@ -91,7 +120,6 @@
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 | [392](https://github.com/MetOffice/lfric_apps/pull/392) Lfric2lfric multi cpu test [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [391](https://github.com/MetOffice/lfric_apps/pull/391) Height-based Deep Hot Jupiter Forcing [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
