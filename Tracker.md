@@ -14,10 +14,11 @@
 | [42](https://github.com/MetOffice/jules/pull/42) Migrate jules_pftparm metadata to jules-shared [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
+| [463](https://github.com/MetOffice/lfric_apps/pull/463) Delete Jules metadata copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 
 ### MetOffice/lfric_core
@@ -46,10 +47,9 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [230](https://github.com/MetOffice/SimSys_Scripts/pull/230) Lfric macros jules meta [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [223](https://github.com/MetOffice/SimSys_Scripts/pull/223) Fixes when merging in extraction [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simulation-systems
 |Num PRs: 1
