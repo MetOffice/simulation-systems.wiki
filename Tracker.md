@@ -65,9 +65,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
-| [569](https://github.com/MetOffice/fab/pull/569) #568 Re-introduce MISC category, and make it default for a tool. [@hiker](https://github.com/hiker)
 | [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
 | [548](https://github.com/MetOffice/fab/pull/548) 482 no pragma in source [@hiker](https://github.com/hiker)
 | [535](https://github.com/MetOffice/fab/pull/535) Remove insecure workflow [@MatthewHambley](https://github.com/MatthewHambley)
