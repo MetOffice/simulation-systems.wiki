@@ -30,9 +30,8 @@
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [63](https://github.com/MetOffice/moci/pull/63) Fix README typo  [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/ngmo-environments
@@ -45,10 +44,15 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [237](https://github.com/MetOffice/SimSys_Scripts/pull/237) fix validate_rose_meta [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simulation-systems
 |Num PRs: 1
 |:---
-| [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadata policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 |Num PRs: 3
@@ -161,14 +165,14 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [237](https://github.com/MetOffice/SimSys_Scripts/pull/237) fix validate_rose_meta [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [625](https://github.com/MetOffice/simulation-systems/pull/625) tweaks for jules-lfric metadata [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadata policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
