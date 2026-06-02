@@ -73,6 +73,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [532](https://github.com/MetOffice/lfric_apps/pull/532) updating the name of the lfric2lfric tasks at the NCI site [@davelee2804](https://github.com/davelee2804)
 | [529](https://github.com/MetOffice/lfric_apps/pull/529) Mesh topology bug [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
@@ -102,7 +103,6 @@
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 | [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [378](https://github.com/MetOffice/lfric_apps/pull/378) Conservative scalar diffusion [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
