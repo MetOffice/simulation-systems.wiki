@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/jules
@@ -13,10 +14,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 5
 |:---
+| [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
+| [458](https://github.com/MetOffice/lfric_apps/pull/458) Address Issues with Face Selectors [@tommbendall](https://github.com/tommbendall)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 
 ### MetOffice/lfric_core
@@ -74,8 +77,10 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [529](https://github.com/MetOffice/lfric_apps/pull/529) Mesh topology bug [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [527](https://github.com/MetOffice/lfric_apps/pull/527) Open XIOS context definition for apps [@EdHone](https://github.com/EdHone)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
@@ -102,13 +107,12 @@
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
-| [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
-| [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
 | [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [382](https://github.com/MetOffice/lfric_core/pull/382) De-couple XIOS context definition from object initialisation [@EdHone](https://github.com/EdHone)
 | [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [374](https://github.com/MetOffice/lfric_core/pull/374) Use theta perturbation parameters from namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
