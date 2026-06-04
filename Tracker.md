@@ -25,8 +25,9 @@
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [364](https://github.com/MetOffice/lfric_core/pull/364) Polish unit tests [@MatthewHambley](https://github.com/MatthewHambley)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -76,6 +77,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [538](https://github.com/MetOffice/lfric_apps/pull/538) exact integer division simRanks:ioserverRanks and io nodes [@mo-marqh](https://github.com/mo-marqh)
 | [534](https://github.com/MetOffice/lfric_apps/pull/534) Fix PR#377 Enable Transmute script for bl imp and exp kernels - over i [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
@@ -84,7 +86,6 @@
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
-| [505](https://github.com/MetOffice/lfric_apps/pull/505) Fix writing and reading coupled checkpoints [@timgraham-Met](https://github.com/timgraham-Met)
 | [504](https://github.com/MetOffice/lfric_apps/pull/504) Add theta perturbation parameters to namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
@@ -108,11 +109,10 @@
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 20
 |:---
 | [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [382](https://github.com/MetOffice/lfric_core/pull/382) De-couple XIOS context definition from object initialisation [@EdHone](https://github.com/EdHone)
-| [376](https://github.com/MetOffice/lfric_core/pull/376) Fix coupled checkpointing [@timgraham-Met](https://github.com/timgraham-Met)
 | [374](https://github.com/MetOffice/lfric_core/pull/374) Use theta perturbation parameters from namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [372](https://github.com/MetOffice/lfric_core/pull/372) Remove post processing core [@mo-marqh](https://github.com/mo-marqh)
