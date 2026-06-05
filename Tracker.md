@@ -14,8 +14,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 6
 |:---
+| [541](https://github.com/MetOffice/lfric_apps/pull/541) Replace 64-bit clim_gal9 nrun-crun test with 32-bit version [@stevemullerworth](https://github.com/stevemullerworth)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
@@ -23,8 +24,9 @@
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
-|Num PRs: 6
+|Num PRs: 7
 |:---
+| [385](https://github.com/MetOffice/lfric_core/pull/385) Hello World (Skeleton) Tutorial [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [364](https://github.com/MetOffice/lfric_core/pull/364) Polish unit tests [@MatthewHambley](https://github.com/MatthewHambley)
 | [359](https://github.com/MetOffice/lfric_core/pull/359) Add Intel OneAPI Fortran compiler support to mpif90.mk include file [@tinyendian](https://github.com/tinyendian)
@@ -76,6 +78,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
+| [541](https://github.com/MetOffice/lfric_apps/pull/541) Replace 64-bit clim_gal9 nrun-crun test with 32-bit version [@stevemullerworth](https://github.com/stevemullerworth)
 | [538](https://github.com/MetOffice/lfric_apps/pull/538) exact integer division simRanks:ioserverRanks and io nodes [@mo-marqh](https://github.com/mo-marqh)
 | [534](https://github.com/MetOffice/lfric_apps/pull/534) Fix PR#377 Enable Transmute script for bl imp and exp kernels - over i [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -85,7 +89,6 @@
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
-| [504](https://github.com/MetOffice/lfric_apps/pull/504) Add theta perturbation parameters to namelist [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
@@ -105,7 +108,6 @@
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
