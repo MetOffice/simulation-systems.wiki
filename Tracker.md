@@ -92,7 +92,6 @@
 | [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
-| [496](https://github.com/MetOffice/lfric_apps/pull/496) Enable IAU to be used within the DA outer loop - first stage of developments [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
@@ -109,9 +108,10 @@
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
+| [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 19
 |:---
 | [385](https://github.com/MetOffice/lfric_core/pull/385) Hello World (Skeleton) Tutorial [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
@@ -126,7 +126,6 @@
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
 | [324](https://github.com/MetOffice/lfric_core/pull/324) Remove module scope access from LFRic Core driver/applications [@mo-rickywong](https://github.com/mo-rickywong)
-| [323](https://github.com/MetOffice/lfric_core/pull/323) 292 fab pfunit [@hiker](https://github.com/hiker)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
