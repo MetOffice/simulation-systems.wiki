@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
