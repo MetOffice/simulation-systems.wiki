@@ -53,6 +53,11 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/um_doc
+|Num PRs: 1
+|:---
+| [18](https://github.com/MetOffice/um_doc/pull/18) Update nudging documentation [@iboutle](https://github.com/iboutle)
+
 ### MetOffice/um
 |Num PRs: 3
 |:---
@@ -62,9 +67,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [562](https://github.com/MetOffice/fab/pull/562) #552 Added pfunit tool and tests. [@hiker](https://github.com/hiker)
 | [543](https://github.com/MetOffice/fab/pull/543) 501 generic flags [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
@@ -120,7 +124,7 @@
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 15
 |:---
 | [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [382](https://github.com/MetOffice/lfric_core/pull/382) De-couple XIOS context definition from object initialisation [@EdHone](https://github.com/EdHone)
@@ -134,7 +138,6 @@
 | [324](https://github.com/MetOffice/lfric_core/pull/324) Remove module scope access from LFRic Core driver/applications [@mo-rickywong](https://github.com/mo-rickywong)
 | [313](https://github.com/MetOffice/lfric_core/pull/313) Remove base mesh dependency in compute sample kernel [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [304](https://github.com/MetOffice/lfric_core/pull/304) IO_demo checkpointing [@EdHone](https://github.com/EdHone)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 | [204](https://github.com/MetOffice/lfric_core/pull/204) reducing post-processing of XIOS output [@mo-marqh](https://github.com/mo-marqh)
