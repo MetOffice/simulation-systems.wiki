@@ -5,11 +5,6 @@
 |:---
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/git_playground
-|Num PRs: 1
-|:---
-| [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/jules
 |Num PRs: 3
 |:---
@@ -18,7 +13,7 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 8
+|Num PRs: 7
 |:---
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [541](https://github.com/MetOffice/lfric_apps/pull/541) Replace 64-bit clim_gal9 nrun-crun test with 32-bit version [@stevemullerworth](https://github.com/stevemullerworth)
@@ -26,7 +21,6 @@
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [510](https://github.com/MetOffice/lfric_apps/pull/510) linked PR dependencies.yaml [@mo-marqh](https://github.com/mo-marqh)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
-| [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [477](https://github.com/MetOffice/lfric_apps/pull/477) Expand ESNZ Rose Stem Tests [@tinyendian](https://github.com/tinyendian)
 
 ### MetOffice/lfric_core
@@ -59,17 +53,17 @@
 | [18](https://github.com/MetOffice/um_doc/pull/18) Update nudging documentation [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [87](https://github.com/MetOffice/um/pull/87) Further nudging updates [@iboutle](https://github.com/iboutle)
+| [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [543](https://github.com/MetOffice/fab/pull/543) 501 generic flags [@hiker](https://github.com/hiker)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
@@ -109,7 +103,6 @@
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [487](https://github.com/MetOffice/lfric_apps/pull/487) Improvements to tke diagnostic [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
 | [483](https://github.com/MetOffice/lfric_apps/pull/483) Stable diags #11, #21, #24 [@bblay-mo](https://github.com/bblay-mo)
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
@@ -122,6 +115,7 @@
 | [428](https://github.com/MetOffice/lfric_apps/pull/428) Remove core dynamics PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
+| [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
