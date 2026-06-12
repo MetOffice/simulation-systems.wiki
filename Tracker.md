@@ -54,9 +54,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [572](https://github.com/MetOffice/fab/pull/572) Update version for 2.2.0 release [@t00sa](https://github.com/t00sa)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
@@ -152,9 +151,8 @@
 | [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [610](https://github.com/MetOffice/simulation-systems/pull/610) Add attribution metadata policy for BIG_DATA [@yaswant](https://github.com/yaswant)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
