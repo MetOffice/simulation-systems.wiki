@@ -47,6 +47,11 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
+
 ### MetOffice/um
 |Num PRs: 3
 |:---
@@ -81,7 +86,6 @@
 |Number of open PRs: 30
 |:---
 | [549](https://github.com/MetOffice/lfric_apps/pull/549) Xios log file config bug [@mo-marqh](https://github.com/mo-marqh)
-| [548](https://github.com/MetOffice/lfric_apps/pull/548) Weekly ral3 ukv fail [@mo-marqh](https://github.com/mo-marqh)
 | [545](https://github.com/MetOffice/lfric_apps/pull/545) Updates needed to support psyclone 3.3 [@sergisiso](https://github.com/sergisiso)
 | [544](https://github.com/MetOffice/lfric_apps/pull/544) Update CODEOWNERS for partner site configuration notification [@mo-marqh](https://github.com/mo-marqh)
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
@@ -110,6 +114,7 @@
 | [428](https://github.com/MetOffice/lfric_apps/pull/428) Remove core dynamics PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
+| [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
