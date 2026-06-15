@@ -87,7 +87,6 @@
 |:---
 | [549](https://github.com/MetOffice/lfric_apps/pull/549) Xios log file config bug [@mo-marqh](https://github.com/mo-marqh)
 | [545](https://github.com/MetOffice/lfric_apps/pull/545) Updates needed to support psyclone 3.3 [@sergisiso](https://github.com/sergisiso)
-| [544](https://github.com/MetOffice/lfric_apps/pull/544) Update CODEOWNERS for partner site configuration notification [@mo-marqh](https://github.com/mo-marqh)
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [541](https://github.com/MetOffice/lfric_apps/pull/541) Replace 64-bit clim_gal9 nrun-crun test with 32-bit version [@stevemullerworth](https://github.com/stevemullerworth)
@@ -115,6 +114,7 @@
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [406](https://github.com/MetOffice/lfric_apps/pull/406) Accurately-reversible PC2 homogeneous forcing option [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
