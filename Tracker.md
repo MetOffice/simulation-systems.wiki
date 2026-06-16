@@ -154,8 +154,9 @@
 | [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [647](https://github.com/MetOffice/simulation-systems/pull/647) Add warning about git credentials storage in clear text [@tinyendian](https://github.com/tinyendian)
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
