@@ -89,6 +89,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [558](https://github.com/MetOffice/lfric_apps/pull/558) Fix IAU context initialisation [@EdHone](https://github.com/EdHone)
 | [545](https://github.com/MetOffice/lfric_apps/pull/545) Updates needed to support psyclone 3.3 [@sergisiso](https://github.com/sergisiso)
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
@@ -118,7 +119,6 @@
 | [390](https://github.com/MetOffice/lfric_apps/pull/390) Lfric2lfric w2 [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 11
@@ -145,11 +145,6 @@
 |Number of open PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-
-### MetOffice/shumlib
-|Number of open PRs: 1
-|:---
-| [28](https://github.com/MetOffice/shumlib/pull/28) release changes [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/simit-spack
 |Number of open PRs: 3
