@@ -146,6 +146,11 @@
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
+### MetOffice/shumlib
+|Number of open PRs: 1
+|:---
+| [28](https://github.com/MetOffice/shumlib/pull/28) release changes [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ### MetOffice/simit-spack
 |Number of open PRs: 3
 |:---
