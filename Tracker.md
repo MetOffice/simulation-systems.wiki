@@ -24,8 +24,9 @@
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [270](https://github.com/MetOffice/lfric_core/pull/270) Add new stretching transformation to mesh tools [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -57,8 +58,9 @@
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [91](https://github.com/MetOffice/um/pull/91) change mule azspice family [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
@@ -99,11 +101,11 @@
 | [529](https://github.com/MetOffice/lfric_apps/pull/529) Mesh topology bug [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
+| [511](https://github.com/MetOffice/lfric_apps/pull/511) Initialise with true gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [502](https://github.com/MetOffice/lfric_apps/pull/502) linear_model app with UM_PHYSICS compiler flag set to true [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [486](https://github.com/MetOffice/lfric_apps/pull/486) Allow lfric_atm to compile for oasis coupled models [@pdearnshaw](https://github.com/pdearnshaw)
 | [483](https://github.com/MetOffice/lfric_apps/pull/483) Stable diags #11, #21, #24 [@bblay-mo](https://github.com/bblay-mo)
 | [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles  [@mcdalvi](https://github.com/mcdalvi)
@@ -113,11 +115,11 @@
 | [418](https://github.com/MetOffice/lfric_apps/pull/418) Update LFRic Apps as impacted by removal of module scope configuration variables in LFRic Core driver. [@mo-rickywong](https://github.com/mo-rickywong)
 | [414](https://github.com/MetOffice/lfric_apps/pull/414) FFSL linear model transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
-| [394](https://github.com/MetOffice/lfric_apps/pull/394) Conservative Moist Solver [@tommbendall](https://github.com/tommbendall)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [344](https://github.com/MetOffice/lfric_apps/pull/344) Mesh stretching - Linked PR for lfric core [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
+| [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 10
@@ -163,8 +165,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [91](https://github.com/MetOffice/um/pull/91) change mule azspice family [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 | [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
