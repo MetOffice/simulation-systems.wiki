@@ -14,7 +14,7 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 7
 |:---
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [541](https://github.com/MetOffice/lfric_apps/pull/541) Replace 64-bit clim_gal9 nrun-crun test with 32-bit version [@stevemullerworth](https://github.com/stevemullerworth)
@@ -22,6 +22,7 @@
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [401](https://github.com/MetOffice/lfric_apps/pull/401) Inland basin flow coupling [@DanCopsey](https://github.com/DanCopsey)
+| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Num PRs: 4
@@ -58,10 +59,9 @@
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [91](https://github.com/MetOffice/um/pull/91) change mule azspice family [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
@@ -77,9 +77,8 @@
 | [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
-| [107](https://github.com/MetOffice/jules/pull/107) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [89](https://github.com/MetOffice/jules/pull/89) Inland basin flow coupling and use land fractions on rivers grid [@DanCopsey](https://github.com/DanCopsey)
@@ -107,7 +106,6 @@
 | [499](https://github.com/MetOffice/lfric_apps/pull/499) photol rates diagnostics  [@zmaalick](https://github.com/zmaalick)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [483](https://github.com/MetOffice/lfric_apps/pull/483) Stable diags #11, #21, #24 [@bblay-mo](https://github.com/bblay-mo)
-| [480](https://github.com/MetOffice/lfric_apps/pull/480) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [474](https://github.com/MetOffice/lfric_apps/pull/474) #474: LFRic-Nudging: Part-A: Introduce ability to read nudging datafiles  [@mcdalvi](https://github.com/mcdalvi)
 | [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
@@ -120,6 +118,7 @@
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [292](https://github.com/MetOffice/lfric_apps/pull/292) CoMorph convection scheme refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 10
@@ -165,11 +164,10 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
 | [91](https://github.com/MetOffice/um/pull/91) change mule azspice family [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
-| [85](https://github.com/MetOffice/um/pull/85) Implement new irrigation scheme into standalone JULES [@hsrumbold](https://github.com/hsrumbold)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
 | [63](https://github.com/MetOffice/um/pull/63) Move the l_inland switch from the jules_rivers namelist to the jules_hydrology namelist [@DanCopsey](https://github.com/DanCopsey)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
