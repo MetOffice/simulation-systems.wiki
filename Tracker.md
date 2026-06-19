@@ -67,8 +67,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [574](https://github.com/MetOffice/fab/pull/574) Pin actions [@yaswant](https://github.com/yaswant)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
