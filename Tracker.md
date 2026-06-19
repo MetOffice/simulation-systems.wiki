@@ -67,8 +67,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [575](https://github.com/MetOffice/fab/pull/575) support python 3.14 [@hiker](https://github.com/hiker)
 | [574](https://github.com/MetOffice/fab/pull/574) Pin actions [@yaswant](https://github.com/yaswant)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
