@@ -59,9 +59,8 @@
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [91](https://github.com/MetOffice/um/pull/91) change mule azspice family [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
@@ -150,8 +149,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add code-upload label [@yaswant](https://github.com/yaswant)
 | [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
@@ -161,9 +161,8 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [91](https://github.com/MetOffice/um/pull/91) change mule azspice family [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
 | [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
