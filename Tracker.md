@@ -25,9 +25,8 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [324](https://github.com/MetOffice/lfric_core/pull/324) Remove module scope access from LFRic Core driver/applications [@mo-rickywong](https://github.com/mo-rickywong)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -72,8 +71,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 | [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
@@ -116,11 +116,10 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 10
+|Number of open PRs: 9
 |:---
 | [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
-| [369](https://github.com/MetOffice/lfric_core/pull/369) #369: Allow coarse-grid fields with ndata levels: vn3.1 read coarse 2d [@mcdalvi](https://github.com/mcdalvi)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [338](https://github.com/MetOffice/lfric_core/pull/338) Add support for psyclone 3.3, nvfortran and amdflang [@sergisiso](https://github.com/sergisiso)
