@@ -50,15 +50,15 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
-### MetOffice/SimSys_Scripts
-|Num PRs: 1
-|:---
-| [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
-
 ### MetOffice/simulation-systems
 |Num PRs: 1
 |:---
 | [602](https://github.com/MetOffice/simulation-systems/pull/602) Use growss/sphinx-docs workflow to build-deploy docs [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um
+|Num PRs: 1
+|:---
+| [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -149,10 +149,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
 | [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add code-upload label [@yaswant](https://github.com/yaswant)
-| [234](https://github.com/MetOffice/SimSys_Scripts/pull/234) General Improvements to umdp3 checker  [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
 |Number of open PRs: 2
