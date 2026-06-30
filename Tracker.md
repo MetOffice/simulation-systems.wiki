@@ -8,6 +8,11 @@
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/git_playground
+|Num PRs: 1
+|:---
+| [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/jules
 |Num PRs: 4
 |:---
@@ -71,8 +76,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 | [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
@@ -151,7 +157,7 @@
 ### MetOffice/SimSys_Scripts
 |Number of open PRs: 1
 |:---
-| [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add code-upload label [@yaswant](https://github.com/yaswant)
+| [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add new labels [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
 |Number of open PRs: 2
