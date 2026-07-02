@@ -89,8 +89,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 25
+|Number of open PRs: 26
 |:---
+| [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [567](https://github.com/MetOffice/lfric_apps/pull/567) Add path to UM physics includes [@t00sa](https://github.com/t00sa)
 | [565](https://github.com/MetOffice/lfric_apps/pull/565) Change wind names in lfricinputs to match names used in lfric_atm [@stevemullerworth](https://github.com/stevemullerworth)
