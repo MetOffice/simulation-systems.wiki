@@ -21,12 +21,13 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 6
 |:---
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
+| [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
@@ -89,10 +90,11 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 26
+|Number of open PRs: 27
 |:---
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
+| [582](https://github.com/MetOffice/lfric_apps/pull/582) update Transmute for conv_gr_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [567](https://github.com/MetOffice/lfric_apps/pull/567) Add path to UM physics includes [@t00sa](https://github.com/t00sa)
 | [565](https://github.com/MetOffice/lfric_apps/pull/565) Change wind names in lfricinputs to match names used in lfric_atm [@stevemullerworth](https://github.com/stevemullerworth)
 | [561](https://github.com/MetOffice/lfric_apps/pull/561) Refactor bdy imp3 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
