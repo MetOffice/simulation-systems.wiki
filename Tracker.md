@@ -57,10 +57,9 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -163,10 +162,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
 | [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
-| [42](https://github.com/MetOffice/um/pull/42) Vn14.0 climate diags opt [@mo-andymalcolm](https://github.com/mo-andymalcolm)
 
