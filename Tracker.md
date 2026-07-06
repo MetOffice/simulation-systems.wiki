@@ -22,9 +22,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 7
 |:---
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
+| [582](https://github.com/MetOffice/lfric_apps/pull/582) update Transmute for conv_gr_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
@@ -58,6 +59,11 @@
 |Num PRs: 1
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
+
+### MetOffice/ukca
+|Num PRs: 1
+|:---
+| [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -165,6 +171,11 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
+
+### MetOffice/ukca
+|Number of open PRs: 1
+|:---
+| [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
 |Number of open PRs: 3
