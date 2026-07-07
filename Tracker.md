@@ -90,8 +90,9 @@
 | [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [125](https://github.com/MetOffice/jules/pull/125) Release notes for vn8.2/ Summer 2026 [@doucla](https://github.com/doucla)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
