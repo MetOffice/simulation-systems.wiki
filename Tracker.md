@@ -55,6 +55,11 @@
 |:---
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
+### MetOffice/SimSys_Scripts
+|Num PRs: 1
+|:---
+| [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/simulation-systems
 |Num PRs: 1
 |:---
@@ -160,8 +165,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [243](https://github.com/MetOffice/SimSys_Scripts/pull/243) ignore hidden [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 | [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add new labels [@yaswant](https://github.com/yaswant)
@@ -178,8 +184,9 @@
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [99](https://github.com/MetOffice/um/pull/99) Fix depositional growth scheme issue [@eartfr](https://github.com/eartfr)
 | [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
