@@ -99,8 +99,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 27
+|Number of open PRs: 28
 |:---
+| [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [582](https://github.com/MetOffice/lfric_apps/pull/582) update Transmute for conv_gr_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
