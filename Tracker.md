@@ -34,9 +34,8 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [393](https://github.com/MetOffice/lfric_core/pull/393) change mixed-precision kernels to use iso-ieee kinds [@mattatmet](https://github.com/mattatmet)
 | [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -97,17 +96,17 @@
 | [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [125](https://github.com/MetOffice/jules/pull/125) Release notes for vn8.2/ Summer 2026 [@doucla](https://github.com/doucla)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 28
+|Number of open PRs: 29
 |:---
+| [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
 | [602](https://github.com/MetOffice/lfric_apps/pull/602) Update ESNZ psyclone [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
