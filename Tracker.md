@@ -34,9 +34,8 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
@@ -104,10 +103,10 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 28
 |:---
+| [606](https://github.com/MetOffice/lfric_apps/pull/606) Add controls for XIOS buffers [@oakleybrunt](https://github.com/oakleybrunt)
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
-| [602](https://github.com/MetOffice/lfric_apps/pull/602) Update ESNZ psyclone [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
@@ -121,7 +120,6 @@
 | [534](https://github.com/MetOffice/lfric_apps/pull/534) Fix PR#377 Enable Transmute script for bl imp and exp kernels - over i [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
-| [529](https://github.com/MetOffice/lfric_apps/pull/529) Mesh topology bug [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [512](https://github.com/MetOffice/lfric_apps/pull/512) Enable jedi_lfric to run lfric_atm forecast configurations [@ss421](https://github.com/ss421)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
@@ -137,11 +135,10 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
 | [393](https://github.com/MetOffice/lfric_core/pull/393) change mixed-precision kernels to use iso-ieee kinds [@mattatmet](https://github.com/mattatmet)
-| [383](https://github.com/MetOffice/lfric_core/pull/383) Lfric fem base_mesh dependencies [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
