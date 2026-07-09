@@ -9,8 +9,9 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
 | [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 
@@ -76,11 +77,6 @@
 | [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ## Open PRs (all, excluding drafts)
-### MetOffice/casim
-|Number of open PRs: 1
-|:---
-| [17](https://github.com/MetOffice/casim/pull/17) Stable to Main 2026.7.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/fab
 |Number of open PRs: 5
 |:---
@@ -90,14 +86,10 @@
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
-### MetOffice/gcom
-|Number of open PRs: 1
-|:---
-| [26](https://github.com/MetOffice/gcom/pull/26) Main to Stable 2026.07.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/git_playground
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
 | [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
@@ -155,16 +147,10 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [65](https://github.com/MetOffice/moci/pull/65) Main to Stable 2026.7.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-
-### MetOffice/mule
-|Number of open PRs: 1
-|:---
-| [28](https://github.com/MetOffice/mule/pull/28) Main to Stable 2026.7.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
@@ -192,15 +178,9 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
+### MetOffice/ukca
 |Number of open PRs: 1
 |:---
-| [30](https://github.com/MetOffice/socrates/pull/30) Main to Stable 2026.7.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
-
-### MetOffice/ukca
-|Number of open PRs: 2
-|:---
-| [39](https://github.com/MetOffice/ukca/pull/39) Stable to Main 2026.7.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
