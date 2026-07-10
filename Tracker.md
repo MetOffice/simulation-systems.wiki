@@ -192,15 +192,10 @@
 |:---
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
-### MetOffice/um_meta
-|Number of open PRs: 1
-|:---
-| [8](https://github.com/MetOffice/um_meta/pull/8) UM vn14.2 Metadata [@Pierre-siddall](https://github.com/Pierre-siddall)
-
 ### MetOffice/um
 |Number of open PRs: 6
 |:---
-| [103](https://github.com/MetOffice/um/pull/103) Um vn14.2 release [@Pierre-siddall](https://github.com/Pierre-siddall)
+| [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
 | [99](https://github.com/MetOffice/um/pull/99) Fix depositional growth scheme issue [@eartfr](https://github.com/eartfr)
 | [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
