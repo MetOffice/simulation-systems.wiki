@@ -66,8 +66,9 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [40](https://github.com/MetOffice/ukca/pull/40) Radaer api ukca side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
@@ -103,8 +104,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 30
 |:---
+| [627](https://github.com/MetOffice/lfric_apps/pull/627) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [606](https://github.com/MetOffice/lfric_apps/pull/606) Add controls for XIOS buffers [@oakleybrunt](https://github.com/oakleybrunt)
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
@@ -171,8 +173,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [245](https://github.com/MetOffice/SimSys_Scripts/pull/245) changes for release [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [243](https://github.com/MetOffice/SimSys_Scripts/pull/243) ignore hidden [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
@@ -185,8 +188,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [40](https://github.com/MetOffice/ukca/pull/40) Radaer api ukca side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
