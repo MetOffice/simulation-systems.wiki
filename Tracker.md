@@ -23,14 +23,16 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 8
 |:---
+| [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
+| [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
-| [582](https://github.com/MetOffice/lfric_apps/pull/582) update Transmute for conv_gr_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [534](https://github.com/MetOffice/lfric_apps/pull/534) Fix PR#377 Enable Transmute script for bl imp and exp kernels - over i [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -68,11 +70,6 @@
 |Num PRs: 1
 |:---
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
-
-### MetOffice/um
-|Num PRs: 1
-|:---
-| [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
@@ -112,7 +109,6 @@
 | [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
-| [582](https://github.com/MetOffice/lfric_apps/pull/582) update Transmute for conv_gr_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [567](https://github.com/MetOffice/lfric_apps/pull/567) Add path to UM physics includes [@t00sa](https://github.com/t00sa)
 | [565](https://github.com/MetOffice/lfric_apps/pull/565) Change wind names in lfricinputs to match names used in lfric_atm [@stevemullerworth](https://github.com/stevemullerworth)
 | [561](https://github.com/MetOffice/lfric_apps/pull/561) Refactor bdy imp3 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -134,6 +130,7 @@
 | [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [278](https://github.com/MetOffice/lfric_apps/pull/278) S20 Diags: uv divergence [@bblay-mo](https://github.com/bblay-mo)
+| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 8
@@ -192,12 +189,11 @@
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
 ### MetOffice/um
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
 | [99](https://github.com/MetOffice/um/pull/99) Fix depositional growth scheme issue [@eartfr](https://github.com/eartfr)
-| [94](https://github.com/MetOffice/um/pull/94) Check for the existence of u10m prognostics before use in wave coupling [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
 
