@@ -102,6 +102,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [631](https://github.com/MetOffice/lfric_apps/pull/631) IAU rho fix [@iboutle](https://github.com/iboutle)
 | [627](https://github.com/MetOffice/lfric_apps/pull/627) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
@@ -128,7 +129,6 @@
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [325](https://github.com/MetOffice/lfric_apps/pull/325) Remove j and block Kmkhz 9c  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [278](https://github.com/MetOffice/lfric_apps/pull/278) S20 Diags: uv divergence [@bblay-mo](https://github.com/bblay-mo)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
