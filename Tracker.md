@@ -23,14 +23,15 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 8
+|Num PRs: 9
 |:---
+| [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
-| [534](https://github.com/MetOffice/lfric_apps/pull/534) Fix PR#377 Enable Transmute script for bl imp and exp kernels - over i [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [456](https://github.com/MetOffice/lfric_apps/pull/456) Documentation of profile_loops function in psyclone_tools [@mattatmet](https://github.com/mattatmet)
 | [364](https://github.com/MetOffice/lfric_apps/pull/364) Bdy lyr expl2 by hand2 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
@@ -103,6 +104,7 @@
 |:---
 | [627](https://github.com/MetOffice/lfric_apps/pull/627) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [606](https://github.com/MetOffice/lfric_apps/pull/606) Add controls for XIOS buffers [@oakleybrunt](https://github.com/oakleybrunt)
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
@@ -115,7 +117,6 @@
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [539](https://github.com/MetOffice/lfric_apps/pull/539) Adding fortitude rules2 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
-| [534](https://github.com/MetOffice/lfric_apps/pull/534) Fix PR#377 Enable Transmute script for bl imp and exp kernels - over i [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -133,8 +134,9 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 8
+|Number of open PRs: 9
 |:---
+| [426](https://github.com/MetOffice/lfric_core/pull/426) Core changes to stop reading time data on every rank [@EdHone](https://github.com/EdHone)
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
 | [393](https://github.com/MetOffice/lfric_core/pull/393) change mixed-precision kernels to use iso-ieee kinds [@mattatmet](https://github.com/mattatmet)
