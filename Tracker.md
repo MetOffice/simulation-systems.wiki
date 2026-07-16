@@ -23,9 +23,8 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 8
+|Num PRs: 7
 |:---
-| [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
 | [585](https://github.com/MetOffice/lfric_apps/pull/585) Add large-ish jobs to the normal queue rather than the shared queue [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
@@ -99,8 +98,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 30
 |:---
+| [632](https://github.com/MetOffice/lfric_apps/pull/632) adds support for uk style surf snow files with a reduced content [@rsdavies](https://github.com/rsdavies)
 | [631](https://github.com/MetOffice/lfric_apps/pull/631) IAU rho fix [@iboutle](https://github.com/iboutle)
 | [627](https://github.com/MetOffice/lfric_apps/pull/627) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
