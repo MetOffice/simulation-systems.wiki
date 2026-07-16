@@ -97,8 +97,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 28
+|Number of open PRs: 29
 |:---
+| [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [632](https://github.com/MetOffice/lfric_apps/pull/632) adds support for uk style surf snow files with a reduced content [@rsdavies](https://github.com/rsdavies)
 | [631](https://github.com/MetOffice/lfric_apps/pull/631) IAU rho fix [@iboutle](https://github.com/iboutle)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
