@@ -98,15 +98,15 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 28
 |:---
 | [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
+| [634](https://github.com/MetOffice/lfric_apps/pull/634) Initial and LBC balance for LAMs [@iboutle](https://github.com/iboutle)
 | [632](https://github.com/MetOffice/lfric_apps/pull/632) adds support for uk style surf snow files with a reduced content [@rsdavies](https://github.com/rsdavies)
 | [631](https://github.com/MetOffice/lfric_apps/pull/631) IAU rho fix [@iboutle](https://github.com/iboutle)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
-| [606](https://github.com/MetOffice/lfric_apps/pull/606) Add controls for XIOS buffers [@oakleybrunt](https://github.com/oakleybrunt)
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
 | [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
@@ -115,7 +115,6 @@
 | [561](https://github.com/MetOffice/lfric_apps/pull/561) Refactor bdy imp3 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
-| [539](https://github.com/MetOffice/lfric_apps/pull/539) Adding fortitude rules2 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [531](https://github.com/MetOffice/lfric_apps/pull/531) Fix mistaken uses of splitting fraction [@tommbendall](https://github.com/tommbendall)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -149,11 +148,6 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
-### MetOffice/mule
-|Number of open PRs: 1
-|:---
-| [31](https://github.com/MetOffice/mule/pull/31) Remove validation error for regional rivers [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
 |:---
@@ -172,11 +166,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 5
+|Number of open PRs: 3
 |:---
-| [245](https://github.com/MetOffice/SimSys_Scripts/pull/245) changes for release [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
-| [243](https://github.com/MetOffice/SimSys_Scripts/pull/243) ignore hidden [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 | [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add new labels [@yaswant](https://github.com/yaswant)
 
