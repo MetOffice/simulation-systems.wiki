@@ -81,11 +81,26 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [32](https://github.com/MetOffice/socrates/pull/32) Update GitHub workflows [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/ukca
 |Num PRs: 2
 |:---
 | [42](https://github.com/MetOffice/ukca/pull/42) Update ga workflows [@yaswant](https://github.com/yaswant)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
+
+### MetOffice/um_aux
+|Num PRs: 1
+|:---
+| [4](https://github.com/MetOffice/um_aux/pull/4) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_doc
+|Num PRs: 1
+|:---
+| [19](https://github.com/MetOffice/um_doc/pull/19) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -127,8 +142,9 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 28
+|Number of open PRs: 29
 |:---
+| [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [634](https://github.com/MetOffice/lfric_apps/pull/634) Initial and LBC balance for LAMs [@iboutle](https://github.com/iboutle)
 | [633](https://github.com/MetOffice/lfric_apps/pull/633) Update GitHub workflows to enhance permissions and structure [@yaswant](https://github.com/yaswant)
@@ -159,8 +175,9 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 11
+|Number of open PRs: 12
 |:---
+| [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
 | [429](https://github.com/MetOffice/lfric_core/pull/429) Update ga workflows [@yaswant](https://github.com/yaswant)
 | [426](https://github.com/MetOffice/lfric_core/pull/426) Core changes to stop reading time data on every rank [@EdHone](https://github.com/EdHone)
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
@@ -239,6 +256,21 @@
 | [42](https://github.com/MetOffice/ukca/pull/42) Update ga workflows [@yaswant](https://github.com/yaswant)
 | [41](https://github.com/MetOffice/ukca/pull/41) Radaer api ukca side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
+
+### MetOffice/um_aux
+|Number of open PRs: 1
+|:---
+| [4](https://github.com/MetOffice/um_aux/pull/4) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_doc
+|Number of open PRs: 1
+|:---
+| [19](https://github.com/MetOffice/um_doc/pull/19) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_meta
+|Number of open PRs: 1
+|:---
+| [9](https://github.com/MetOffice/um_meta/pull/9) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 |Number of open PRs: 6
