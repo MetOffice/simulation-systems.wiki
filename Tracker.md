@@ -121,7 +121,7 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 30
 |:---
 | [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [634](https://github.com/MetOffice/lfric_apps/pull/634) Initial and LBC balance for LAMs [@iboutle](https://github.com/iboutle)
@@ -135,6 +135,7 @@
 | [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [581](https://github.com/MetOffice/lfric_apps/pull/581) Lfric2lfric vertical regridding infrastructure [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [570](https://github.com/MetOffice/lfric_apps/pull/570) Improve calculation of geopotential at single precision [@tommbendall](https://github.com/tommbendall)
 | [567](https://github.com/MetOffice/lfric_apps/pull/567) Add path to UM physics includes [@t00sa](https://github.com/t00sa)
 | [561](https://github.com/MetOffice/lfric_apps/pull/561) Refactor bdy imp3 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [551](https://github.com/MetOffice/lfric_apps/pull/551) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
