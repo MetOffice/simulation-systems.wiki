@@ -13,6 +13,11 @@
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/gcom
+|Num PRs: 1
+|:---
+| [28](https://github.com/MetOffice/gcom/pull/28) Update GitHub workflows [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/git_playground
 |Num PRs: 3
 |:---
@@ -138,6 +143,11 @@
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/gcom
+|Number of open PRs: 1
+|:---
+| [28](https://github.com/MetOffice/gcom/pull/28) Update GitHub workflows [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/git_playground
 |Number of open PRs: 5
 |:---
@@ -157,14 +167,13 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 30
+|Number of open PRs: 29
 |:---
+| [651](https://github.com/MetOffice/lfric_apps/pull/651) make a change [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [634](https://github.com/MetOffice/lfric_apps/pull/634) Initial and LBC balance for LAMs [@iboutle](https://github.com/iboutle)
-| [633](https://github.com/MetOffice/lfric_apps/pull/633) Update GitHub workflows to enhance permissions and structure [@yaswant](https://github.com/yaswant)
-| [631](https://github.com/MetOffice/lfric_apps/pull/631) IAU rho fix [@iboutle](https://github.com/iboutle)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [612](https://github.com/MetOffice/lfric_apps/pull/612) Update XIOS depth calc for Genoa [@oakleybrunt](https://github.com/oakleybrunt)
