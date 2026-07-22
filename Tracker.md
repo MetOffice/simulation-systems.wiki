@@ -28,13 +28,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 5
 |:---
 | [605](https://github.com/MetOffice/lfric_apps/pull/605) Add geopotential height at 700 hPa diagnostic (processed__geopot) [@zmaalick](https://github.com/zmaalick)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [373](https://github.com/MetOffice/lfric_apps/pull/373) S20 Diags: visibility with dust [@bblay-mo](https://github.com/bblay-mo)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
@@ -55,6 +54,11 @@
 |:---
 | [4](https://github.com/MetOffice/monc/pull/4) Update GitHub Actions workflows [@yaswant](https://github.com/yaswant)
 
+### MetOffice/mule
+|Num PRs: 1
+|:---
+| [32](https://github.com/MetOffice/mule/pull/32) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -64,6 +68,11 @@
 |Num PRs: 1
 |:---
 | [9](https://github.com/MetOffice/rose_picker/pull/9) Update GA workflows [@yaswant](https://github.com/yaswant)
+
+### MetOffice/shumlib
+|Num PRs: 1
+|:---
+| [36](https://github.com/MetOffice/shumlib/pull/36) Update GA Workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
 |Num PRs: 1
@@ -77,8 +86,9 @@
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [659](https://github.com/MetOffice/simulation-systems/pull/659) Update workflows and project metadata [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
@@ -101,6 +111,11 @@
 |Num PRs: 1
 |:---
 | [19](https://github.com/MetOffice/um_doc/pull/19) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
+
+### MetOffice/um_meta
+|Num PRs: 1
+|:---
+| [9](https://github.com/MetOffice/um_meta/pull/9) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
 |Num PRs: 1
