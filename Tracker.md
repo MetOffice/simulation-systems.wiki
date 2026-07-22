@@ -32,8 +32,9 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [426](https://github.com/MetOffice/lfric_core/pull/426) Core changes to stop reading time data on every rank [@EdHone](https://github.com/EdHone)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
