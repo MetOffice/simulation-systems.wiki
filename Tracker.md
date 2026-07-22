@@ -1,10 +1,5 @@
 
 ## PRs need reviewer assignment
-### MetOffice/casim
-|Num PRs: 1
-|:---
-| [18](https://github.com/MetOffice/casim/pull/18) Update GitHub workflows and templates [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/fab
 |Num PRs: 4
 |:---
@@ -12,11 +7,6 @@
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
-### MetOffice/gcom
-|Num PRs: 1
-|:---
-| [28](https://github.com/MetOffice/gcom/pull/28) Update GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/git_playground
 |Num PRs: 3
@@ -33,8 +23,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -49,35 +40,14 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [67](https://github.com/MetOffice/moci/pull/67) Update GitHub Actions workflows [@yaswant](https://github.com/yaswant)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [4](https://github.com/MetOffice/monc/pull/4) Update GitHub Actions workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/mule
-|Num PRs: 1
-|:---
-| [32](https://github.com/MetOffice/mule/pull/32) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
-
-### MetOffice/rose_picker
-|Num PRs: 1
-|:---
-| [9](https://github.com/MetOffice/rose_picker/pull/9) Update GA workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/shumlib
-|Num PRs: 1
-|:---
-| [36](https://github.com/MetOffice/shumlib/pull/36) Update GA Workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
 |Num PRs: 1
@@ -85,68 +55,29 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [248](https://github.com/MetOffice/SimSys_Scripts/pull/248) Enhance workflows and project structure [@yaswant](https://github.com/yaswant)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [659](https://github.com/MetOffice/simulation-systems/pull/659) Update workflows and project metadata [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
+### MetOffice/ukca
 |Num PRs: 1
 |:---
-| [32](https://github.com/MetOffice/socrates/pull/32) Update GitHub workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/ukca
-|Num PRs: 2
-|:---
-| [42](https://github.com/MetOffice/ukca/pull/42) Update ga workflows [@yaswant](https://github.com/yaswant)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
-### MetOffice/um_aux
-|Num PRs: 1
-|:---
-| [4](https://github.com/MetOffice/um_aux/pull/4) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [19](https://github.com/MetOffice/um_doc/pull/19) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_meta
-|Num PRs: 1
-|:---
-| [9](https://github.com/MetOffice/um_meta/pull/9) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um
-|Num PRs: 1
-|:---
-| [111](https://github.com/MetOffice/um/pull/111) Update GitHub workflows [@yaswant](https://github.com/yaswant)
-
 ## Open PRs (all, excluding drafts)
-### MetOffice/casim
-|Number of open PRs: 1
-|:---
-| [18](https://github.com/MetOffice/casim/pull/18) Update GitHub workflows and templates [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
-| [587](https://github.com/MetOffice/fab/pull/587) Refactor  GitHub workflows [@yaswant](https://github.com/yaswant)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
-
-### MetOffice/gcom
-|Number of open PRs: 1
-|:---
-| [28](https://github.com/MetOffice/gcom/pull/28) Update GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/git_playground
 |Number of open PRs: 5
@@ -158,9 +89,8 @@
 | [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [133](https://github.com/MetOffice/jules/pull/133) Update GitHub Actions workflows [@yaswant](https://github.com/yaswant)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
@@ -169,7 +99,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 29
 |:---
-| [651](https://github.com/MetOffice/lfric_apps/pull/651) make a change [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
@@ -200,10 +130,9 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 12
+|Number of open PRs: 11
 |:---
 | [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
-| [429](https://github.com/MetOffice/lfric_core/pull/429) Update ga workflows [@yaswant](https://github.com/yaswant)
 | [426](https://github.com/MetOffice/lfric_core/pull/426) Core changes to stop reading time data on every rank [@EdHone](https://github.com/EdHone)
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
@@ -216,36 +145,19 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [67](https://github.com/MetOffice/moci/pull/67) Update GitHub Actions workflows [@yaswant](https://github.com/yaswant)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-
-### MetOffice/monc
-|Number of open PRs: 1
-|:---
-| [4](https://github.com/MetOffice/monc/pull/4) Update GitHub Actions workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/mule
-|Number of open PRs: 1
-|:---
-| [32](https://github.com/MetOffice/mule/pull/32) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
-### MetOffice/rose_picker
+### MetOffice/shumlib
 |Number of open PRs: 1
 |:---
-| [9](https://github.com/MetOffice/rose_picker/pull/9) Update GA workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/shumlib
-|Number of open PRs: 2
-|:---
-| [36](https://github.com/MetOffice/shumlib/pull/36) Update GA Workflows [@yaswant](https://github.com/yaswant)
 | [35](https://github.com/MetOffice/shumlib/pull/35) Update cmake configuration [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
@@ -256,51 +168,27 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [248](https://github.com/MetOffice/SimSys_Scripts/pull/248) Enhance workflows and project structure [@yaswant](https://github.com/yaswant)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 | [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add new labels [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [659](https://github.com/MetOffice/simulation-systems/pull/659) Update workflows and project metadata [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
-|Number of open PRs: 1
-|:---
-| [32](https://github.com/MetOffice/socrates/pull/32) Update GitHub workflows [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/ukca
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [42](https://github.com/MetOffice/ukca/pull/42) Update ga workflows [@yaswant](https://github.com/yaswant)
 | [41](https://github.com/MetOffice/ukca/pull/41) Radaer api ukca side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
 | [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
 
-### MetOffice/um_aux
-|Number of open PRs: 1
-|:---
-| [4](https://github.com/MetOffice/um_aux/pull/4) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_doc
-|Number of open PRs: 1
-|:---
-| [19](https://github.com/MetOffice/um_doc/pull/19) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_meta
-|Number of open PRs: 1
-|:---
-| [9](https://github.com/MetOffice/um_meta/pull/9) Update  GitHub workflows [@yaswant](https://github.com/yaswant)
-
 ### MetOffice/um
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
-| [111](https://github.com/MetOffice/um/pull/111) Update GitHub workflows [@yaswant](https://github.com/yaswant)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
 | [99](https://github.com/MetOffice/um/pull/99) Fix depositional growth scheme issue [@eartfr](https://github.com/eartfr)
