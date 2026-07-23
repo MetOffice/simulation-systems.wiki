@@ -23,13 +23,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 5
 |:---
 | [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [373](https://github.com/MetOffice/lfric_apps/pull/373) S20 Diags: visibility with dust [@bblay-mo](https://github.com/bblay-mo)
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
@@ -98,7 +97,7 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 29
+|Number of open PRs: 28
 |:---
 | [656](https://github.com/MetOffice/lfric_apps/pull/656) Implementation of conservative momentum diffusion and tensorial stress option [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
@@ -122,7 +121,6 @@
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [483](https://github.com/MetOffice/lfric_apps/pull/483) Diags #11, #21, #24 [@bblay-mo](https://github.com/bblay-mo)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [373](https://github.com/MetOffice/lfric_apps/pull/373) S20 Diags: visibility with dust [@bblay-mo](https://github.com/bblay-mo)
