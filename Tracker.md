@@ -82,13 +82,12 @@
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
 | [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
 | [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
-| [137](https://github.com/MetOffice/git_playground/pull/137) Test growss-80 changes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
 |Number of open PRs: 4
@@ -101,6 +100,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 29
 |:---
+| [656](https://github.com/MetOffice/lfric_apps/pull/656) Implementation of conservative momentum diffusion and tensorial stress option [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
@@ -115,7 +115,6 @@
 | [581](https://github.com/MetOffice/lfric_apps/pull/581) Lfric2lfric vertical regridding infrastructure [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [570](https://github.com/MetOffice/lfric_apps/pull/570) Improve calculation of geopotential at single precision [@tommbendall](https://github.com/tommbendall)
 | [567](https://github.com/MetOffice/lfric_apps/pull/567) Add path to UM physics includes [@t00sa](https://github.com/t00sa)
-| [561](https://github.com/MetOffice/lfric_apps/pull/561) Refactor bdy imp3 [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [551](https://github.com/MetOffice/lfric_apps/pull/551) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
@@ -132,8 +131,9 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 11
+|Number of open PRs: 12
 |:---
+| [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
 | [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
 | [426](https://github.com/MetOffice/lfric_core/pull/426) Core changes to stop reading time data on every rank [@EdHone](https://github.com/EdHone)
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
