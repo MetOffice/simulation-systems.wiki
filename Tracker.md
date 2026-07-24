@@ -97,9 +97,12 @@
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/lfric_apps
-|Number of open PRs: 27
+|Number of open PRs: 30
 |:---
+| [665](https://github.com/MetOffice/lfric_apps/pull/665) Rename and reorganise lfric2lfric tasks [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [658](https://github.com/MetOffice/lfric_apps/pull/658) Diagnostics required by lfric2um for PS49 [@iboutle](https://github.com/iboutle)
 | [656](https://github.com/MetOffice/lfric_apps/pull/656) Implementation of conservative momentum diffusion and tensorial stress option [@mo-snishimoto](https://github.com/mo-snishimoto)
+| [655](https://github.com/MetOffice/lfric_apps/pull/655) lfric2lfric: Allow multiple meshes to be created and reorganise configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
@@ -128,8 +131,9 @@
 | [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 13
+|Number of open PRs: 14
 |:---
+| [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
 | [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
 | [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
 | [430](https://github.com/MetOffice/lfric_core/pull/430) bump Psyclone version in software_dependencies.rst [@ickc](https://github.com/ickc)
