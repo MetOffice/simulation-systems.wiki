@@ -114,6 +114,7 @@
 | [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [612](https://github.com/MetOffice/lfric_apps/pull/612) Update XIOS depth calc for Genoa [@oakleybrunt](https://github.com/oakleybrunt)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
+| [607](https://github.com/MetOffice/lfric_apps/pull/607) Transmute Kernels to add OMP where not already - fix existing functionality [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [581](https://github.com/MetOffice/lfric_apps/pull/581) Lfric2lfric vertical regridding infrastructure [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -127,7 +128,6 @@
 | [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [438](https://github.com/MetOffice/lfric_apps/pull/438) Add zenith angle dependence to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
