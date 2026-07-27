@@ -23,14 +23,13 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 5
 |:---
 | [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -100,6 +99,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 | [665](https://github.com/MetOffice/lfric_apps/pull/665) Rename and reorganise lfric2lfric tasks [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [658](https://github.com/MetOffice/lfric_apps/pull/658) Diagnostics required by lfric2um for PS49 [@iboutle](https://github.com/iboutle)
 | [656](https://github.com/MetOffice/lfric_apps/pull/656) Implementation of conservative momentum diffusion and tensorial stress option [@mo-snishimoto](https://github.com/mo-snishimoto)
@@ -129,7 +129,6 @@
 | [435](https://github.com/MetOffice/lfric_apps/pull/435) Soil levels in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 | [278](https://github.com/MetOffice/lfric_apps/pull/278) S20 Diags: uv divergence [@bblay-mo](https://github.com/bblay-mo)
-| [191](https://github.com/MetOffice/lfric_apps/pull/191) Radaer seg [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
