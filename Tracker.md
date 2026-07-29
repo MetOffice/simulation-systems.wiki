@@ -23,9 +23,8 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
-| [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
@@ -65,11 +64,6 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
-### MetOffice/ukca
-|Num PRs: 1
-|:---
-| [37](https://github.com/MetOffice/ukca/pull/37) Issue 35 co2 interactive [@RobWatersMet](https://github.com/RobWatersMet)
-
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
 |Number of open PRs: 5
@@ -99,6 +93,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [675](https://github.com/MetOffice/lfric_apps/pull/675) Read weights on pe0 [@stevemullerworth](https://github.com/stevemullerworth)
 | [673](https://github.com/MetOffice/lfric_apps/pull/673) Processed diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 | [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 | [665](https://github.com/MetOffice/lfric_apps/pull/665) Rename and reorganise lfric2lfric tasks [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -107,7 +102,6 @@
 | [658](https://github.com/MetOffice/lfric_apps/pull/658) Diagnostics required by lfric2um for PS49 [@iboutle](https://github.com/iboutle)
 | [656](https://github.com/MetOffice/lfric_apps/pull/656) Implementation of conservative momentum diffusion and tensorial stress option [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [655](https://github.com/MetOffice/lfric_apps/pull/655) lfric2lfric: Allow multiple meshes to be created and reorganise configs [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [653](https://github.com/MetOffice/lfric_apps/pull/653) Fetch dtheta_mphys only where the microphysics scheme uses it [@ickc](https://github.com/ickc)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
