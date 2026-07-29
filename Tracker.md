@@ -60,8 +60,9 @@
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -93,6 +94,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [675](https://github.com/MetOffice/lfric_apps/pull/675) Read weights on pe0 [@stevemullerworth](https://github.com/stevemullerworth)
 | [673](https://github.com/MetOffice/lfric_apps/pull/673) Processed diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 | [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
@@ -122,7 +124,6 @@
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [501](https://github.com/MetOffice/lfric_apps/pull/501) Deprecating mixed precision inner product and kgo changes [@mattatmet](https://github.com/mattatmet)
-| [489](https://github.com/MetOffice/lfric_apps/pull/489) Lfric2lfric init io [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
@@ -174,8 +175,9 @@
 | [239](https://github.com/MetOffice/SimSys_Scripts/pull/239) Add new labels [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
