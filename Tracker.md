@@ -23,8 +23,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 6
 |:---
+| [682](https://github.com/MetOffice/lfric_apps/pull/682) Add snow_flux diagnostics at mon/daily/6hr/3hr/subhr frequencies (iss… [@zmaalick](https://github.com/zmaalick)
+| [680](https://github.com/MetOffice/lfric_apps/pull/680) Add rainfall_flux diagnostics at day/mon/6hr frequencies (issue #667) [@zmaalick](https://github.com/zmaalick)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
@@ -44,11 +46,6 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [6](https://github.com/MetOffice/monc/pull/6) 5 add fab build script [@hiker](https://github.com/hiker)
-
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -65,9 +62,8 @@
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -99,8 +95,10 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [682](https://github.com/MetOffice/lfric_apps/pull/682) Add snow_flux diagnostics at mon/daily/6hr/3hr/subhr frequencies (iss… [@zmaalick](https://github.com/zmaalick)
 | [680](https://github.com/MetOffice/lfric_apps/pull/680) Add rainfall_flux diagnostics at day/mon/6hr frequencies (issue #667) [@zmaalick](https://github.com/zmaalick)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
+| [676](https://github.com/MetOffice/lfric_apps/pull/676) Convection diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 | [675](https://github.com/MetOffice/lfric_apps/pull/675) Read weights on pe0 [@stevemullerworth](https://github.com/stevemullerworth)
 | [673](https://github.com/MetOffice/lfric_apps/pull/673) Processed diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 | [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
@@ -114,7 +112,6 @@
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [636](https://github.com/MetOffice/lfric_apps/pull/636) Radaer api la side - part one run time [@alanjhewitt](https://github.com/alanjhewitt)
-| [634](https://github.com/MetOffice/lfric_apps/pull/634) Initial and LBC balance for LAMs [@iboutle](https://github.com/iboutle)
 | [624](https://github.com/MetOffice/lfric_apps/pull/624) Lfric atm coupled [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [614](https://github.com/MetOffice/lfric_apps/pull/614) Stop reading time data on every model rank [@EdHone](https://github.com/EdHone)
 | [612](https://github.com/MetOffice/lfric_apps/pull/612) Update XIOS depth calc for Genoa [@oakleybrunt](https://github.com/oakleybrunt)
@@ -128,7 +125,6 @@
 | [543](https://github.com/MetOffice/lfric_apps/pull/543) Linear MoL horizontal theta transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 | [533](https://github.com/MetOffice/lfric_apps/pull/533) Land-Sea masking using ESMF_RegridWeightGen [@mo-lottieturner](https://github.com/mo-lottieturner)
-| [523](https://github.com/MetOffice/lfric_apps/pull/523) Further formatting fixes to the PC2 and boundary-layer scheme docs ported from the UMDPs. [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
