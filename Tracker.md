@@ -23,10 +23,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 6
+|Num PRs: 7
 |:---
 | [682](https://github.com/MetOffice/lfric_apps/pull/682) Add snow_flux diagnostics at mon/daily/6hr/3hr/subhr frequencies (iss… [@zmaalick](https://github.com/zmaalick)
 | [680](https://github.com/MetOffice/lfric_apps/pull/680) Add rainfall_flux diagnostics at day/mon/6hr frequencies (issue #667) [@zmaalick](https://github.com/zmaalick)
+| [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
