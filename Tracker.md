@@ -96,7 +96,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels [@stevemullerworth](https://github.com/stevemullerworth)
+| [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [693](https://github.com/MetOffice/lfric_apps/pull/693) Add Jedi string method to datetime [@DanStoneMO](https://github.com/DanStoneMO)
 | [691](https://github.com/MetOffice/lfric_apps/pull/691) transmute aerosol_ukca_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
