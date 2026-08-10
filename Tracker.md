@@ -100,6 +100,7 @@
 | [693](https://github.com/MetOffice/lfric_apps/pull/693) Add Jedi string method to datetime [@DanStoneMO](https://github.com/DanStoneMO)
 | [691](https://github.com/MetOffice/lfric_apps/pull/691) transmute aerosol_ukca_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [688](https://github.com/MetOffice/lfric_apps/pull/688) Offline partitioning of mesh in weekly tests [@mattatmet](https://github.com/mattatmet)
 | [682](https://github.com/MetOffice/lfric_apps/pull/682) Add snow_flux diagnostics at mon/daily/6hr/3hr/subhr frequencies (iss… [@zmaalick](https://github.com/zmaalick)
 | [680](https://github.com/MetOffice/lfric_apps/pull/680) Add rainfall_flux diagnostics at day/mon/6hr frequencies (issue #667) [@zmaalick](https://github.com/zmaalick)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
@@ -124,11 +125,11 @@
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [581](https://github.com/MetOffice/lfric_apps/pull/581) Lfric2lfric vertical regridding infrastructure [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [570](https://github.com/MetOffice/lfric_apps/pull/570) Improve calculation of geopotential at single precision [@tommbendall](https://github.com/tommbendall)
-| [551](https://github.com/MetOffice/lfric_apps/pull/551) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 16
 |:---
+| [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
 | [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
