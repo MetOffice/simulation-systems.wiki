@@ -121,10 +121,10 @@
 | [612](https://github.com/MetOffice/lfric_apps/pull/612) Update XIOS depth calc for Genoa [@oakleybrunt](https://github.com/oakleybrunt)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [607](https://github.com/MetOffice/lfric_apps/pull/607) Transmute Kernels to add OMP where not already - fix existing functionality [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [597](https://github.com/MetOffice/lfric_apps/pull/597) Remove tasks per node from OMP performance groups [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [584](https://github.com/MetOffice/lfric_apps/pull/584) Photol rate ozone diagnostics [@zmaalick](https://github.com/zmaalick)
 | [581](https://github.com/MetOffice/lfric_apps/pull/581) Lfric2lfric vertical regridding infrastructure [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [570](https://github.com/MetOffice/lfric_apps/pull/570) Improve calculation of geopotential at single precision [@tommbendall](https://github.com/tommbendall)
+| [551](https://github.com/MetOffice/lfric_apps/pull/551) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
