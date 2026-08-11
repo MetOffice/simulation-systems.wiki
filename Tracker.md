@@ -95,7 +95,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [702](https://github.com/MetOffice/lfric_apps/pull/702) Update test suite for GA10 / GC6 [@iboutle](https://github.com/iboutle)
 | [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [693](https://github.com/MetOffice/lfric_apps/pull/693) Add Jedi string method to datetime [@DanStoneMO](https://github.com/DanStoneMO)
 | [691](https://github.com/MetOffice/lfric_apps/pull/691) transmute aerosol_ukca_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -108,6 +107,7 @@
 | [675](https://github.com/MetOffice/lfric_apps/pull/675) Read weights on pe0 [@stevemullerworth](https://github.com/stevemullerworth)
 | [673](https://github.com/MetOffice/lfric_apps/pull/673) Processed diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 | [670](https://github.com/MetOffice/lfric_apps/pull/670) Spectral and Newtonian Nudging [@tommbendall](https://github.com/tommbendall)
+| [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 | [665](https://github.com/MetOffice/lfric_apps/pull/665) Rename and reorganise lfric2lfric tasks [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 | [660](https://github.com/MetOffice/lfric_apps/pull/660) Realistic lfric2lfric configs [@cjohnson-pi](https://github.com/cjohnson-pi)
