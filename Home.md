@@ -23,7 +23,7 @@ direction TB
 
   subgraph Common[**Common**]
   direction BT
-    jules-docs@{shape: doc, label: "jules-doc*" } --- jules@{shape: rounded, label: jules}    
+    jules@{shape: rounded, label: jules}    
     ukca@{shape: rounded, label: ukca}
     casim@{shape: rounded, label: casim}
     socrates-spectral@{shape: lean-r, label: socrates-spectral} --- socrates@{shape: rounded, label: socrates}
@@ -67,8 +67,7 @@ style gcom fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
 style aux fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
 style meta fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
 style doc fill:#f7351b9f,color:#555555,text-decoration:none,font-size:1.15em
-style jules fill:#cfcf62ff,color:#555555,text-decoration:none,font-size:1.15em
-style jules-docs fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.15em
+style jules fill:#1de01da9,color:#555555,text-decoration:none,font-size:1.15em
 
 style fab fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.15em
 style scripts fill:#1de01dff,color:#555555,text-decoration:none,font-size:1.1em
