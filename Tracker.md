@@ -85,9 +85,8 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [135](https://github.com/MetOffice/jules/pull/135) Remove bare subroutines [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
