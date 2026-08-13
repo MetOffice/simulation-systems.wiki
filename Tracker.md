@@ -127,8 +127,9 @@
 | [607](https://github.com/MetOffice/lfric_apps/pull/607) Transmute Kernels to add OMP where not already - fix existing functionality [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core nodel tweak [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
