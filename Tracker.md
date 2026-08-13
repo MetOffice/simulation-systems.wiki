@@ -129,7 +129,7 @@
 ### MetOffice/lfric_core
 |Number of open PRs: 17
 |:---
-| [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core nodel tweak [@mo-marqh](https://github.com/mo-marqh)
+| [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
