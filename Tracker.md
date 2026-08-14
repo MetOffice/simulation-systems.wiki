@@ -66,6 +66,11 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/um
+|Num PRs: 1
+|:---
+| [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
+
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
 |Number of open PRs: 1
