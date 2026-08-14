@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -21,14 +22,6 @@
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
-
-### MetOffice/lfric_apps
-|Num PRs: 4
-|:---
-| [682](https://github.com/MetOffice/lfric_apps/pull/682) Add snow_flux diagnostics at mon/daily/6hr/3hr/subhr frequencies (iss… [@zmaalick](https://github.com/zmaalick)
-| [680](https://github.com/MetOffice/lfric_apps/pull/680) Add rainfall_flux diagnostics at day/mon/6hr frequencies (issue #667) [@zmaalick](https://github.com/zmaalick)
-| [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
-| [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Num PRs: 4
@@ -49,25 +42,16 @@
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
-### MetOffice/simit-spack
-|Num PRs: 1
-|:---
-| [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
 ### MetOffice/SimSys_Scripts
 |Num PRs: 1
 |:---
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 
-### MetOffice/simulation-systems
-|Num PRs: 1
-|:---
-| [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-
 ## Open PRs (all, excluding drafts)
 ### MetOffice/fab
-|Number of open PRs: 7
+|Number of open PRs: 8
 |:---
+| [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
 | [592](https://github.com/MetOffice/fab/pull/592) 588 single file rsync [@hiker](https://github.com/hiker)
 | [591](https://github.com/MetOffice/fab/pull/591) 590 apps specific [@hiker](https://github.com/hiker)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
@@ -126,27 +110,6 @@
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [607](https://github.com/MetOffice/lfric_apps/pull/607) Transmute Kernels to add OMP where not already - fix existing functionality [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
-### MetOffice/lfric_core
-|Number of open PRs: 17
-|:---
-| [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
-| [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
-| [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
-| [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
-| [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
-| [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
-| [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
-| [430](https://github.com/MetOffice/lfric_core/pull/430) bump Psyclone version in software_dependencies.rst [@ickc](https://github.com/ickc)
-| [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
-| [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
-| [393](https://github.com/MetOffice/lfric_core/pull/393) change mixed-precision kernels to use iso-ieee kinds [@mattatmet](https://github.com/mattatmet)
-| [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
-| [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
-| [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
-| [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
-| [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
-
 ### MetOffice/moci
 |Number of open PRs: 2
 |:---
@@ -180,13 +143,6 @@
 |:---
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
-
-### MetOffice/simulation-systems
-|Number of open PRs: 3
-|:---
-| [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
-| [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-| [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
 |Number of open PRs: 1
