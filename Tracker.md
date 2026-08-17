@@ -33,8 +33,9 @@
 | [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
@@ -68,9 +69,10 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 1
+|Num PRs: 2
 |:---
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
@@ -111,6 +113,7 @@
 |Number of open PRs: 30
 |:---
 | [709](https://github.com/MetOffice/lfric_apps/pull/709) Casim ARG activation [@iboutle](https://github.com/iboutle)
+| [708](https://github.com/MetOffice/lfric_apps/pull/708) Genoa rose stem [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [707](https://github.com/MetOffice/lfric_apps/pull/707) PS49 radiation diags [@iboutle](https://github.com/iboutle)
 | [705](https://github.com/MetOffice/lfric_apps/pull/705) Cell volume interface for JELF [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [699](https://github.com/MetOffice/lfric_apps/pull/699) Native wind transport [@thomasmelvin](https://github.com/thomasmelvin)
@@ -139,11 +142,11 @@
 | [649](https://github.com/MetOffice/lfric_apps/pull/649) Upgrade adjoint mixed solver [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-| [612](https://github.com/MetOffice/lfric_apps/pull/612) Update XIOS depth calc for Genoa [@oakleybrunt](https://github.com/oakleybrunt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
