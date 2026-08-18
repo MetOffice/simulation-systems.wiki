@@ -145,9 +145,10 @@
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 17
+|Number of open PRs: 18
 |:---
-| [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [450](https://github.com/MetOffice/lfric_core/pull/450) Prepartitioning with threading race condition fix [@mattatmet](https://github.com/mattatmet)
+| [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing YAXT index list related memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
