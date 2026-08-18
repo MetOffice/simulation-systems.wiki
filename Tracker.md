@@ -121,7 +121,6 @@
 | [699](https://github.com/MetOffice/lfric_apps/pull/699) Native wind transport [@thomasmelvin](https://github.com/thomasmelvin)
 | [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [693](https://github.com/MetOffice/lfric_apps/pull/693) Add Jedi string method to datetime [@DanStoneMO](https://github.com/DanStoneMO)
-| [691](https://github.com/MetOffice/lfric_apps/pull/691) transmute aerosol_ukca_kernel_mod [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [688](https://github.com/MetOffice/lfric_apps/pull/688) Offline partitioning of mesh in weekly tests [@mattatmet](https://github.com/mattatmet)
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
@@ -142,6 +141,7 @@
 | [655](https://github.com/MetOffice/lfric_apps/pull/655) lfric2lfric: Allow multiple meshes to be created and reorganise configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [649](https://github.com/MetOffice/lfric_apps/pull/649) Upgrade adjoint mixed solver [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
