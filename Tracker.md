@@ -33,10 +33,11 @@
 | [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 6
 |:---
 | [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
+| [393](https://github.com/MetOffice/lfric_core/pull/393) change mixed-precision kernels to use iso-ieee kinds [@mattatmet](https://github.com/mattatmet)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
