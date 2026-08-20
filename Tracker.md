@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 6
+|Num PRs: 5
 |:---
-| [597](https://github.com/MetOffice/fab/pull/597) Preprocessors do not use flags defined in the tool. [@hiker](https://github.com/hiker)
 | [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -81,11 +80,10 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 9
+|Number of open PRs: 8
 |:---
 | [597](https://github.com/MetOffice/fab/pull/597) Preprocessors do not use flags defined in the tool. [@hiker](https://github.com/hiker)
 | [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
-| [592](https://github.com/MetOffice/fab/pull/592) 588 single file rsync [@hiker](https://github.com/hiker)
 | [591](https://github.com/MetOffice/fab/pull/591) 590 apps specific [@hiker](https://github.com/hiker)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
