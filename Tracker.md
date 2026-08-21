@@ -1,9 +1,10 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 5
+|Num PRs: 6
 |:---
 | [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
+| [591](https://github.com/MetOffice/fab/pull/591) 590 apps specific [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -80,9 +81,8 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
-| [597](https://github.com/MetOffice/fab/pull/597) Preprocessors do not use flags defined in the tool. [@hiker](https://github.com/hiker)
 | [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
 | [591](https://github.com/MetOffice/fab/pull/591) 590 apps specific [@hiker](https://github.com/hiker)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
@@ -142,7 +142,7 @@
 | [649](https://github.com/MetOffice/lfric_apps/pull/649) Upgrade adjoint mixed solver [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 17
 |:---
 | [450](https://github.com/MetOffice/lfric_core/pull/450) Prepartitioning with threading race condition fix [@mattatmet](https://github.com/mattatmet)
 | [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing YAXT index list related memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
@@ -155,7 +155,6 @@
 | [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
-| [393](https://github.com/MetOffice/lfric_core/pull/393) change mixed-precision kernels to use iso-ieee kinds [@mattatmet](https://github.com/mattatmet)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
