@@ -94,9 +94,10 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
 | [144](https://github.com/MetOffice/jules/pull/144) Allow the land fraction to be flipped [@DanCopsey](https://github.com/DanCopsey)
+| [141](https://github.com/MetOffice/jules/pull/141) Minimal restructuring of the fire module to separate fire weather index & INFERNO [@maggiehendry](https://github.com/maggiehendry)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [104](https://github.com/MetOffice/jules/pull/104) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
