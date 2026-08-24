@@ -23,15 +23,15 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 | [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
-| [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 6
 |:---
+| [450](https://github.com/MetOffice/lfric_core/pull/450) Prepartitioning with threading race condition fix [@mattatmet](https://github.com/mattatmet)
 | [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -107,6 +107,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [730](https://github.com/MetOffice/lfric_apps/pull/730) Increase default wallclock times for AZspice builds [@mattatmet](https://github.com/mattatmet)
 | [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
 | [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
@@ -136,7 +137,6 @@
 | [649](https://github.com/MetOffice/lfric_apps/pull/649) Upgrade adjoint mixed solver [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
-| [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 17
