@@ -29,9 +29,8 @@
 | [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Num PRs: 6
+|Num PRs: 5
 |:---
-| [450](https://github.com/MetOffice/lfric_core/pull/450) Prepartitioning with threading race condition fix [@mattatmet](https://github.com/mattatmet)
 | [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
 | [418](https://github.com/MetOffice/lfric_core/pull/418) Set mpi-io metadata read for file for read_access scalability [@mo-marqh](https://github.com/mo-marqh)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -78,9 +77,8 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
-| [591](https://github.com/MetOffice/fab/pull/591) 590 apps specific [@hiker](https://github.com/hiker)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -107,6 +105,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [731](https://github.com/MetOffice/lfric_apps/pull/731) Hotfix for the patches to fix jedi and adjoint builds [@mattatmet](https://github.com/mattatmet)
 | [730](https://github.com/MetOffice/lfric_apps/pull/730) Increase default wallclock times for AZspice builds [@mattatmet](https://github.com/mattatmet)
 | [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
@@ -119,7 +118,6 @@
 | [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [693](https://github.com/MetOffice/lfric_apps/pull/693) Add Jedi string method to datetime [@DanStoneMO](https://github.com/DanStoneMO)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
-| [688](https://github.com/MetOffice/lfric_apps/pull/688) Offline partitioning of mesh in weekly tests [@mattatmet](https://github.com/mattatmet)
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [676](https://github.com/MetOffice/lfric_apps/pull/676) Convection diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
@@ -139,9 +137,8 @@
 | [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 17
+|Number of open PRs: 16
 |:---
-| [450](https://github.com/MetOffice/lfric_core/pull/450) Prepartitioning with threading race condition fix [@mattatmet](https://github.com/mattatmet)
 | [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing YAXT index list related memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
