@@ -1,10 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/fab
-|Num PRs: 6
+|Num PRs: 4
 |:---
-| [595](https://github.com/MetOffice/fab/pull/595) #594 Added command line options to skip checkouts or stop after checkout [@hiker](https://github.com/hiker)
-| [591](https://github.com/MetOffice/fab/pull/591) 590 apps specific [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
