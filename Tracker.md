@@ -122,6 +122,7 @@
 | [707](https://github.com/MetOffice/lfric_apps/pull/707) PS49 radiation diags [@iboutle](https://github.com/iboutle)
 | [705](https://github.com/MetOffice/lfric_apps/pull/705) Cell volume interface for JELF [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [699](https://github.com/MetOffice/lfric_apps/pull/699) Native wind transport [@thomasmelvin](https://github.com/thomasmelvin)
+| [698](https://github.com/MetOffice/lfric_apps/pull/698) Radaer api la side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 | [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [693](https://github.com/MetOffice/lfric_apps/pull/693) Add Jedi string method to datetime [@DanStoneMO](https://github.com/DanStoneMO)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
@@ -141,7 +142,6 @@
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [649](https://github.com/MetOffice/lfric_apps/pull/649) Upgrade adjoint mixed solver [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
-| [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
@@ -205,8 +205,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 | [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
