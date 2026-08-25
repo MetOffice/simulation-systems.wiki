@@ -106,6 +106,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [732](https://github.com/MetOffice/lfric_apps/pull/732) Checksum changes caused by PR #656 [@t00sa](https://github.com/t00sa)
 | [731](https://github.com/MetOffice/lfric_apps/pull/731) Hotfix for the patches to fix jedi and adjoint builds [@mattatmet](https://github.com/mattatmet)
 | [730](https://github.com/MetOffice/lfric_apps/pull/730) Increase default wallclock times for AZspice builds [@mattatmet](https://github.com/mattatmet)
 | [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
@@ -135,7 +136,6 @@
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [649](https://github.com/MetOffice/lfric_apps/pull/649) Upgrade adjoint mixed solver [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
-| [644](https://github.com/MetOffice/lfric_apps/pull/644) Remove transport PSyAd code [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
