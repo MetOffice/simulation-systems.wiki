@@ -23,10 +23,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
-| [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -64,10 +63,16 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/ukca
+|Num PRs: 1
+|:---
+| [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
+
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 3
 |:---
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -106,7 +111,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [732](https://github.com/MetOffice/lfric_apps/pull/732) Checksum changes caused by PR #656 [@t00sa](https://github.com/t00sa)
+| [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [731](https://github.com/MetOffice/lfric_apps/pull/731) Hotfix for the patches to fix jedi and adjoint builds [@mattatmet](https://github.com/mattatmet)
 | [730](https://github.com/MetOffice/lfric_apps/pull/730) Increase default wallclock times for AZspice builds [@mattatmet](https://github.com/mattatmet)
 | [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
@@ -198,8 +203,13 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
+### MetOffice/ukca
+|Number of open PRs: 1
+|:---
+| [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
+
 ### MetOffice/um
-|Number of open PRs: 9
+|Number of open PRs: 10
 |:---
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [117](https://github.com/MetOffice/um/pull/117) KGO change for Casim branch [@iboutle](https://github.com/iboutle)
@@ -208,6 +218,7 @@
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
 | [99](https://github.com/MetOffice/um/pull/99) Fix depositional growth scheme issue [@eartfr](https://github.com/eartfr)
+| [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 | [84](https://github.com/MetOffice/um/pull/84) Um fix windshear [@eartfr](https://github.com/eartfr)
 
