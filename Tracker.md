@@ -83,8 +83,9 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [600](https://github.com/MetOffice/fab/pull/600) 563 add dependency info [@hiker](https://github.com/hiker)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
