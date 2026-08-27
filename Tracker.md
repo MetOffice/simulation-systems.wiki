@@ -64,6 +64,11 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/ukca
+|Num PRs: 1
+|:---
+| [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
+
 ### MetOffice/um
 |Num PRs: 2
 |:---
