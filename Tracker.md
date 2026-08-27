@@ -77,8 +77,9 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [601](https://github.com/MetOffice/fab/pull/601) 599 improved profiling modes [@hiker](https://github.com/hiker)
 | [600](https://github.com/MetOffice/fab/pull/600) 563 add dependency info [@hiker](https://github.com/hiker)
 | [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -109,6 +110,7 @@
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 | [730](https://github.com/MetOffice/lfric_apps/pull/730) Increase default wallclock times for AZspice builds [@mattatmet](https://github.com/mattatmet)
+| [729](https://github.com/MetOffice/lfric_apps/pull/729) Update LFRic2LFric to store unique names for it's source and destination meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
 | [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
@@ -135,11 +137,11 @@
 | [658](https://github.com/MetOffice/lfric_apps/pull/658) Diagnostics required by lfric2um for PS49 [@iboutle](https://github.com/iboutle)
 | [655](https://github.com/MetOffice/lfric_apps/pull/655) lfric2lfric: Allow multiple meshes to be created and reorganise configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
-| [645](https://github.com/MetOffice/lfric_apps/pull/645) Add GPU annotations to subroutines called from kernels [@sergisiso](https://github.com/sergisiso)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [452](https://github.com/MetOffice/lfric_core/pull/452) Allow meshes to be renamed on load [@mo-rickywong](https://github.com/mo-rickywong)
 | [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing YAXT index list related memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
