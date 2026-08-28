@@ -111,6 +111,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [740](https://github.com/MetOffice/lfric_apps/pull/740) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
@@ -140,14 +141,12 @@
 | [660](https://github.com/MetOffice/lfric_apps/pull/660) Realistic lfric2lfric configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [659](https://github.com/MetOffice/lfric_apps/pull/659) Factor timestep out of solver operators [@tommbendall](https://github.com/tommbendall)
 | [658](https://github.com/MetOffice/lfric_apps/pull/658) Diagnostics required by lfric2um for PS49 [@iboutle](https://github.com/iboutle)
-| [655](https://github.com/MetOffice/lfric_apps/pull/655) lfric2lfric: Allow multiple meshes to be created and reorganise configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 17
 |:---
 | [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [452](https://github.com/MetOffice/lfric_core/pull/452) Allow meshes to be renamed on load [@mo-rickywong](https://github.com/mo-rickywong)
-| [448](https://github.com/MetOffice/lfric_core/pull/448) Fixing YAXT index list related memory leaks in generation of redistribution map [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
