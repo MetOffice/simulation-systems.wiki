@@ -81,12 +81,10 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 8
+|Number of open PRs: 6
 |:---
-| [602](https://github.com/MetOffice/fab/pull/602) #598 Update to fparser 0.2.5. [@hiker](https://github.com/hiker)
 | [601](https://github.com/MetOffice/fab/pull/601) 599 improved profiling modes [@hiker](https://github.com/hiker)
 | [600](https://github.com/MetOffice/fab/pull/600) 563 add dependency info [@hiker](https://github.com/hiker)
-| [584](https://github.com/MetOffice/fab/pull/584) 567 psyclone transmute [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -116,6 +114,7 @@
 |:---
 | [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
+| [744](https://github.com/MetOffice/lfric_apps/pull/744) Upgrade macro to bump metadata tag to ensure JULES metadata changes picked up [@maggiehendry](https://github.com/maggiehendry)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [740](https://github.com/MetOffice/lfric_apps/pull/740) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
@@ -143,7 +142,6 @@
 | [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 | [665](https://github.com/MetOffice/lfric_apps/pull/665) Rename and reorganise lfric2lfric tasks [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
-| [660](https://github.com/MetOffice/lfric_apps/pull/660) Realistic lfric2lfric configs [@cjohnson-pi](https://github.com/cjohnson-pi)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 17
