@@ -23,8 +23,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
@@ -114,6 +115,7 @@
 |:---
 | [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
+| [749](https://github.com/MetOffice/lfric_apps/pull/749) Changes to Apps repository impacted by refactoring of `init_chi_transforms` [@mo-rickywong](https://github.com/mo-rickywong)
 | [744](https://github.com/MetOffice/lfric_apps/pull/744) Upgrade macro to bump metadata tag to ensure JULES metadata changes picked up [@maggiehendry](https://github.com/maggiehendry)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [740](https://github.com/MetOffice/lfric_apps/pull/740) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
@@ -123,6 +125,7 @@
 | [729](https://github.com/MetOffice/lfric_apps/pull/729) Update LFRic2LFric to store unique names for it's source and destination meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
+| [717](https://github.com/MetOffice/lfric_apps/pull/717) CoMorph further KGO-preserving refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
 | [709](https://github.com/MetOffice/lfric_apps/pull/709) Casim ARG activation [@iboutle](https://github.com/iboutle)
 | [708](https://github.com/MetOffice/lfric_apps/pull/708) Genoa rose stem [@james-bruten-mo](https://github.com/james-bruten-mo)
@@ -140,12 +143,11 @@
 | [673](https://github.com/MetOffice/lfric_apps/pull/673) Processed diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 | [670](https://github.com/MetOffice/lfric_apps/pull/670) Spectral and Newtonian Nudging [@tommbendall](https://github.com/tommbendall)
 | [666](https://github.com/MetOffice/lfric_apps/pull/666) Tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
-| [665](https://github.com/MetOffice/lfric_apps/pull/665) Rename and reorganise lfric2lfric tasks [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [664](https://github.com/MetOffice/lfric_apps/pull/664) More BL diagnostics for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 17
+|Number of open PRs: 18
 |:---
+| [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [452](https://github.com/MetOffice/lfric_core/pull/452) Allow meshes to be renamed on load [@mo-rickywong](https://github.com/mo-rickywong)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
