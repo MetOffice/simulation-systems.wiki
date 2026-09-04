@@ -54,8 +54,10 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 2
+|Num PRs: 4
 |:---
+| [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
+| [252](https://github.com/MetOffice/SimSys_Scripts/pull/252) Add `--no-checkout` option to localmirror git clone [@jfrost-mo](https://github.com/jfrost-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 
@@ -70,8 +72,9 @@
 | [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [128](https://github.com/MetOffice/um/pull/128) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
@@ -198,9 +201,10 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
-| [251](https://github.com/MetOffice/SimSys_Scripts/pull/251) Share objects when possible during git checkout from localmirrors [@jfrost-mo](https://github.com/jfrost-mo)
+| [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
+| [252](https://github.com/MetOffice/SimSys_Scripts/pull/252) Add `--no-checkout` option to localmirror git clone [@jfrost-mo](https://github.com/jfrost-mo)
 | [249](https://github.com/MetOffice/SimSys_Scripts/pull/249) Quick fix to identify git repo, worktree or submodule [@yaswant](https://github.com/yaswant)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
