@@ -64,11 +64,6 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
-
 ### MetOffice/um
 |Num PRs: 2
 |:---
