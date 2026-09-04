@@ -100,8 +100,9 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 8
 |:---
+| [160](https://github.com/MetOffice/jules/pull/160) Jules red veg3 couple phenology [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [155](https://github.com/MetOffice/jules/pull/155) Remove duplicate jules metadata in UM repository [@maggiehendry](https://github.com/maggiehendry)
 | [153](https://github.com/MetOffice/jules/pull/153) fix l bgc heat [@eleanorgb](https://github.com/eleanorgb)
 | [150](https://github.com/MetOffice/jules/pull/150) Bare soil evaporation separated over irrigated and non-irrigated soil  #139 [@nicgedney](https://github.com/nicgedney)
@@ -197,8 +198,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [251](https://github.com/MetOffice/SimSys_Scripts/pull/251) Share objects when possible during git checkout from localmirrors [@jfrost-mo](https://github.com/jfrost-mo)
 | [249](https://github.com/MetOffice/SimSys_Scripts/pull/249) Quick fix to identify git repo, worktree or submodule [@yaswant](https://github.com/yaswant)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
