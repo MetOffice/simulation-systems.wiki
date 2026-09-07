@@ -149,9 +149,10 @@
 | [675](https://github.com/MetOffice/lfric_apps/pull/675) Read weights on pe0 [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 21
 |:---
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geology` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
+| [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer [@oakleybrunt](https://github.com/oakleybrunt)
 | [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [452](https://github.com/MetOffice/lfric_core/pull/452) Allow meshes to be renamed on load [@mo-rickywong](https://github.com/mo-rickywong)
