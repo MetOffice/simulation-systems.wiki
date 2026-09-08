@@ -184,6 +184,11 @@
 |:---
 | [6](https://github.com/MetOffice/monc/pull/6) 5 add fab build script [@hiker](https://github.com/hiker)
 
+### MetOffice/mule
+|Number of open PRs: 1
+|:---
+| [33](https://github.com/MetOffice/mule/pull/33) Value exchange operator fix [@arjclark](https://github.com/arjclark)
+
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
 |:---
