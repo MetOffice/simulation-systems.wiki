@@ -23,9 +23,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 4
 |:---
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
+| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
+| [707](https://github.com/MetOffice/lfric_apps/pull/707) PS49 radiation diags [@iboutle](https://github.com/iboutle)
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
@@ -94,6 +96,14 @@
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
+### MetOffice/git_playground
+|Number of open PRs: 4
+|:---
+| [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
+| [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
+| [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
+| [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/jules
 |Number of open PRs: 8
 |:---
@@ -109,6 +119,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
 | [760](https://github.com/MetOffice/lfric_apps/pull/760) Initialisation of Relative Humidity - corrected version [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geology` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
 | [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
@@ -138,7 +149,6 @@
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [676](https://github.com/MetOffice/lfric_apps/pull/676) Convection diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
-| [675](https://github.com/MetOffice/lfric_apps/pull/675) Read weights on pe0 [@stevemullerworth](https://github.com/stevemullerworth)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
@@ -219,6 +229,11 @@
 |:---
 | [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 | [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
+
+### MetOffice/um_doc
+|Number of open PRs: 1
+|:---
+| [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
 |Number of open PRs: 13
