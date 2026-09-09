@@ -236,8 +236,9 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 13
+|Number of open PRs: 14
 |:---
+| [132](https://github.com/MetOffice/um/pull/132) Switch to use new rose widgets in python3 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [130](https://github.com/MetOffice/um/pull/130) Radaer api um side - part two (update dependencies.yaml only) [@alanjhewitt](https://github.com/alanjhewitt)
 | [129](https://github.com/MetOffice/um/pull/129) JULES metadata moved from UM to jules-um in JULES repository [@maggiehendry](https://github.com/maggiehendry)
 | [128](https://github.com/MetOffice/um/pull/128) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
