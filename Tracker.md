@@ -54,8 +54,9 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [254](https://github.com/MetOffice/SimSys_Scripts/pull/254) shared git clone [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 | [252](https://github.com/MetOffice/SimSys_Scripts/pull/252) Add `--no-checkout` option to localmirror git clone [@jfrost-mo](https://github.com/jfrost-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
@@ -202,8 +203,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [254](https://github.com/MetOffice/SimSys_Scripts/pull/254) shared git clone [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 | [252](https://github.com/MetOffice/SimSys_Scripts/pull/252) Add `--no-checkout` option to localmirror git clone [@jfrost-mo](https://github.com/jfrost-mo)
 | [249](https://github.com/MetOffice/SimSys_Scripts/pull/249) Quick fix to identify git repo, worktree or submodule [@yaswant](https://github.com/yaswant)
@@ -216,6 +218,11 @@
 | [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
+
+### MetOffice/socrates
+|Number of open PRs: 1
+|:---
+| [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
 |Number of open PRs: 2
