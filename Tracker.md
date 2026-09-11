@@ -22,8 +22,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
@@ -119,6 +120,7 @@
 |Number of open PRs: 30
 |:---
 | [771](https://github.com/MetOffice/lfric_apps/pull/771) fix mesh graph [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [765](https://github.com/MetOffice/lfric_apps/pull/765) Comorph LS/conv precip diagnostics [@iboutle](https://github.com/iboutle)
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
@@ -147,7 +149,6 @@
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
-| [676](https://github.com/MetOffice/lfric_apps/pull/676) Convection diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
