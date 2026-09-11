@@ -72,9 +72,8 @@
 | [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [132](https://github.com/MetOffice/um/pull/132) Switch to use new rose widgets in python3 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
@@ -234,6 +233,11 @@
 |Number of open PRs: 1
 |:---
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
+
+### MetOffice/um_meta
+|Number of open PRs: 1
+|:---
+| [11](https://github.com/MetOffice/um_meta/pull/11) Backport gui widgets [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/um
 |Number of open PRs: 14
