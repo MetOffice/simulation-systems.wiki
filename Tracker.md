@@ -1,19 +1,17 @@
 
 ## PRs need reviewer assignment
-### MetOffice/fab
-|Num PRs: 4
+### MetOffice/casim
+|Num PRs: 1
 |:---
-| [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
+| [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/git_playground
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
 | [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
+| [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
 |Num PRs: 2
@@ -47,11 +45,6 @@
 |:---
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
-### MetOffice/simit-spack
-|Num PRs: 1
-|:---
-| [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
-
 ### MetOffice/SimSys_Scripts
 |Num PRs: 3
 |:---
@@ -70,8 +63,9 @@
 | [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [126](https://github.com/MetOffice/um/pull/126) updating rose-meta for l_bgc_heat [@eleanorgb](https://github.com/eleanorgb)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
@@ -151,7 +145,7 @@
 ### MetOffice/lfric_core
 |Number of open PRs: 20
 |:---
-| [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geology` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
+| [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
 | [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
@@ -177,11 +171,6 @@
 |:---
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-
-### MetOffice/monc
-|Number of open PRs: 1
-|:---
-| [6](https://github.com/MetOffice/monc/pull/6) 5 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
@@ -231,10 +220,12 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 13
+|Number of open PRs: 15
 |:---
+| [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [130](https://github.com/MetOffice/um/pull/130) Radaer api um side - part two (update dependencies.yaml only) [@alanjhewitt](https://github.com/alanjhewitt)
 | [128](https://github.com/MetOffice/um/pull/128) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
+| [126](https://github.com/MetOffice/um/pull/126) updating rose-meta for l_bgc_heat [@eleanorgb](https://github.com/eleanorgb)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [117](https://github.com/MetOffice/um/pull/117) KGO change for Casim branch [@iboutle](https://github.com/iboutle)
