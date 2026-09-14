@@ -22,12 +22,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
-| [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Num PRs: 4
@@ -36,6 +35,12 @@
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
+
+### MetOffice/moci
+|Num PRs: 2
+|:---
+| [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
+| [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -48,10 +53,9 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
-| [252](https://github.com/MetOffice/SimSys_Scripts/pull/252) Add `--no-checkout` option to localmirror git clone [@jfrost-mo](https://github.com/jfrost-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 
@@ -113,6 +117,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [771](https://github.com/MetOffice/lfric_apps/pull/771) fix mesh graph [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
@@ -142,7 +147,6 @@
 | [698](https://github.com/MetOffice/lfric_apps/pull/698) Radaer api la side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 | [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
-| [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
@@ -197,11 +201,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 5
+|Number of open PRs: 3
 |:---
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
-| [252](https://github.com/MetOffice/SimSys_Scripts/pull/252) Add `--no-checkout` option to localmirror git clone [@jfrost-mo](https://github.com/jfrost-mo)
-| [249](https://github.com/MetOffice/SimSys_Scripts/pull/249) Quick fix to identify git repo, worktree or submodule [@yaswant](https://github.com/yaswant)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
 | [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 
@@ -228,15 +230,9 @@
 |:---
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
-### MetOffice/um_meta
-|Number of open PRs: 1
-|:---
-| [11](https://github.com/MetOffice/um_meta/pull/11) Backport gui widgets [@james-bruten-mo](https://github.com/james-bruten-mo)
-
 ### MetOffice/um
-|Number of open PRs: 14
+|Number of open PRs: 13
 |:---
-| [132](https://github.com/MetOffice/um/pull/132) Switch to use new rose widgets in python3 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [130](https://github.com/MetOffice/um/pull/130) Radaer api um side - part two (update dependencies.yaml only) [@alanjhewitt](https://github.com/alanjhewitt)
 | [128](https://github.com/MetOffice/um/pull/128) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
