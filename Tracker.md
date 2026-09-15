@@ -28,12 +28,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
-| [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
-| [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
+| [707](https://github.com/MetOffice/lfric_apps/pull/707) PS49 radiation diags [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Num PRs: 4
@@ -60,11 +59,10 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
-| [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
 |Num PRs: 1
@@ -77,9 +75,8 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [126](https://github.com/MetOffice/um/pull/126) updating rose-meta for l_bgc_heat [@eleanorgb](https://github.com/eleanorgb)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
@@ -115,7 +112,7 @@
 | [161](https://github.com/MetOffice/jules/pull/161) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [160](https://github.com/MetOffice/jules/pull/160) Jules red veg3 couple phenology [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [153](https://github.com/MetOffice/jules/pull/153) fix l bgc heat [@eleanorgb](https://github.com/eleanorgb)
-| [150](https://github.com/MetOffice/jules/pull/150) Bare soil evaporation separated over irrigated and non-irrigated soil  #139 [@nicgedney](https://github.com/nicgedney)
+| [150](https://github.com/MetOffice/jules/pull/150) Bare soil evaporation separated over irrigated and non-irrigated soil  -old as from stable pre Maggie's meta data changes #139 [@nicgedney](https://github.com/nicgedney)
 | [146](https://github.com/MetOffice/jules/pull/146) Add science module leaders to code ownership [@maggiehendry](https://github.com/maggiehendry)
 | [140](https://github.com/MetOffice/jules/pull/140) Add WSMR missing crop surface types [@maggiehendry](https://github.com/maggiehendry)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
@@ -127,6 +124,7 @@
 |:---
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [774](https://github.com/MetOffice/lfric_apps/pull/774) Coupled checkpoint restart [@iboutle](https://github.com/iboutle)
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [765](https://github.com/MetOffice/lfric_apps/pull/765) Comorph LS/conv precip diagnostics [@iboutle](https://github.com/iboutle)
@@ -154,12 +152,13 @@
 | [698](https://github.com/MetOffice/lfric_apps/pull/698) Radaer api la side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 | [697](https://github.com/MetOffice/lfric_apps/pull/697) Right levels used regridding 265 Area cloud fraction with lfric2um [@stevemullerworth](https://github.com/stevemullerworth)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
-| [687](https://github.com/MetOffice/lfric_apps/pull/687) Casim pc2 response [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 23
 |:---
+| [467](https://github.com/MetOffice/lfric_core/pull/467) An explination of testing in depth [@MatthewHambley](https://github.com/MatthewHambley)
 | [466](https://github.com/MetOffice/lfric_core/pull/466) Psyclone server [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
 | [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
@@ -210,11 +209,10 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 | [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
-| [242](https://github.com/MetOffice/SimSys_Scripts/pull/242) Add repository verification to tagman script [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simulation-systems
 |Number of open PRs: 3
@@ -240,12 +238,11 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 15
+|Number of open PRs: 14
 |:---
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [130](https://github.com/MetOffice/um/pull/130) Radaer api um side - part two (update dependencies.yaml only) [@alanjhewitt](https://github.com/alanjhewitt)
 | [128](https://github.com/MetOffice/um/pull/128) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
-| [126](https://github.com/MetOffice/um/pull/126) updating rose-meta for l_bgc_heat [@eleanorgb](https://github.com/eleanorgb)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [117](https://github.com/MetOffice/um/pull/117) KGO change for Casim branch [@iboutle](https://github.com/iboutle)
