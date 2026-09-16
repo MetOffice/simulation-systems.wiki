@@ -48,6 +48,16 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
+### MetOffice/ngmo-environments
+|Num PRs: 1
+|:---
+| [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
+
+### MetOffice/shumlib
+|Num PRs: 1
+|:---
+| [39](https://github.com/MetOffice/shumlib/pull/39) Link the OpenMP targets when BUILD_OPENMP is enabled [@ickc](https://github.com/ickc)
+
 ### MetOffice/simit-spack
 |Num PRs: 1
 |:---
@@ -108,11 +118,25 @@
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
+### MetOffice/jules
+|Number of open PRs: 9
+|:---
+| [161](https://github.com/MetOffice/jules/pull/161) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
+| [160](https://github.com/MetOffice/jules/pull/160) Jules red veg3 couple phenology [@mo-arthurargles](https://github.com/mo-arthurargles)
+| [153](https://github.com/MetOffice/jules/pull/153) fix l bgc heat [@eleanorgb](https://github.com/eleanorgb)
+| [150](https://github.com/MetOffice/jules/pull/150) Bare soil evaporation separated over irrigated and non-irrigated soil  -old as from stable pre Maggie's meta data changes #139 [@nicgedney](https://github.com/nicgedney)
+| [146](https://github.com/MetOffice/jules/pull/146) Add science module leaders to code ownership [@maggiehendry](https://github.com/maggiehendry)
+| [145](https://github.com/MetOffice/jules/pull/145) 61 extracting inferno hardwired flammability params [@eleanorgb](https://github.com/eleanorgb)
+| [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
+| [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
+| [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
+
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [785](https://github.com/MetOffice/lfric_apps/pull/785) Change to using PSyclone server. [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [783](https://github.com/MetOffice/lfric_apps/pull/783) Re-enable omp in ffsl_advective_updates_alg_mod  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [774](https://github.com/MetOffice/lfric_apps/pull/774) Coupled checkpoint restart [@iboutle](https://github.com/iboutle)
@@ -140,7 +164,40 @@
 | [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
 | [709](https://github.com/MetOffice/lfric_apps/pull/709) Casim ARG activation [@iboutle](https://github.com/iboutle)
 | [707](https://github.com/MetOffice/lfric_apps/pull/707) PS49 radiation diags [@iboutle](https://github.com/iboutle)
-| [705](https://github.com/MetOffice/lfric_apps/pull/705) Cell volume interface for JELF [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
+
+### MetOffice/lfric_core
+|Number of open PRs: 24
+|:---
+| [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
+| [467](https://github.com/MetOffice/lfric_core/pull/467) An explination of testing in depth [@MatthewHambley](https://github.com/MatthewHambley)
+| [466](https://github.com/MetOffice/lfric_core/pull/466) Build performance improvements  [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
+| [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
+| [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
+| [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
+| [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
+| [452](https://github.com/MetOffice/lfric_core/pull/452) Allow meshes to be renamed on load [@mo-rickywong](https://github.com/mo-rickywong)
+| [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
+| [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
+| [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
+| [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
+| [440](https://github.com/MetOffice/lfric_core/pull/440) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 1) [@mo-rickywong](https://github.com/mo-rickywong)
+| [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
+| [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
+| [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
+| [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
+| [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
+| [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
+| [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
+| [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
+| [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
+
+### MetOffice/moci
+|Number of open PRs: 2
+|:---
+| [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
+| [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
 |Number of open PRs: 1
@@ -153,8 +210,9 @@
 | [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
 
 ### MetOffice/shumlib
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [39](https://github.com/MetOffice/shumlib/pull/39) Link the OpenMP targets when BUILD_OPENMP is enabled [@ickc](https://github.com/ickc)
 | [35](https://github.com/MetOffice/shumlib/pull/35) Update cmake configuration [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/simit-spack
@@ -164,6 +222,12 @@
 | [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
+### MetOffice/SimSys_Scripts
+|Number of open PRs: 2
+|:---
+| [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
+| [244](https://github.com/MetOffice/SimSys_Scripts/pull/244) Update gh_manage_labels with some additional features and optimisation [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/simulation-systems
 |Number of open PRs: 3
 |:---
@@ -172,8 +236,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [37](https://github.com/MetOffice/socrates/pull/37) Spherical ice-crystal and further cloud droplet optical properties added to ga9 and ga9_ref spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
