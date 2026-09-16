@@ -162,8 +162,9 @@
 | [699](https://github.com/MetOffice/lfric_apps/pull/699) Native wind transport [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 23
+|Number of open PRs: 24
 |:---
+| [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [467](https://github.com/MetOffice/lfric_core/pull/467) An explination of testing in depth [@MatthewHambley](https://github.com/MatthewHambley)
 | [466](https://github.com/MetOffice/lfric_core/pull/466) Build performance improvements  [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
