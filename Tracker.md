@@ -131,9 +131,9 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [794](https://github.com/MetOffice/lfric_apps/pull/794) Stable to Main 2026.07.2 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
+| [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [783](https://github.com/MetOffice/lfric_apps/pull/783) Re-enable omp in ffsl_advective_updates_alg_mod  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -142,6 +142,7 @@
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [765](https://github.com/MetOffice/lfric_apps/pull/765) Comorph LS/conv precip diagnostics [@iboutle](https://github.com/iboutle)
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
+| [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [760](https://github.com/MetOffice/lfric_apps/pull/760) Initialisation of Relative Humidity - corrected version [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geology` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
 | [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
@@ -160,12 +161,10 @@
 | [717](https://github.com/MetOffice/lfric_apps/pull/717) CoMorph further KGO-preserving refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 | [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
-| [709](https://github.com/MetOffice/lfric_apps/pull/709) Casim ARG activation [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 24
+|Number of open PRs: 23
 |:---
-| [471](https://github.com/MetOffice/lfric_core/pull/471) Stable to Main 2026.07.2 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [467](https://github.com/MetOffice/lfric_core/pull/467) An explination of testing in depth [@MatthewHambley](https://github.com/MatthewHambley)
 | [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
