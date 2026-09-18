@@ -70,7 +70,7 @@
 ### MetOffice/ukca
 |Num PRs: 2
 |:---
-| [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
+| [49](https://github.com/MetOffice/ukca/pull/49) Remove check for optional diagnostic data array [@mcdalvi](https://github.com/mcdalvi)
 | [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
 
 ### MetOffice/um_doc
@@ -79,9 +79,8 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Num PRs: 7
+|Num PRs: 6
 |:---
-| [138](https://github.com/MetOffice/um/pull/138) empty upgrade macro [@eleanorgb](https://github.com/eleanorgb)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [134](https://github.com/MetOffice/um/pull/134) Fix unallocated array in volcanic SO2 subroutine [@maychim](https://github.com/maychim)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
@@ -237,10 +236,9 @@
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
 | [49](https://github.com/MetOffice/ukca/pull/49) Remove check for optional diagnostic data array [@mcdalvi](https://github.com/mcdalvi)
-| [45](https://github.com/MetOffice/ukca/pull/45) Radaer api ukca side - part two initialisation [@alanjhewitt](https://github.com/alanjhewitt)
 | [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
 
 ### MetOffice/um_doc
@@ -249,13 +247,12 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 18
+|Number of open PRs: 17
 |:---
 | [138](https://github.com/MetOffice/um/pull/138) empty upgrade macro [@eleanorgb](https://github.com/eleanorgb)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [134](https://github.com/MetOffice/um/pull/134) Fix unallocated array in volcanic SO2 subroutine [@maychim](https://github.com/maychim)
 | [131](https://github.com/MetOffice/um/pull/131) extracting inferno hardwired parameters from jules [@eleanorgb](https://github.com/eleanorgb)
-| [130](https://github.com/MetOffice/um/pull/130) Radaer api um side - part two (update dependencies.yaml only) [@alanjhewitt](https://github.com/alanjhewitt)
 | [128](https://github.com/MetOffice/um/pull/128) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
