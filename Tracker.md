@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [21](https://github.com/MetOffice/casim/pull/21) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
@@ -34,9 +33,8 @@
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 4
 |:---
-| [467](https://github.com/MetOffice/lfric_core/pull/467) An explination of testing in depth [@MatthewHambley](https://github.com/MatthewHambley)
 | [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
@@ -81,8 +79,9 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Num PRs: 6
+|Num PRs: 7
 |:---
+| [138](https://github.com/MetOffice/um/pull/138) empty upgrade macro [@eleanorgb](https://github.com/eleanorgb)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [134](https://github.com/MetOffice/um/pull/134) Fix unallocated array in volcanic SO2 subroutine [@maychim](https://github.com/maychim)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
@@ -99,11 +98,10 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
 | [604](https://github.com/MetOffice/fab/pull/604) #603 Switch to use fork method for subprocesses to fix python 3.14 issues with fparser [@hiker](https://github.com/hiker)
 | [601](https://github.com/MetOffice/fab/pull/601) 599 improved profiling modes [@hiker](https://github.com/hiker)
-| [600](https://github.com/MetOffice/fab/pull/600) 563 add dependency info [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -133,6 +131,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [796](https://github.com/MetOffice/lfric_apps/pull/796) Correct solver coriolis [@thomasmelvin](https://github.com/thomasmelvin)
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
@@ -162,13 +161,11 @@
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
 | [717](https://github.com/MetOffice/lfric_apps/pull/717) CoMorph further KGO-preserving refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
-| [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 23
+|Number of open PRs: 22
 |:---
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
-| [467](https://github.com/MetOffice/lfric_core/pull/467) An explination of testing in depth [@MatthewHambley](https://github.com/MatthewHambley)
 | [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
@@ -252,8 +249,9 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 17
+|Number of open PRs: 18
 |:---
+| [138](https://github.com/MetOffice/um/pull/138) empty upgrade macro [@eleanorgb](https://github.com/eleanorgb)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [134](https://github.com/MetOffice/um/pull/134) Fix unallocated array in volcanic SO2 subroutine [@maychim](https://github.com/maychim)
 | [131](https://github.com/MetOffice/um/pull/131) extracting inferno hardwired parameters from jules [@eleanorgb](https://github.com/eleanorgb)
