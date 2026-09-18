@@ -81,9 +81,10 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Num PRs: 5
+|Num PRs: 6
 |:---
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
+| [134](https://github.com/MetOffice/um/pull/134) Fix unallocated array in volcanic SO2 subroutine [@maychim](https://github.com/maychim)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [113](https://github.com/MetOffice/um/pull/113) Climate Diags Copy [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
@@ -98,8 +99,9 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [604](https://github.com/MetOffice/fab/pull/604) #603 Switch to use fork method for subprocesses to fix python 3.14 issues with fparser [@hiker](https://github.com/hiker)
 | [601](https://github.com/MetOffice/fab/pull/601) 599 improved profiling modes [@hiker](https://github.com/hiker)
 | [600](https://github.com/MetOffice/fab/pull/600) 563 add dependency info [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
