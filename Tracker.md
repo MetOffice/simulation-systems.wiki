@@ -42,8 +42,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [70](https://github.com/MetOffice/moci/pull/70) Update drivers main to be consistent with those run in OS47 global coupled system for GC5 [@jonahroberts-jones](https://github.com/jonahroberts-jones)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
@@ -188,8 +189,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [70](https://github.com/MetOffice/moci/pull/70) Update drivers main to be consistent with those run in OS47 global coupled system for GC5 [@jonahroberts-jones](https://github.com/jonahroberts-jones)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
