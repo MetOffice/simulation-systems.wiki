@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [21](https://github.com/MetOffice/casim/pull/21) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
