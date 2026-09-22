@@ -7,9 +7,8 @@
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [604](https://github.com/MetOffice/fab/pull/604) Switch to use fork method for subprocesses to fix python 3.14 issues with fparser [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -95,9 +94,8 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [604](https://github.com/MetOffice/fab/pull/604) Switch to use fork method for subprocesses to fix python 3.14 issues with fparser [@hiker](https://github.com/hiker)
 | [601](https://github.com/MetOffice/fab/pull/601) Improved profiling modes [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
