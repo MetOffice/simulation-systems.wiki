@@ -42,9 +42,8 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [70](https://github.com/MetOffice/moci/pull/70) Update drivers main to be consistent with those run in OS47 global coupled system for GC5 [@jonahroberts-jones](https://github.com/jonahroberts-jones)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
@@ -136,7 +135,6 @@
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
-| [783](https://github.com/MetOffice/lfric_apps/pull/783) Re-enable omp in ffsl_advective_updates_alg_mod  [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [774](https://github.com/MetOffice/lfric_apps/pull/774) Coupled checkpoint restart [@iboutle](https://github.com/iboutle)
@@ -159,9 +157,10 @@
 | [723](https://github.com/MetOffice/lfric_apps/pull/723) Socretes kernels extended [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
 | [717](https://github.com/MetOffice/lfric_apps/pull/717) CoMorph further KGO-preserving refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
@@ -181,7 +180,6 @@
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
-| [358](https://github.com/MetOffice/lfric_core/pull/358) Refactor LFRic-XIOS testing infrastructure [@EdHone](https://github.com/EdHone)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [306](https://github.com/MetOffice/lfric_core/pull/306) Create a new lfric2lfric partitioning for lbc meshes [@ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
