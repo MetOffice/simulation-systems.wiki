@@ -9,10 +9,10 @@
 ### MetOffice/fab
 |Num PRs: 4
 |:---
+| [604](https://github.com/MetOffice/fab/pull/604) Switch to use fork method for subprocesses to fix python 3.14 issues with fparser [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
 |Num PRs: 4
@@ -70,10 +70,9 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [49](https://github.com/MetOffice/ukca/pull/49) Remove check for optional diagnostic data array [@mcdalvi](https://github.com/mcdalvi)
-| [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
 
 ### MetOffice/um_doc
 |Num PRs: 2
@@ -82,9 +81,10 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
+| [118](https://github.com/MetOffice/um/pull/118) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
@@ -97,14 +97,13 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
 | [604](https://github.com/MetOffice/fab/pull/604) Switch to use fork method for subprocesses to fix python 3.14 issues with fparser [@hiker](https://github.com/hiker)
 | [601](https://github.com/MetOffice/fab/pull/601) Improved profiling modes [@hiker](https://github.com/hiker)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [476](https://github.com/MetOffice/fab/pull/476) Add compiler selection arguments [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
 |Number of open PRs: 4
@@ -115,13 +114,12 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 10
+|Number of open PRs: 9
 |:---
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [165](https://github.com/MetOffice/jules/pull/165) Bare soil evaporation separated over irrigated and non-irrigated soil [@nicgedney](https://github.com/nicgedney)
 | [161](https://github.com/MetOffice/jules/pull/161) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [160](https://github.com/MetOffice/jules/pull/160) Jules red veg3 couple phenology [@mo-arthurargles](https://github.com/mo-arthurargles)
-| [153](https://github.com/MetOffice/jules/pull/153) fix l bgc heat [@eleanorgb](https://github.com/eleanorgb)
 | [146](https://github.com/MetOffice/jules/pull/146) Add science module leaders to code ownership [@maggiehendry](https://github.com/maggiehendry)
 | [145](https://github.com/MetOffice/jules/pull/145) 61 extracting inferno hardwired flammability params [@eleanorgb](https://github.com/eleanorgb)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
@@ -132,7 +130,9 @@
 |Number of open PRs: 30
 |:---
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
+| [800](https://github.com/MetOffice/lfric_apps/pull/800) Relaxation forcing of water vapour [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [796](https://github.com/MetOffice/lfric_apps/pull/796) Correct solver coriolis [@thomasmelvin](https://github.com/thomasmelvin)
+| [795](https://github.com/MetOffice/lfric_apps/pull/795) Add a basic PSyclone test to catch PSyclone issues early for Transmute [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
@@ -156,11 +156,9 @@
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 | [729](https://github.com/MetOffice/lfric_apps/pull/729) Update LFRic2LFric to store unique names for it's source and destination meshes [@mo-rickywong](https://github.com/mo-rickywong)
-| [725](https://github.com/MetOffice/lfric_apps/pull/725) UM style Leonard term options [@iboutle](https://github.com/iboutle)
 | [723](https://github.com/MetOffice/lfric_apps/pull/723) Socretes kernels extended [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
 | [717](https://github.com/MetOffice/lfric_apps/pull/717) CoMorph further KGO-preserving refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
@@ -250,9 +248,8 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 16
+|Number of open PRs: 15
 |:---
-| [138](https://github.com/MetOffice/um/pull/138) empty upgrade macro [@eleanorgb](https://github.com/eleanorgb)
 | [137](https://github.com/MetOffice/um/pull/137) Update UKCA code revision in response to ukca:#49 [@mcdalvi](https://github.com/mcdalvi)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [131](https://github.com/MetOffice/um/pull/131) extracting inferno hardwired parameters from jules [@eleanorgb](https://github.com/eleanorgb)
