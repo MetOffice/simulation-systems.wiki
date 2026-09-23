@@ -67,9 +67,10 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/ukca
-|Num PRs: 1
+|Num PRs: 2
 |:---
 | [49](https://github.com/MetOffice/ukca/pull/49) Remove check for optional diagnostic data array [@mcdalvi](https://github.com/mcdalvi)
+| [36](https://github.com/MetOffice/ukca/pull/36) 3D chunking for chemistry full-domain mode [@mn416](https://github.com/mn416)
 
 ### MetOffice/um_doc
 |Num PRs: 2
@@ -94,8 +95,9 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [605](https://github.com/MetOffice/fab/pull/605) Bump version to 2.3.dev0 for development [@t00sa](https://github.com/t00sa)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -124,6 +126,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [809](https://github.com/MetOffice/lfric_apps/pull/809) Clean-up of tests in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [800](https://github.com/MetOffice/lfric_apps/pull/800) Relaxation forcing of water vapour [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [796](https://github.com/MetOffice/lfric_apps/pull/796) Correct solver coriolis [@thomasmelvin](https://github.com/thomasmelvin)
@@ -131,6 +134,7 @@
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
+| [778](https://github.com/MetOffice/lfric_apps/pull/778) Update LfricApps to allow for kernel API changes in Core Science components (Tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [774](https://github.com/MetOffice/lfric_apps/pull/774) Coupled checkpoint restart [@iboutle](https://github.com/iboutle)
@@ -152,13 +156,12 @@
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 | [729](https://github.com/MetOffice/lfric_apps/pull/729) Update LFRic2LFric to store unique names for it's source and destination meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [723](https://github.com/MetOffice/lfric_apps/pull/723) Socretes kernels extended [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
-| [717](https://github.com/MetOffice/lfric_apps/pull/717) CoMorph further KGO-preserving refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
+| [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
@@ -224,8 +227,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [39](https://github.com/MetOffice/socrates/pull/39) Improve treatment of solar spectrum [@mo-jmanners](https://github.com/mo-jmanners)
 | [37](https://github.com/MetOffice/socrates/pull/37) Spherical ice-crystal and further cloud droplet optical properties added to ga9 and ga9_ref spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
@@ -242,8 +246,9 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 15
+|Number of open PRs: 16
 |:---
+| [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
 | [137](https://github.com/MetOffice/um/pull/137) Update UKCA code revision in response to ukca:#49 [@mcdalvi](https://github.com/mcdalvi)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [131](https://github.com/MetOffice/um/pull/131) extracting inferno hardwired parameters from jules [@eleanorgb](https://github.com/eleanorgb)
