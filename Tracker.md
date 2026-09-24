@@ -28,14 +28,16 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
+| [740](https://github.com/MetOffice/lfric_apps/pull/740) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [386](https://github.com/MetOffice/lfric_core/pull/386) Rename meshes for benefit of lfric2lfric [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -124,9 +126,9 @@
 |:---
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [809](https://github.com/MetOffice/lfric_apps/pull/809) Clean-up of tests in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [806](https://github.com/MetOffice/lfric_apps/pull/806) Nearest neighbour regrid in lfric2um [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [800](https://github.com/MetOffice/lfric_apps/pull/800) Relaxation forcing of water vapour [@mo-cjsmith](https://github.com/mo-cjsmith)
-| [798](https://github.com/MetOffice/lfric_apps/pull/798) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165- #139 [@nicgedney](https://github.com/nicgedney)
 | [796](https://github.com/MetOffice/lfric_apps/pull/796) Correct solver coriolis [@thomasmelvin](https://github.com/thomasmelvin)
 | [795](https://github.com/MetOffice/lfric_apps/pull/795) Add a basic PSyclone test to catch PSyclone issues early for Transmute [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
