@@ -122,9 +122,11 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [809](https://github.com/MetOffice/lfric_apps/pull/809) Clean-up of tests in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [800](https://github.com/MetOffice/lfric_apps/pull/800) Relaxation forcing of water vapour [@mo-cjsmith](https://github.com/mo-cjsmith)
+| [798](https://github.com/MetOffice/lfric_apps/pull/798) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165- #139 [@nicgedney](https://github.com/nicgedney)
 | [796](https://github.com/MetOffice/lfric_apps/pull/796) Correct solver coriolis [@thomasmelvin](https://github.com/thomasmelvin)
 | [795](https://github.com/MetOffice/lfric_apps/pull/795) Add a basic PSyclone test to catch PSyclone issues early for Transmute [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
@@ -150,8 +152,6 @@
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 | [729](https://github.com/MetOffice/lfric_apps/pull/729) Update LFRic2LFric to store unique names for it's source and destination meshes [@mo-rickywong](https://github.com/mo-rickywong)
-| [723](https://github.com/MetOffice/lfric_apps/pull/723) Socretes kernels extended [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [720](https://github.com/MetOffice/lfric_apps/pull/720) #710: Add longwave radiation diagnostics [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
@@ -241,8 +241,9 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [146](https://github.com/MetOffice/um/pull/146) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165  [@nicgedney](https://github.com/nicgedney)
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
 | [137](https://github.com/MetOffice/um/pull/137) Update UKCA code revision in response to ukca:#49 [@mcdalvi](https://github.com/mcdalvi)
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
