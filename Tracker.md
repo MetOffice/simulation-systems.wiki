@@ -125,6 +125,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [813](https://github.com/MetOffice/lfric_apps/pull/813) CCRS Port - rose stem [@jerry-liu-jianyu](https://github.com/jerry-liu-jianyu)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [809](https://github.com/MetOffice/lfric_apps/pull/809) Clean-up of tests in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [806](https://github.com/MetOffice/lfric_apps/pull/806) Nearest neighbour regrid in lfric2um [@mo-lottieturner](https://github.com/mo-lottieturner)
@@ -154,7 +155,6 @@
 | [740](https://github.com/MetOffice/lfric_apps/pull/740) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
-| [729](https://github.com/MetOffice/lfric_apps/pull/729) Update LFRic2LFric to store unique names for it's source and destination meshes [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
