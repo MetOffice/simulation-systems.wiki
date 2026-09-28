@@ -28,9 +28,8 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [818](https://github.com/MetOffice/lfric_apps/pull/818) Match hashes in wind_transport to avoid Vernier error [@oakleybrunt](https://github.com/oakleybrunt)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
@@ -137,8 +136,8 @@
 |:---
 | [822](https://github.com/MetOffice/lfric_apps/pull/822) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [821](https://github.com/MetOffice/lfric_apps/pull/821) Remove `CXI_MATCH_hybrid` option [@oakleybrunt](https://github.com/oakleybrunt)
+| [820](https://github.com/MetOffice/lfric_apps/pull/820) Add vernier test to trunk until it is the default [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [819](https://github.com/MetOffice/lfric_apps/pull/819) Add new JULES module to extract related to JULES INFERNO changes [@maggiehendry](https://github.com/maggiehendry)
-| [818](https://github.com/MetOffice/lfric_apps/pull/818) Match hashes in wind_transport to avoid Vernier error [@oakleybrunt](https://github.com/oakleybrunt)
 | [814](https://github.com/MetOffice/lfric_apps/pull/814) More fixes to substepping of tracers [@tommbendall](https://github.com/tommbendall)
 | [813](https://github.com/MetOffice/lfric_apps/pull/813) CCRS Port - rose stem [@jerry-liu-jianyu](https://github.com/jerry-liu-jianyu)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
