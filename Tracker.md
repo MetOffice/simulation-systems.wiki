@@ -124,6 +124,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [825](https://github.com/MetOffice/lfric_apps/pull/825) bug fixes [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [822](https://github.com/MetOffice/lfric_apps/pull/822) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [821](https://github.com/MetOffice/lfric_apps/pull/821) Remove `CXI_MATCH_hybrid` option [@oakleybrunt](https://github.com/oakleybrunt)
 | [819](https://github.com/MetOffice/lfric_apps/pull/819) Add new JULES module to extract related to JULES INFERNO changes [@maggiehendry](https://github.com/maggiehendry)
@@ -153,7 +154,6 @@
 | [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geology` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
 | [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [752](https://github.com/MetOffice/lfric_apps/pull/752) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
-| [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
