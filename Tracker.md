@@ -28,8 +28,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [818](https://github.com/MetOffice/lfric_apps/pull/818) Match hashes in wind_transport to avoid Vernier error [@oakleybrunt](https://github.com/oakleybrunt)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
