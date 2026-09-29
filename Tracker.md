@@ -22,8 +22,9 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [175](https://github.com/MetOffice/jules/pull/175) Fix JULES macro for Rivers-standalone compability [@maggiehendry](https://github.com/maggiehendry)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
