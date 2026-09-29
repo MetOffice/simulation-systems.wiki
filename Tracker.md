@@ -73,11 +73,6 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
-|Num PRs: 1
-|:---
-| [37](https://github.com/MetOffice/socrates/pull/37) Spherical ice-crystal and further cloud droplet optical properties added to ga9 and ga9_ref spectral files [@mo-jmanners](https://github.com/mo-jmanners)
-
 ### MetOffice/um_doc
 |Num PRs: 2
 |:---
