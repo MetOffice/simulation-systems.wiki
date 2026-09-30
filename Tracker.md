@@ -131,6 +131,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [828](https://github.com/MetOffice/lfric_apps/pull/828) Further PSyclone pass of BL scripts [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 | [822](https://github.com/MetOffice/lfric_apps/pull/822) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [820](https://github.com/MetOffice/lfric_apps/pull/820) Add vernier test to trunk until it is the default [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -160,13 +161,13 @@
 | [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [752](https://github.com/MetOffice/lfric_apps/pull/752) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
-| [749](https://github.com/MetOffice/lfric_apps/pull/749) Changes to Apps repository impacted by refactoring of `init_chi_transforms` [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
 | [474](https://github.com/MetOffice/lfric_core/pull/474) Porting integration test Tiny World from Apps to Core [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
+| [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
 | [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
@@ -230,11 +231,10 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
 | [40](https://github.com/MetOffice/socrates/pull/40) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 | [39](https://github.com/MetOffice/socrates/pull/39) Improve treatment of solar spectrum [@mo-jmanners](https://github.com/mo-jmanners)
-| [37](https://github.com/MetOffice/socrates/pull/37) Spherical ice-crystal and further cloud droplet optical properties added to ga9 and ga9_ref spectral files [@mo-jmanners](https://github.com/mo-jmanners)
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
