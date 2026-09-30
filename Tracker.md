@@ -28,12 +28,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
-| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -147,6 +146,7 @@
 | [791](https://github.com/MetOffice/lfric_apps/pull/791) Consistent wind metric [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
+| [782](https://github.com/MetOffice/lfric_apps/pull/782) Convert checkpoint files from legacy domains to layered CF [@EdHone](https://github.com/EdHone)
 | [778](https://github.com/MetOffice/lfric_apps/pull/778) Update LfricApps to allow for kernel API changes in Core Science components (Tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -161,7 +161,6 @@
 | [752](https://github.com/MetOffice/lfric_apps/pull/752) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 | [749](https://github.com/MetOffice/lfric_apps/pull/749) Changes to Apps repository impacted by refactoring of `init_chi_transforms` [@mo-rickywong](https://github.com/mo-rickywong)
-| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
