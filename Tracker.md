@@ -28,9 +28,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
+| [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [788](https://github.com/MetOffice/lfric_apps/pull/788) Fix IAU weight calculation [@SamanthaPullen](https://github.com/SamanthaPullen)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
@@ -162,9 +163,8 @@
 | [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
-| [474](https://github.com/MetOffice/lfric_core/pull/474) Porting integration test Tiny World from Apps to Core [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
 | [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
