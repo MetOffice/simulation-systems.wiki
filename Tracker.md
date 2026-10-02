@@ -82,9 +82,8 @@
 | [23](https://github.com/MetOffice/um_doc/pull/23) Documentation of improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/um
-|Num PRs: 6
+|Num PRs: 5
 |:---
-| [146](https://github.com/MetOffice/um/pull/146) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165  [@nicgedney](https://github.com/nicgedney)
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [118](https://github.com/MetOffice/um/pull/118) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
@@ -100,8 +99,9 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [606](https://github.com/MetOffice/fab/pull/606) Add transparent versioning of the fab API [@t00sa](https://github.com/t00sa)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -132,11 +132,14 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
+| [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
 | [828](https://github.com/MetOffice/lfric_apps/pull/828) Further PSyclone pass of BL scripts [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 | [822](https://github.com/MetOffice/lfric_apps/pull/822) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [820](https://github.com/MetOffice/lfric_apps/pull/820) Add vernier test to trunk until it is the default [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [819](https://github.com/MetOffice/lfric_apps/pull/819) Add new JULES module to extract related to JULES INFERNO changes [@maggiehendry](https://github.com/maggiehendry)
+| [816](https://github.com/MetOffice/lfric_apps/pull/816) 799 diagnostics icing pot [@zmaalick](https://github.com/zmaalick)
 | [813](https://github.com/MetOffice/lfric_apps/pull/813) CCRS Port - rose stem [@jerry-liu-jianyu](https://github.com/jerry-liu-jianyu)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
@@ -159,9 +162,6 @@
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geometry` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
-| [754](https://github.com/MetOffice/lfric_apps/pull/754) True gravity [@mo-cjsmith](https://github.com/mo-cjsmith)
-| [752](https://github.com/MetOffice/lfric_apps/pull/752) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
-| [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
