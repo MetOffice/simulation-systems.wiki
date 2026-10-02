@@ -99,9 +99,8 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [606](https://github.com/MetOffice/fab/pull/606) Add transparent versioning of the fab API [@t00sa](https://github.com/t00sa)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -144,6 +143,7 @@
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 | [806](https://github.com/MetOffice/lfric_apps/pull/806) Nearest neighbour regrid in lfric2um [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [802](https://github.com/MetOffice/lfric_apps/pull/802) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [800](https://github.com/MetOffice/lfric_apps/pull/800) Relaxation forcing of water vapour [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [796](https://github.com/MetOffice/lfric_apps/pull/796) Correct solver coriolis [@thomasmelvin](https://github.com/thomasmelvin)
@@ -155,7 +155,6 @@
 | [778](https://github.com/MetOffice/lfric_apps/pull/778) Update LfricApps to allow for kernel API changes in Core Science components (Tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [774](https://github.com/MetOffice/lfric_apps/pull/774) Coupled checkpoint restart [@iboutle](https://github.com/iboutle)
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -166,10 +165,10 @@
 ### MetOffice/lfric_core
 |Number of open PRs: 21
 |:---
+| [476](https://github.com/MetOffice/lfric_core/pull/476) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
 | [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
-| [464](https://github.com/MetOffice/lfric_core/pull/464) XIOS2 coupled model [@iboutle](https://github.com/iboutle)
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
 | [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
