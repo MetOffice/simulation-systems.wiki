@@ -36,9 +36,8 @@
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -99,8 +98,9 @@
 | [19](https://github.com/MetOffice/casim/pull/19) Activation fix [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/fab
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [607](https://github.com/MetOffice/fab/pull/607) Apply ruff format to fab [@t00sa](https://github.com/t00sa)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -131,6 +131,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [847](https://github.com/MetOffice/lfric_apps/pull/847) Update checksums for #774 [@t00sa](https://github.com/t00sa)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
 | [828](https://github.com/MetOffice/lfric_apps/pull/828) Further PSyclone pass of BL scripts [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -141,6 +142,7 @@
 | [816](https://github.com/MetOffice/lfric_apps/pull/816) 799 diagnostics icing pot [@zmaalick](https://github.com/zmaalick)
 | [813](https://github.com/MetOffice/lfric_apps/pull/813) CCRS Port - rose stem [@jerry-liu-jianyu](https://github.com/jerry-liu-jianyu)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
+| [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 | [806](https://github.com/MetOffice/lfric_apps/pull/806) Nearest neighbour regrid in lfric2um [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [802](https://github.com/MetOffice/lfric_apps/pull/802) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
@@ -159,8 +161,6 @@
 | [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
-| [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
-| [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geometry` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
