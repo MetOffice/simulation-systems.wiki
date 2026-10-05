@@ -35,9 +35,8 @@
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
@@ -160,7 +159,7 @@
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 20
 |:---
 | [476](https://github.com/MetOffice/lfric_core/pull/476) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
@@ -169,7 +168,6 @@
 | [463](https://github.com/MetOffice/lfric_core/pull/463) Decouple base mesh `geometry` / `topology` enumerations from low level lfric code [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
 | [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
-| [456](https://github.com/MetOffice/lfric_core/pull/456) Enable variable precision checkpoint-restart files [@iboutle](https://github.com/iboutle)
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
@@ -243,6 +241,7 @@
 ### MetOffice/um
 |Number of open PRs: 18
 |:---
+| [150](https://github.com/MetOffice/um/pull/150) Fix: Backport submission failure on MetO HPC [@yaswant](https://github.com/yaswant)
 | [147](https://github.com/MetOffice/um/pull/147) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [146](https://github.com/MetOffice/um/pull/146) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165  [@nicgedney](https://github.com/nicgedney)
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
@@ -253,7 +252,6 @@
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [118](https://github.com/MetOffice/um/pull/118) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
-| [117](https://github.com/MetOffice/um/pull/117) KGO change for Casim branch [@iboutle](https://github.com/iboutle)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
