@@ -28,8 +28,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
@@ -73,6 +74,11 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/ukca
+|Num PRs: 1
+|:---
+| [49](https://github.com/MetOffice/ukca/pull/49) Remove check for optional diagnostic data array [@mcdalvi](https://github.com/mcdalvi)
+
 ### MetOffice/um_doc
 |Num PRs: 2
 |:---
@@ -82,8 +88,8 @@
 ### MetOffice/um
 |Num PRs: 6
 |:---
-| [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
+| [137](https://github.com/MetOffice/um/pull/137) Update UKCA code revision in response to ukca:#49 [@mcdalvi](https://github.com/mcdalvi)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [118](https://github.com/MetOffice/um/pull/118) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
@@ -133,6 +139,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
 | [828](https://github.com/MetOffice/lfric_apps/pull/828) Further PSyclone pass of BL scripts [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -162,7 +169,6 @@
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
-| [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geometry` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 20
