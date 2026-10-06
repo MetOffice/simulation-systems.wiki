@@ -89,8 +89,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
 | [21](https://github.com/MetOffice/casim/pull/21) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
@@ -110,7 +111,7 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 12
+|Number of open PRs: 13
 |:---
 | [174](https://github.com/MetOffice/jules/pull/174) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
@@ -121,6 +122,7 @@
 | [146](https://github.com/MetOffice/jules/pull/146) Add science module leaders to code ownership [@maggiehendry](https://github.com/maggiehendry)
 | [145](https://github.com/MetOffice/jules/pull/145) 61 extracting inferno hardwired flammability params [@eleanorgb](https://github.com/eleanorgb)
 | [143](https://github.com/MetOffice/jules/pull/143) Add minor reservoirs to hydrology [@KatieBlackford](https://github.com/KatieBlackford)
+| [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 | [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
