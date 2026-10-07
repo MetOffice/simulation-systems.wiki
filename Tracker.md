@@ -36,9 +36,8 @@
 | [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
