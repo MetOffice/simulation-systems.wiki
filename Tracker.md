@@ -47,6 +47,11 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
+### MetOffice/mule
+|Num PRs: 1
+|:---
+| [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -196,6 +201,11 @@
 | [70](https://github.com/MetOffice/moci/pull/70) Update drivers main to be consistent with those run in OS47 global coupled system for GC5 [@jonahroberts-jones](https://github.com/jonahroberts-jones)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+
+### MetOffice/mule
+|Number of open PRs: 1
+|:---
+| [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
