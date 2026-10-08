@@ -1,14 +1,14 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [21](https://github.com/MetOffice/casim/pull/21) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -92,25 +92,24 @@
 | [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
 | [137](https://github.com/MetOffice/um/pull/137) Update UKCA code revision in response to ukca:#49 [@mcdalvi](https://github.com/mcdalvi)
-| [118](https://github.com/MetOffice/um/pull/118) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
-| [21](https://github.com/MetOffice/casim/pull/21) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 | [608](https://github.com/MetOffice/fab/pull/608) Reorganise repository for toy import [@MatthewHambley](https://github.com/MatthewHambley)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -261,7 +260,7 @@
 | [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
-|Number of open PRs: 16
+|Number of open PRs: 15
 |:---
 | [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [147](https://github.com/MetOffice/um/pull/147) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
@@ -271,7 +270,6 @@
 | [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
-| [118](https://github.com/MetOffice/um/pull/118) Hail diagnostic vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
