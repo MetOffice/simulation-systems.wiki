@@ -142,6 +142,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [854](https://github.com/MetOffice/lfric_apps/pull/854) fix casim [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [853](https://github.com/MetOffice/lfric_apps/pull/853) Fix of native wind transport scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -171,7 +172,6 @@
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
-| [757](https://github.com/MetOffice/lfric_apps/pull/757) Changes to apps as a result of decoupling `base_mesh_config` `geometry` / `topology` enumerations [@mo-rickywong](https://github.com/mo-rickywong)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
