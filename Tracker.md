@@ -142,7 +142,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [854](https://github.com/MetOffice/lfric_apps/pull/854) fix casim [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [854](https://github.com/MetOffice/lfric_apps/pull/854) Fixes for generate weights [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [853](https://github.com/MetOffice/lfric_apps/pull/853) Fix of native wind transport scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -174,9 +174,10 @@
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
+| [478](https://github.com/MetOffice/lfric_core/pull/478) Implement Field caching [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [476](https://github.com/MetOffice/lfric_core/pull/476) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
