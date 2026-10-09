@@ -38,8 +38,9 @@
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -101,8 +102,10 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 2
+|Number of open PRs: 4
 |:---
+| [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
+| [24](https://github.com/MetOffice/casim/pull/24) Fix hm snow positivity [@maul1609](https://github.com/maul1609)
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
@@ -189,7 +192,7 @@
 | [447](https://github.com/MetOffice/lfric_core/pull/447) Manage iodef core no_del tweak_iodef [@mo-marqh](https://github.com/mo-marqh)
 | [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
-| [442](https://github.com/MetOffice/lfric_core/pull/442) 371 fab transmute support [@hiker](https://github.com/hiker)
+| [442](https://github.com/MetOffice/lfric_core/pull/442) Fab transmute support [@hiker](https://github.com/hiker)
 | [440](https://github.com/MetOffice/lfric_core/pull/440) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 1) [@mo-rickywong](https://github.com/mo-rickywong)
 | [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
 | [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
