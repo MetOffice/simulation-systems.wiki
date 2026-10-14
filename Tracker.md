@@ -145,6 +145,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [860](https://github.com/MetOffice/lfric_apps/pull/860) Pawsey rose-stem config [@ddeeptimahanti](https://github.com/ddeeptimahanti)
 | [857](https://github.com/MetOffice/lfric_apps/pull/857) Preprocess source on import [@MatthewHambley](https://github.com/MatthewHambley)
 | [854](https://github.com/MetOffice/lfric_apps/pull/854) Fixes for generate weights [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [853](https://github.com/MetOffice/lfric_apps/pull/853) Fix of native wind transport scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
@@ -174,7 +175,6 @@
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 23
