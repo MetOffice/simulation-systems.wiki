@@ -38,8 +38,9 @@
 | [769](https://github.com/MetOffice/lfric_apps/pull/769) Remove redundent switch, l_use_var_fixes, which is hardwired to true [@Adrian-Lock](https://github.com/Adrian-Lock)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [478](https://github.com/MetOffice/lfric_core/pull/478) Implement Field caching [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [460](https://github.com/MetOffice/lfric_core/pull/460) Refactor code implementing initial chi transform with respect to North Pole and Schmit stretching [@mo-rickywong](https://github.com/mo-rickywong)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
@@ -81,6 +82,11 @@
 |Num PRs: 1
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
+
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [39](https://github.com/MetOffice/socrates/pull/39) Improve treatment of solar spectrum [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
 |Num PRs: 1
