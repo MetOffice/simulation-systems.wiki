@@ -148,6 +148,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [860](https://github.com/MetOffice/lfric_apps/pull/860) Pawsey rose-stem config [@ddeeptimahanti](https://github.com/ddeeptimahanti)
 | [857](https://github.com/MetOffice/lfric_apps/pull/857) Preprocess source on import [@MatthewHambley](https://github.com/MatthewHambley)
@@ -163,7 +164,6 @@
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
-| [806](https://github.com/MetOffice/lfric_apps/pull/806) Nearest neighbour regrid in lfric2um [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [802](https://github.com/MetOffice/lfric_apps/pull/802) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [801](https://github.com/MetOffice/lfric_apps/pull/801) Speeding up semi implicit adjoint solver step [@DrTVockerodtMO](https://github.com/DrTVockerodtMO)
 | [800](https://github.com/MetOffice/lfric_apps/pull/800) Relaxation forcing of water vapour [@mo-cjsmith](https://github.com/mo-cjsmith)
