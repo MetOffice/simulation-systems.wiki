@@ -240,8 +240,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [260](https://github.com/MetOffice/SimSys_Scripts/pull/260) Additional unit tests to UMDP3 checker [@r-sharp](https://github.com/r-sharp)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
