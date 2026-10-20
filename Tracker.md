@@ -46,9 +46,8 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [74](https://github.com/MetOffice/moci/pull/74) Enable moclib for < python3.7 [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
@@ -202,9 +201,8 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [74](https://github.com/MetOffice/moci/pull/74) Enable moclib for < python3.7 [@ericaneininger](https://github.com/ericaneininger)
 | [73](https://github.com/MetOffice/moci/pull/73) Add additional si3 fields to PostProc app [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
