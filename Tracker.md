@@ -46,10 +46,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [74](https://github.com/MetOffice/moci/pull/74) Enable moclib for < python3.7 [@ericaneininger](https://github.com/ericaneininger)
-| [73](https://github.com/MetOffice/moci/pull/73) Add additional si3 fields to PostProc app [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
@@ -82,11 +81,6 @@
 |Num PRs: 1
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-
-### MetOffice/socrates
-|Num PRs: 1
-|:---
-| [39](https://github.com/MetOffice/socrates/pull/39) Improve treatment of solar spectrum [@mo-jmanners](https://github.com/mo-jmanners)
 
 ### MetOffice/ukca
 |Num PRs: 1
