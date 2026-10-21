@@ -30,11 +30,11 @@
 ### MetOffice/lfric_apps
 |Num PRs: 5
 |:---
+| [874](https://github.com/MetOffice/lfric_apps/pull/874) Update gosi9 pkg branch [@harry-shepherd](https://github.com/harry-shepherd)
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [853](https://github.com/MetOffice/lfric_apps/pull/853) Fix of native wind transport scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
-| [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 
 ### MetOffice/lfric_core
 |Num PRs: 5
@@ -129,24 +129,10 @@
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
-### MetOffice/jules
-|Number of open PRs: 11
-|:---
-| [174](https://github.com/MetOffice/jules/pull/174) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
-| [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
-| [165](https://github.com/MetOffice/jules/pull/165) Bare soil evaporation separated over irrigated and non-irrigated soil [@nicgedney](https://github.com/nicgedney)
-| [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
-| [161](https://github.com/MetOffice/jules/pull/161) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
-| [149](https://github.com/MetOffice/jules/pull/149) Add reservoirs to hydrology #148 [@HEBaron](https://github.com/HEBaron)
-| [143](https://github.com/MetOffice/jules/pull/143) Add minor reservoirs to hydrology [@KatieBlackford](https://github.com/KatieBlackford)
-| [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
-| [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
-| [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
-| [15](https://github.com/MetOffice/jules/pull/15) JASMIN site migration for JULES - git [@dcaseGH](https://github.com/dcaseGH)
-
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [874](https://github.com/MetOffice/lfric_apps/pull/874) Update gosi9 pkg branch [@harry-shepherd](https://github.com/harry-shepherd)
 | [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [860](https://github.com/MetOffice/lfric_apps/pull/860) Pawsey rose-stem config [@ddeeptimahanti](https://github.com/ddeeptimahanti)
@@ -170,7 +156,6 @@
 | [789](https://github.com/MetOffice/lfric_apps/pull/789) Diags: clear air turbulence [@bblay-mo](https://github.com/bblay-mo)
 | [782](https://github.com/MetOffice/lfric_apps/pull/782) Convert checkpoint files from legacy domains to layered CF [@EdHone](https://github.com/EdHone)
 | [778](https://github.com/MetOffice/lfric_apps/pull/778) Update LfricApps to allow for kernel API changes in Core Science components (Tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
-| [777](https://github.com/MetOffice/lfric_apps/pull/777) Linear Semi-Lagrangian Vertical Transport [@jameskent-metoffice](https://github.com/jameskent-metoffice)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
 | [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -234,28 +219,6 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 | [59](https://github.com/MetOffice/simit-spack/pull/59) add azure config files [@zmaalick](https://github.com/zmaalick)
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-
-### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
-|:---
-| [260](https://github.com/MetOffice/SimSys_Scripts/pull/260) Additional unit tests to UMDP3 checker [@r-sharp](https://github.com/r-sharp)
-| [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
-
-### MetOffice/simulation-systems
-|Number of open PRs: 3
-|:---
-| [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
-| [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-| [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
-
-### MetOffice/socrates
-|Number of open PRs: 5
-|:---
-| [45](https://github.com/MetOffice/socrates/pull/45) Implement a sub-band weighted UV-index diagnostic [@mo-jmanners](https://github.com/mo-jmanners)
-| [43](https://github.com/MetOffice/socrates/pull/43) Add scheme to set Rayleigh scattering coefficients per k-term [@mo-jmanners](https://github.com/mo-jmanners)
-| [40](https://github.com/MetOffice/socrates/pull/40) Cosp add diag [@Petzi1](https://github.com/Petzi1)
-| [39](https://github.com/MetOffice/socrates/pull/39) Improve treatment of solar spectrum [@mo-jmanners](https://github.com/mo-jmanners)
-| [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
 |Number of open PRs: 1
