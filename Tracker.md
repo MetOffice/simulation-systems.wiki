@@ -49,6 +49,16 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
+### MetOffice/mule
+|Num PRs: 1
+|:---
+| [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
+
+### MetOffice/ngmo-environments
+|Num PRs: 1
+|:---
+| [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
+
 ### MetOffice/shumlib
 |Num PRs: 1
 |:---
@@ -63,6 +73,11 @@
 |Num PRs: 1
 |:---
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
+
+### MetOffice/simulation-systems
+|Num PRs: 1
+|:---
+| [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
 |Num PRs: 1
@@ -190,6 +205,17 @@
 | [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
 | [23](https://github.com/MetOffice/mule/pull/23) Timeseries noprints [@r-sharp](https://github.com/r-sharp)
 
+### MetOffice/ngmo-environments
+|Number of open PRs: 1
+|:---
+| [44](https://github.com/MetOffice/ngmo-environments/pull/44) Added PSYCLONE_TRANSMUTE_EXTRAS for lfric_atm due to ifx 2025.1.1 compiler bug [@jasonjunweilyu](https://github.com/jasonjunweilyu)
+
+### MetOffice/shumlib
+|Number of open PRs: 2
+|:---
+| [39](https://github.com/MetOffice/shumlib/pull/39) Link the OpenMP targets when BUILD_OPENMP is enabled [@ickc](https://github.com/ickc)
+| [35](https://github.com/MetOffice/shumlib/pull/35) Update cmake configuration [@yaswant](https://github.com/yaswant)
+
 ### MetOffice/simit-spack
 |Number of open PRs: 3
 |:---
@@ -218,6 +244,11 @@
 | [40](https://github.com/MetOffice/socrates/pull/40) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 | [39](https://github.com/MetOffice/socrates/pull/39) Improve treatment of solar spectrum [@mo-jmanners](https://github.com/mo-jmanners)
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
+
+### MetOffice/um_doc
+|Number of open PRs: 1
+|:---
+| [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
 |Number of open PRs: 15
