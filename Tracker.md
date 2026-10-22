@@ -45,8 +45,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [73](https://github.com/MetOffice/moci/pull/73) Add additional si3 fields to PostProc app [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
@@ -129,13 +130,12 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 11
+|Number of open PRs: 10
 |:---
 | [174](https://github.com/MetOffice/jules/pull/174) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [165](https://github.com/MetOffice/jules/pull/165) Bare soil evaporation separated over irrigated and non-irrigated soil [@nicgedney](https://github.com/nicgedney)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
-| [161](https://github.com/MetOffice/jules/pull/161) Add zenith angle to sea ice albedo calculations [@DanCopsey](https://github.com/DanCopsey)
 | [149](https://github.com/MetOffice/jules/pull/149) Add reservoirs to hydrology #148 [@HEBaron](https://github.com/HEBaron)
 | [143](https://github.com/MetOffice/jules/pull/143) Add minor reservoirs to hydrology [@KatieBlackford](https://github.com/KatieBlackford)
 | [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
@@ -146,7 +146,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [876](https://github.com/MetOffice/lfric_apps/pull/876) Remove rose_ana from lfric apps [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [860](https://github.com/MetOffice/lfric_apps/pull/860) Pawsey rose-stem config [@ddeeptimahanti](https://github.com/ddeeptimahanti)
@@ -176,6 +175,7 @@
 | [764](https://github.com/MetOffice/lfric_apps/pull/764) Update regional rose-stem to RAL4.beta1 [@iboutle](https://github.com/iboutle)
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [752](https://github.com/MetOffice/lfric_apps/pull/752) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
+| [751](https://github.com/MetOffice/lfric_apps/pull/751) Add sample Chemistry diagnostics [@mcdalvi](https://github.com/mcdalvi)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
@@ -266,14 +266,13 @@
 | [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
-|Number of open PRs: 17
+|Number of open PRs: 16
 |:---
 | [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [147](https://github.com/MetOffice/um/pull/147) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [146](https://github.com/MetOffice/um/pull/146) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165  [@nicgedney](https://github.com/nicgedney)
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
 | [137](https://github.com/MetOffice/um/pull/137) Update UKCA code revision in response to ukca:#49 [@mcdalvi](https://github.com/mcdalvi)
-| [136](https://github.com/MetOffice/um/pull/136) Zenith angle seaice [@DanCopsey](https://github.com/DanCopsey)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [121](https://github.com/MetOffice/um/pull/121) Add new water resources metadata from JULES [@doucla](https://github.com/doucla)
 | [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
