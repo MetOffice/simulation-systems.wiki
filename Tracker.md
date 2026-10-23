@@ -35,8 +35,9 @@
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [478](https://github.com/MetOffice/lfric_core/pull/478) Implement Field caching [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
@@ -90,9 +91,10 @@
 | [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [143](https://github.com/MetOffice/um/pull/143) Changes for compatibility with Socrates spectral type updates [@mo-jmanners](https://github.com/mo-jmanners)
+| [121](https://github.com/MetOffice/um/pull/121) Add new water resources metadata from JULES [@doucla](https://github.com/doucla)
 | [96](https://github.com/MetOffice/um/pull/96) 3D chunking namelist variable for UKCA chemistry [@mn416](https://github.com/mn416)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
