@@ -35,10 +35,9 @@
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 
 ### MetOffice/lfric_core
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [478](https://github.com/MetOffice/lfric_core/pull/478) Implement Field caching [@andrewcoughtrie](https://github.com/andrewcoughtrie)
-| [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -102,8 +101,9 @@
 | [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [665](https://github.com/MetOffice/fab/pull/665) CI to track Python lifecycle [@MatthewHambley](https://github.com/MatthewHambley)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -118,9 +118,8 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 11
+|Number of open PRs: 10
 |:---
-| [184](https://github.com/MetOffice/jules/pull/184) switch imogen to noomp [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [174](https://github.com/MetOffice/jules/pull/174) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [165](https://github.com/MetOffice/jules/pull/165) Bare soil evaporation separated over irrigated and non-irrigated soil [@nicgedney](https://github.com/nicgedney)
@@ -157,7 +156,6 @@
 | [778](https://github.com/MetOffice/lfric_apps/pull/778) Update LfricApps to allow for kernel API changes in Core Science components (Tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
-| [767](https://github.com/MetOffice/lfric_apps/pull/767) Change subfolders for optimisations from site to architecture [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [752](https://github.com/MetOffice/lfric_apps/pull/752) Improved blending of 1D and 3D turbulence schemes [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [746](https://github.com/MetOffice/lfric_apps/pull/746) Adds gungho, lfricinputs Fab scripts [@hiker](https://github.com/hiker)
@@ -165,9 +163,10 @@
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [742](https://github.com/MetOffice/lfric_apps/pull/742) Refactor BL use GH Copliot to remove the j index [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
+| [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 19
+|Number of open PRs: 18
 |:---
 | [482](https://github.com/MetOffice/lfric_core/pull/482) Pre-process source on import [@MatthewHambley](https://github.com/MatthewHambley)
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
@@ -181,7 +180,6 @@
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [440](https://github.com/MetOffice/lfric_core/pull/440) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 1) [@mo-rickywong](https://github.com/mo-rickywong)
 | [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
-| [434](https://github.com/MetOffice/lfric_core/pull/434) Including the changes to use F10.6 precision for domain_centre [@mo-claudiosanchez](https://github.com/mo-claudiosanchez)
 | [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
 | [424](https://github.com/MetOffice/lfric_core/pull/424) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
