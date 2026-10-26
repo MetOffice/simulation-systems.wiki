@@ -28,12 +28,13 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
+| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
