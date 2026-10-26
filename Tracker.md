@@ -28,11 +28,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
+| [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Num PRs: 4
@@ -154,9 +155,7 @@
 | [789](https://github.com/MetOffice/lfric_apps/pull/789) Diags: clear air turbulence [@bblay-mo](https://github.com/bblay-mo)
 | [782](https://github.com/MetOffice/lfric_apps/pull/782) Convert checkpoint files from legacy domains to layered CF [@EdHone](https://github.com/EdHone)
 | [778](https://github.com/MetOffice/lfric_apps/pull/778) Update LfricApps to allow for kernel API changes in Core Science components (Tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
-| [776](https://github.com/MetOffice/lfric_apps/pull/776) CoMorph KGO-breaking refactoring [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
-| [763](https://github.com/MetOffice/lfric_apps/pull/763) Relaxation Forcing of Horizontal Wind Components [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [746](https://github.com/MetOffice/lfric_apps/pull/746) Adds gungho, lfricinputs Fab scripts [@hiker](https://github.com/hiker)
 | [745](https://github.com/MetOffice/lfric_apps/pull/745) 513 fab for lfric atm [@hiker](https://github.com/hiker)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
@@ -164,6 +163,8 @@
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 | [723](https://github.com/MetOffice/lfric_apps/pull/723) Socretes kernels extended [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
+| [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
