@@ -36,9 +36,8 @@
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [478](https://github.com/MetOffice/lfric_core/pull/478) Implement Field caching [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -110,6 +109,11 @@
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 
+### MetOffice/gcom
+|Number of open PRs: 1
+|:---
+| [30](https://github.com/MetOffice/gcom/pull/30) Rose stem for Cirrus HPC [@dcaseGH](https://github.com/dcaseGH)
+
 ### MetOffice/git_playground
 |Number of open PRs: 4
 |:---
@@ -167,11 +171,10 @@
 | [714](https://github.com/MetOffice/lfric_apps/pull/714) TR-BDF2 Timestepper [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 17
 |:---
 | [482](https://github.com/MetOffice/lfric_core/pull/482) Pre-process source on import [@MatthewHambley](https://github.com/MatthewHambley)
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
-| [478](https://github.com/MetOffice/lfric_core/pull/478) Implement Field caching [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [476](https://github.com/MetOffice/lfric_core/pull/476) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
