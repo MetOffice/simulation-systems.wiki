@@ -38,8 +38,9 @@
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 4
 |:---
+| [435](https://github.com/MetOffice/lfric_core/pull/435) Add Inventory by Integer and storage of 2D field arrays [@tommbendall](https://github.com/tommbendall)
 | [373](https://github.com/MetOffice/lfric_core/pull/373) Deprecating mixed precision inner product subroutines [@mattatmet](https://github.com/mattatmet)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
@@ -72,8 +73,9 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [260](https://github.com/MetOffice/SimSys_Scripts/pull/260) Additional unit tests to UMDP3 checker [@r-sharp](https://github.com/r-sharp)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
