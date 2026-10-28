@@ -1,10 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [27](https://github.com/MetOffice/casim/pull/27) Casim hail diagnostic [@paulfield2024](https://github.com/paulfield2024)
-| [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
 |Num PRs: 4
@@ -34,7 +33,7 @@
 | [859](https://github.com/MetOffice/lfric_apps/pull/859) Minor reservoirs - maintaining consistency with JULES. [@doucla](https://github.com/doucla)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
-| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
+| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -94,13 +93,12 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
 | [27](https://github.com/MetOffice/casim/pull/27) Casim hail diagnostic [@paulfield2024](https://github.com/paulfield2024)
 | [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
 | [24](https://github.com/MetOffice/casim/pull/24) Fix hm snow positivity [@maul1609](https://github.com/maul1609)
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
-| [20](https://github.com/MetOffice/casim/pull/20) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
 |Number of open PRs: 5
@@ -141,8 +139,10 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
+| [878](https://github.com/MetOffice/lfric_apps/pull/878) Fort v090 t1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [860](https://github.com/MetOffice/lfric_apps/pull/860) Pawsey rose-stem config [@ddeeptimahanti](https://github.com/ddeeptimahanti)
@@ -169,15 +169,14 @@
 | [742](https://github.com/MetOffice/lfric_apps/pull/742) Refactor BL use GH Copliot to remove the j index [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
-| [723](https://github.com/MetOffice/lfric_apps/pull/723) Socretes kernels extended [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 16
 |:---
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
 | [482](https://github.com/MetOffice/lfric_core/pull/482) Pre-process source on import [@MatthewHambley](https://github.com/MatthewHambley)
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
+| [477](https://github.com/MetOffice/lfric_core/pull/477) Fort v090 t1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
 | [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
@@ -249,14 +248,13 @@
 | [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
-|Number of open PRs: 14
+|Number of open PRs: 13
 |:---
 | [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [147](https://github.com/MetOffice/um/pull/147) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [146](https://github.com/MetOffice/um/pull/146) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165  [@nicgedney](https://github.com/nicgedney)
 | [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [121](https://github.com/MetOffice/um/pull/121) Add new water resources metadata from JULES [@doucla](https://github.com/doucla)
-| [119](https://github.com/MetOffice/um/pull/119) Aerosol interaction vn14.2 [@paulfield2024](https://github.com/paulfield2024)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
