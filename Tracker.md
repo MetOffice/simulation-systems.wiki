@@ -139,6 +139,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
@@ -168,7 +169,6 @@
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [742](https://github.com/MetOffice/lfric_apps/pull/742) Refactor BL use GH Copliot to remove the j index [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
-| [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
