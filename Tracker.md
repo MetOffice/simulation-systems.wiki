@@ -29,12 +29,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [859](https://github.com/MetOffice/lfric_apps/pull/859) Minor reservoirs - maintaining consistency with JULES. [@doucla](https://github.com/doucla)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
-| [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
@@ -72,9 +71,8 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [260](https://github.com/MetOffice/SimSys_Scripts/pull/260) Additional unit tests to UMDP3 checker [@r-sharp](https://github.com/r-sharp)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
@@ -144,6 +142,7 @@
 |Number of open PRs: 30
 |:---
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
+| [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
 | [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [864](https://github.com/MetOffice/lfric_apps/pull/864) Reservoirs - maintaining consistency with JULES [@HEBaron](https://github.com/HEBaron)
 | [860](https://github.com/MetOffice/lfric_apps/pull/860) Pawsey rose-stem config [@ddeeptimahanti](https://github.com/ddeeptimahanti)
@@ -159,7 +158,6 @@
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
-| [802](https://github.com/MetOffice/lfric_apps/pull/802) Mixed chebyshev [@thomasmelvin](https://github.com/thomasmelvin)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [789](https://github.com/MetOffice/lfric_apps/pull/789) Diags: clear air turbulence [@bblay-mo](https://github.com/bblay-mo)
 | [782](https://github.com/MetOffice/lfric_apps/pull/782) Convert checkpoint files from legacy domains to layered CF [@EdHone](https://github.com/EdHone)
@@ -175,7 +173,7 @@
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 15
 |:---
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
 | [482](https://github.com/MetOffice/lfric_core/pull/482) Pre-process source on import [@MatthewHambley](https://github.com/MatthewHambley)
@@ -184,7 +182,6 @@
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
 | [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
-| [446](https://github.com/MetOffice/lfric_core/pull/446) Load mesh limit open calls per rank [@mo-marqh](https://github.com/mo-marqh)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [440](https://github.com/MetOffice/lfric_core/pull/440) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 1) [@mo-rickywong](https://github.com/mo-rickywong)
 | [431](https://github.com/MetOffice/lfric_core/pull/431) Add GPU annotations to LFRic infrastructure [@sergisiso](https://github.com/sergisiso)
