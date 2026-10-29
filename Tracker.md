@@ -28,8 +28,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [888](https://github.com/MetOffice/lfric_apps/pull/888) Reducing requested resources for EX lfricinputs tasks to reasonable amounts [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [859](https://github.com/MetOffice/lfric_apps/pull/859) Minor reservoirs - maintaining consistency with JULES. [@doucla](https://github.com/doucla)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
@@ -138,6 +139,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [888](https://github.com/MetOffice/lfric_apps/pull/888) Reducing requested resources for EX lfricinputs tasks to reasonable amounts [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
@@ -167,7 +169,6 @@
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [742](https://github.com/MetOffice/lfric_apps/pull/742) Refactor BL use GH Copliot to remove the j index [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
-| [733](https://github.com/MetOffice/lfric_apps/pull/733) Allow substepping of just tracers [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 15
