@@ -1,10 +1,5 @@
 
 ## PRs need reviewer assignment
-### MetOffice/casim
-|Num PRs: 1
-|:---
-| [27](https://github.com/MetOffice/casim/pull/27) Casim hail diagnostic [@paulfield2024](https://github.com/paulfield2024)
-
 ### MetOffice/fab
 |Num PRs: 4
 |:---
@@ -171,12 +166,11 @@
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 15
+|Number of open PRs: 14
 |:---
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
 | [482](https://github.com/MetOffice/lfric_core/pull/482) Pre-process source on import [@MatthewHambley](https://github.com/MatthewHambley)
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
-| [477](https://github.com/MetOffice/lfric_core/pull/477) Fort v090 t1 [@mo-lucy-gordon](https://github.com/mo-lucy-gordon)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [468](https://github.com/MetOffice/lfric_core/pull/468) Enable the use of layered CF output for checkpoint-restart [@EdHone](https://github.com/EdHone)
 | [465](https://github.com/MetOffice/lfric_core/pull/465) Remove global scope access of namelist configurations from science component kernels with feigners (tranche 2) [@mo-rickywong](https://github.com/mo-rickywong)
