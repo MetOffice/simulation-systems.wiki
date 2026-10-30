@@ -25,8 +25,8 @@
 ### MetOffice/lfric_apps
 |Num PRs: 6
 |:---
-| [890](https://github.com/MetOffice/lfric_apps/pull/890) Add missing timer environment variable [@tinyendian](https://github.com/tinyendian)
 | [888](https://github.com/MetOffice/lfric_apps/pull/888) Reducing requested resources for EX lfricinputs tasks to reasonable amounts [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [859](https://github.com/MetOffice/lfric_apps/pull/859) Minor reservoirs - maintaining consistency with JULES. [@doucla](https://github.com/doucla)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
@@ -89,9 +89,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [27](https://github.com/MetOffice/casim/pull/27) Casim hail diagnostic [@paulfield2024](https://github.com/paulfield2024)
 | [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
 | [24](https://github.com/MetOffice/casim/pull/24) Fix hm snow positivity [@maul1609](https://github.com/maul1609)
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
@@ -135,8 +134,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [890](https://github.com/MetOffice/lfric_apps/pull/890) Add missing timer environment variable [@tinyendian](https://github.com/tinyendian)
 | [888](https://github.com/MetOffice/lfric_apps/pull/888) Reducing requested resources for EX lfricinputs tasks to reasonable amounts [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
