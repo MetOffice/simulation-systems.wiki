@@ -134,6 +134,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [893](https://github.com/MetOffice/lfric_apps/pull/893) add back deleted config [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 | [888](https://github.com/MetOffice/lfric_apps/pull/888) Reducing requested resources for EX lfricinputs tasks to reasonable amounts [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
@@ -163,7 +164,6 @@
 | [746](https://github.com/MetOffice/lfric_apps/pull/746) Adds gungho, lfricinputs Fab scripts [@hiker](https://github.com/hiker)
 | [745](https://github.com/MetOffice/lfric_apps/pull/745) 513 fab for lfric atm [@hiker](https://github.com/hiker)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
-| [742](https://github.com/MetOffice/lfric_apps/pull/742) Refactor BL use GH Copliot to remove the j index [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
