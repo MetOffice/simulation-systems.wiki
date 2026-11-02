@@ -75,11 +75,6 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
-
 ### MetOffice/um
 |Num PRs: 3
 |:---
@@ -96,9 +91,8 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [665](https://github.com/MetOffice/fab/pull/665) CI to track Python lifecycle [@MatthewHambley](https://github.com/MatthewHambley)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
@@ -134,7 +128,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [893](https://github.com/MetOffice/lfric_apps/pull/893) add back deleted config [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 | [888](https://github.com/MetOffice/lfric_apps/pull/888) Reducing requested resources for EX lfricinputs tasks to reasonable amounts [@mo-lottieturner](https://github.com/mo-lottieturner)
 | [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
@@ -164,6 +157,7 @@
 | [746](https://github.com/MetOffice/lfric_apps/pull/746) Adds gungho, lfricinputs Fab scripts [@hiker](https://github.com/hiker)
 | [745](https://github.com/MetOffice/lfric_apps/pull/745) 513 fab for lfric atm [@hiker](https://github.com/hiker)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
+| [742](https://github.com/MetOffice/lfric_apps/pull/742) Refactor BL use GH Copliot to remove the j index [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
