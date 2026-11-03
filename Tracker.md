@@ -230,14 +230,20 @@
 | [40](https://github.com/MetOffice/socrates/pull/40) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
+### MetOffice/ukca
+|Number of open PRs: 1
+|:---
+| [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
+
 ### MetOffice/um_doc
 |Number of open PRs: 1
 |:---
 | [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
-|Number of open PRs: 7
+|Number of open PRs: 8
 |:---
+| [158](https://github.com/MetOffice/um/pull/158) remove exz umdir override [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [147](https://github.com/MetOffice/um/pull/147) Additional modifications to deal with negative amounts of snow [@JMEdwardsXtr](https://github.com/JMEdwardsXtr)
 | [146](https://github.com/MetOffice/um/pull/146) Check impact of new rose-meta from bare soil evaporation separated over irrigated and non-irrigated soil- jules #165  [@nicgedney](https://github.com/nicgedney)
