@@ -44,9 +44,10 @@
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/mule
-|Num PRs: 1
+|Num PRs: 2
 |:---
 | [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
+| [23](https://github.com/MetOffice/mule/pull/23) Timeseries noprints [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
