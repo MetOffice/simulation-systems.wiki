@@ -74,11 +74,6 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
-
 ### MetOffice/um
 |Num PRs: 2
 |:---
@@ -233,11 +228,6 @@
 |Number of open PRs: 1
 |:---
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
-
-### MetOffice/um_doc
-|Number of open PRs: 1
-|:---
-| [24](https://github.com/MetOffice/um_doc/pull/24) Update chemistry solver docs for 3D chunking [@mn416](https://github.com/mn416)
 
 ### MetOffice/um
 |Number of open PRs: 7
