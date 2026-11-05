@@ -23,12 +23,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
-| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
 |Num PRs: 3
@@ -64,9 +63,8 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [261](https://github.com/MetOffice/SimSys_Scripts/pull/261) fix: allow single file specification [@r-sharp](https://github.com/r-sharp)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
@@ -204,9 +202,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [261](https://github.com/MetOffice/SimSys_Scripts/pull/261) fix: allow single file specification [@r-sharp](https://github.com/r-sharp)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
