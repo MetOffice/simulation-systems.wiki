@@ -210,9 +210,8 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [664](https://github.com/MetOffice/simulation-systems/pull/664) Update AI Policy [@yaswant](https://github.com/yaswant)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
