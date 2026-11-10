@@ -74,9 +74,8 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -228,11 +227,10 @@
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
-|Number of open PRs: 10
+|Number of open PRs: 9
 |:---
 | [158](https://github.com/MetOffice/um/pull/158) remove exz umdir override [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
-| [123](https://github.com/MetOffice/um/pull/123) 122 update fab script [@hiker](https://github.com/hiker)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
