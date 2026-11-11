@@ -125,7 +125,6 @@
 | [909](https://github.com/MetOffice/lfric_apps/pull/909) Makefile changes to do preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
-| [885](https://github.com/MetOffice/lfric_apps/pull/885) Add OpenMP pragmas in adjoint psy-lite code. [@mo-joshuacolclough](https://github.com/mo-joshuacolclough)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
@@ -151,10 +150,12 @@
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
+| [709](https://github.com/MetOffice/lfric_apps/pull/709) Casim ARG activation [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 13
+|Number of open PRs: 14
 |:---
+| [493](https://github.com/MetOffice/lfric_core/pull/493) Reusing linop when convergence check is on for chebyshev solve [@mattatmet](https://github.com/mattatmet)
 | [492](https://github.com/MetOffice/lfric_core/pull/492) Makefile changes to fix nvfortran with preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
 | [491](https://github.com/MetOffice/lfric_core/pull/491) Updates to reflect psyclone 3.4 kernel metadata [@sergisiso](https://github.com/sergisiso)
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
