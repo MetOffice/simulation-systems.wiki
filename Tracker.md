@@ -87,8 +87,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [666](https://github.com/MetOffice/fab/pull/666) Fix various post-version 3 merge issues [@t00sa](https://github.com/t00sa)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 | [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 | [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
