@@ -5,14 +5,6 @@
 |:---
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
-### MetOffice/fab
-|Num PRs: 4
-|:---
-| [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
-| [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-
 ### MetOffice/git_playground
 |Num PRs: 4
 |:---
@@ -28,11 +20,13 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 5
 |:---
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
+| [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
+| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -93,14 +87,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 1
 |:---
-| [668](https://github.com/MetOffice/fab/pull/668) Fix tree-sitter encoding problems [@t00sa](https://github.com/t00sa)
-| [666](https://github.com/MetOffice/fab/pull/666) Fix various post-version 3 merge issues [@t00sa](https://github.com/t00sa)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
-| [580](https://github.com/MetOffice/fab/pull/580) Fail analyse step when parser errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [579](https://github.com/MetOffice/fab/pull/579) Add mpifort compiler wrapper support [@jordansilly77-stack](https://github.com/jordansilly77-stack)
-| [578](https://github.com/MetOffice/fab/pull/578) Abort analyse step when parse errors occur [@jordansilly77-stack](https://github.com/jordansilly77-stack)
 
 ### MetOffice/gcom
 |Number of open PRs: 1
@@ -129,6 +118,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [912](https://github.com/MetOffice/lfric_apps/pull/912) Implementation of masked regridding, including weights generation [@mike-hobson](https://github.com/mike-hobson)
 | [909](https://github.com/MetOffice/lfric_apps/pull/909) Makefile changes to do preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
@@ -158,7 +148,6 @@
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
 | [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
-| [709](https://github.com/MetOffice/lfric_apps/pull/709) Casim ARG activation [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
