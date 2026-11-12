@@ -20,13 +20,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
-| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -84,7 +83,7 @@
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 | [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
 | [24](https://github.com/MetOffice/casim/pull/24) Fix hm snow positivity [@maul1609](https://github.com/maul1609)
-| [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script [@hiker](https://github.com/hiker)
+| [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
 |Number of open PRs: 1
@@ -135,7 +134,7 @@
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
 | [828](https://github.com/MetOffice/lfric_apps/pull/828) Further PSyclone pass of BL scripts [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [827](https://github.com/MetOffice/lfric_apps/pull/827) Upgrade coupled_rivers app using compatible JULES macro [@maggiehendry](https://github.com/maggiehendry)
-| [816](https://github.com/MetOffice/lfric_apps/pull/816) 799 diagnostics icing pot [@zmaalick](https://github.com/zmaalick)
+| [816](https://github.com/MetOffice/lfric_apps/pull/816) Diagnostics icing pot [@zmaalick](https://github.com/zmaalick)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
@@ -147,7 +146,7 @@
 | [745](https://github.com/MetOffice/lfric_apps/pull/745) 513 fab for lfric atm [@hiker](https://github.com/hiker)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [734](https://github.com/MetOffice/lfric_apps/pull/734) Import of high order turbulence closure scheme [@mo-snishimoto](https://github.com/mo-snishimoto)
-| [715](https://github.com/MetOffice/lfric_apps/pull/715) Diagnostics: tropo p, t, h, icao h [@bblay-mo](https://github.com/bblay-mo)
+| [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
