@@ -40,6 +40,11 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
+### MetOffice/monc
+|Num PRs: 1
+|:---
+| [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
+
 ### MetOffice/mule
 |Num PRs: 1
 |:---
@@ -173,6 +178,11 @@
 |:---
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+
+### MetOffice/monc
+|Number of open PRs: 1
+|:---
+| [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
 
 ### MetOffice/mule
 |Number of open PRs: 1
