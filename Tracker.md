@@ -123,7 +123,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [922](https://github.com/MetOffice/lfric_apps/pull/922) Remove lfric_xios inlining for coupled builds [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
 | [919](https://github.com/MetOffice/lfric_apps/pull/919) Reservoirs - maintaining consistency with JULES [@maggiehendry](https://github.com/maggiehendry)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
@@ -146,13 +146,13 @@
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 | [789](https://github.com/MetOffice/lfric_apps/pull/789) Diags: clear air turbulence [@bblay-mo](https://github.com/bblay-mo)
-| [768](https://github.com/MetOffice/lfric_apps/pull/768) Diagnostics: Zenith Total Delay [@bblay-mo](https://github.com/bblay-mo)
 | [746](https://github.com/MetOffice/lfric_apps/pull/746) Adds gungho, lfricinputs Fab scripts [@hiker](https://github.com/hiker)
 | [745](https://github.com/MetOffice/lfric_apps/pull/745) 513 fab for lfric atm [@hiker](https://github.com/hiker)
 | [743](https://github.com/MetOffice/lfric_apps/pull/743) Add UKCA GLOMAP dust mass and CN/CCN number concentration diags [@zmaalick](https://github.com/zmaalick)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [676](https://github.com/MetOffice/lfric_apps/pull/676) Convection diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
+| [673](https://github.com/MetOffice/lfric_apps/pull/673) Processed diagnostics needed for PS49 [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 14
