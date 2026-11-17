@@ -155,8 +155,9 @@
 | [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [501](https://github.com/MetOffice/lfric_core/pull/501) Manage log units [@stevemullerworth](https://github.com/stevemullerworth)
 | [500](https://github.com/MetOffice/lfric_core/pull/500) Added compiler macros to preprocessor [@MatthewHambley](https://github.com/MatthewHambley)
 | [499](https://github.com/MetOffice/lfric_core/pull/499) Fix to cubed-sphere vector routine [@tommbendall](https://github.com/tommbendall)
 | [495](https://github.com/MetOffice/lfric_core/pull/495) Change subfolders for optimisations from site to architecture like Apps [@MetBenjaminWent](https://github.com/MetBenjaminWent)
