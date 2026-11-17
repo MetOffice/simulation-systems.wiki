@@ -20,17 +20,17 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
-| [919](https://github.com/MetOffice/lfric_apps/pull/919) Reservoirs - maintaining consistency with JULES [@maggiehendry](https://github.com/maggiehendry)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [500](https://github.com/MetOffice/lfric_core/pull/500) Added compiler macros to preprocessor [@MatthewHambley](https://github.com/MatthewHambley)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
@@ -78,9 +78,8 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -93,8 +92,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [672](https://github.com/MetOffice/fab/pull/672) Multi-compiler support [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 
 ### MetOffice/gcom
@@ -111,11 +111,10 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
-| [149](https://github.com/MetOffice/jules/pull/149) Add reservoirs to hydrology #148 [@HEBaron](https://github.com/HEBaron)
 | [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
@@ -126,7 +125,6 @@
 |:---
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
-| [919](https://github.com/MetOffice/lfric_apps/pull/919) Reservoirs - maintaining consistency with JULES [@maggiehendry](https://github.com/maggiehendry)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [909](https://github.com/MetOffice/lfric_apps/pull/909) Makefile changes to do preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
@@ -154,10 +152,13 @@
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
+| [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 14
+|Number of open PRs: 16
 |:---
+| [500](https://github.com/MetOffice/lfric_core/pull/500) Added compiler macros to preprocessor [@MatthewHambley](https://github.com/MatthewHambley)
+| [499](https://github.com/MetOffice/lfric_core/pull/499) Fix to cubed-sphere vector routine [@tommbendall](https://github.com/tommbendall)
 | [495](https://github.com/MetOffice/lfric_core/pull/495) Change subfolders for optimisations from site to architecture like Apps [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [493](https://github.com/MetOffice/lfric_core/pull/493) Reusing linop when convergence check is on for chebyshev solve [@mattatmet](https://github.com/mattatmet)
 | [492](https://github.com/MetOffice/lfric_core/pull/492) Makefile changes to fix nvfortran with preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
@@ -236,10 +237,9 @@
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
-|Number of open PRs: 9
+|Number of open PRs: 8
 |:---
 | [158](https://github.com/MetOffice/um/pull/158) remove exz umdir override [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [148](https://github.com/MetOffice/um/pull/148) Added new water resources (reservoirs) metadata from JULES [@HEBaron](https://github.com/HEBaron)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
