@@ -20,17 +20,15 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
-| [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [500](https://github.com/MetOffice/lfric_core/pull/500) Added compiler macros to preprocessor [@MatthewHambley](https://github.com/MatthewHambley)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
@@ -39,16 +37,6 @@
 |:---
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
-
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
-
-### MetOffice/mule
-|Num PRs: 1
-|:---
-| [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -123,6 +111,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [930](https://github.com/MetOffice/lfric_apps/pull/930) Gungho write initial condition implementation [@NMannall](https://github.com/NMannall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
@@ -152,12 +141,10 @@
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
-| [564](https://github.com/MetOffice/lfric_apps/pull/564) R2O testing in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 16
 |:---
-| [502](https://github.com/MetOffice/lfric_core/pull/502) Fix a gfortran OpenMP problem seen when returning deferred length strings [@mike-hobson](https://github.com/mike-hobson)
 | [501](https://github.com/MetOffice/lfric_core/pull/501) Manage log units [@stevemullerworth](https://github.com/stevemullerworth)
 | [500](https://github.com/MetOffice/lfric_core/pull/500) Added compiler macros to preprocessor [@MatthewHambley](https://github.com/MatthewHambley)
 | [499](https://github.com/MetOffice/lfric_core/pull/499) Fix to cubed-sphere vector routine [@tommbendall](https://github.com/tommbendall)
@@ -166,7 +153,6 @@
 | [492](https://github.com/MetOffice/lfric_core/pull/492) Makefile changes to fix nvfortran with preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
 | [491](https://github.com/MetOffice/lfric_core/pull/491) Updates to reflect psyclone 3.4 kernel metadata [@sergisiso](https://github.com/sergisiso)
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
-| [482](https://github.com/MetOffice/lfric_core/pull/482) Pre-process source on import [@MatthewHambley](https://github.com/MatthewHambley)
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
