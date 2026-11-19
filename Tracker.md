@@ -20,11 +20,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
+| [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -37,6 +38,11 @@
 |:---
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
+
+### MetOffice/mule
+|Num PRs: 1
+|:---
+| [41](https://github.com/MetOffice/mule/pull/41) Move buffer to the start of the component header before reading it [@atteggiani](https://github.com/atteggiani)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -80,8 +86,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
 | [673](https://github.com/MetOffice/fab/pull/673) fix work queue race condition [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [672](https://github.com/MetOffice/fab/pull/672) Multi-compiler support [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
@@ -112,7 +119,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [932](https://github.com/MetOffice/lfric_apps/pull/932) Update SOCRATES unit test building to match recent changes [@MatthewHambley](https://github.com/MatthewHambley)
 | [930](https://github.com/MetOffice/lfric_apps/pull/930) Gungho write initial condition implementation [@NMannall](https://github.com/NMannall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
@@ -142,6 +148,7 @@
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
 | [564](https://github.com/MetOffice/lfric_apps/pull/564) R2O testing in LFRic2UM [@mo-lottieturner](https://github.com/mo-lottieturner)
+| [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
