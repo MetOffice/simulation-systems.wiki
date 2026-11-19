@@ -28,9 +28,8 @@
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/lfric_core
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [500](https://github.com/MetOffice/lfric_core/pull/500) Added compiler macros to preprocessor [@MatthewHambley](https://github.com/MatthewHambley)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
