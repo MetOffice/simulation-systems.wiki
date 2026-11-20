@@ -67,8 +67,9 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
@@ -107,8 +108,9 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [191](https://github.com/MetOffice/jules/pull/191) Added release notes for vn8.3. [@doucla](https://github.com/doucla)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
 | [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
@@ -212,8 +214,9 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
