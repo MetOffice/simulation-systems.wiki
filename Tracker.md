@@ -195,16 +195,18 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
 | [267](https://github.com/MetOffice/SimSys_Scripts/pull/267) Align copyright statement across all relevant files [@yaswant](https://github.com/yaswant)
 | [266](https://github.com/MetOffice/SimSys_Scripts/pull/266) Apply ruff format across all python files [@yaswant](https://github.com/yaswant)
 | [263](https://github.com/MetOffice/SimSys_Scripts/pull/263) Remove superlinter dependency and refactor/format the entire codebase [@yaswant](https://github.com/yaswant)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
+| [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [699](https://github.com/MetOffice/simulation-systems/pull/699) release branch optional process [@mo-marqh](https://github.com/mo-marqh)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
