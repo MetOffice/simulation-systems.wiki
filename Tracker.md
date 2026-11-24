@@ -227,9 +227,8 @@
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
-| [158](https://github.com/MetOffice/um/pull/158) remove exz umdir override [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
