@@ -39,6 +39,11 @@
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
+### MetOffice/monc
+|Num PRs: 1
+|:---
+| [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
+
 ### MetOffice/ngmo-environments
 |Num PRs: 1
 |:---
@@ -117,7 +122,6 @@
 |:---
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [930](https://github.com/MetOffice/lfric_apps/pull/930) Gungho write initial condition implementation [@NMannall](https://github.com/NMannall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
@@ -145,6 +149,7 @@
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 | [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
 | [542](https://github.com/MetOffice/lfric_apps/pull/542) Add NetCDF packing example to rose-stem [@harry-shepherd](https://github.com/harry-shepherd)
+| [318](https://github.com/MetOffice/lfric_apps/pull/318) Modernise repository [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
