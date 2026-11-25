@@ -25,10 +25,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
@@ -45,8 +44,9 @@
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [12](https://github.com/MetOffice/monc/pull/12) Build MONC with CASIM and SOCRATES from git sources [@d-shipley](https://github.com/d-shipley)
 | [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
 
 ### MetOffice/ngmo-environments
@@ -185,8 +185,9 @@
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [12](https://github.com/MetOffice/monc/pull/12) Build MONC with CASIM and SOCRATES from git sources [@d-shipley](https://github.com/d-shipley)
 | [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
 
 ### MetOffice/ngmo-environments
