@@ -67,9 +67,8 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [700](https://github.com/MetOffice/simulation-systems/pull/700) rose-stem: document site codes [@oliver-sanders](https://github.com/oliver-sanders)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
@@ -87,9 +86,10 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
 | [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
+| [674](https://github.com/MetOffice/fab/pull/674) Create intial requirements doc for PR [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [673](https://github.com/MetOffice/fab/pull/673) fix work queue race condition [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [672](https://github.com/MetOffice/fab/pull/672) Multi-compiler support [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
@@ -211,9 +211,8 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [700](https://github.com/MetOffice/simulation-systems/pull/700) rose-stem: document site codes [@oliver-sanders](https://github.com/oliver-sanders)
 | [699](https://github.com/MetOffice/simulation-systems/pull/699) release branch optional process [@mo-marqh](https://github.com/mo-marqh)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
