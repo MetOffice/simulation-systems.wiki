@@ -5,6 +5,11 @@
 |:---
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
+### MetOffice/fab
+|Num PRs: 1
+|:---
+| [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
+
 ### MetOffice/git_playground
 |Num PRs: 4
 |:---
@@ -86,8 +91,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
 | [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
 | [674](https://github.com/MetOffice/fab/pull/674) Create intial requirements doc for PR [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [673](https://github.com/MetOffice/fab/pull/673) fix work queue race condition [@james-bruten-mo](https://github.com/james-bruten-mo)
