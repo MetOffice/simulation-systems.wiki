@@ -157,8 +157,9 @@
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 19
+|Number of open PRs: 20
 |:---
+| [511](https://github.com/MetOffice/lfric_core/pull/511) Fix nvfortran preprocessor and add debug math_uniform flags [@sergisiso](https://github.com/sergisiso)
 | [510](https://github.com/MetOffice/lfric_core/pull/510) WIP Core main xios3adopt rebase multi [@mo-marqh](https://github.com/mo-marqh)
 | [509](https://github.com/MetOffice/lfric_core/pull/509) WIP Core main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
