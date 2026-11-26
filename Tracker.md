@@ -25,11 +25,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 2
 |:---
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
-| [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -91,12 +90,11 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
 | [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
 | [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
 | [674](https://github.com/MetOffice/fab/pull/674) Create intial requirements doc for PR [@MetBenjaminWent](https://github.com/MetBenjaminWent)
-| [673](https://github.com/MetOffice/fab/pull/673) fix work queue race condition [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [672](https://github.com/MetOffice/fab/pull/672) Multi-compiler support [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 
@@ -127,6 +125,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
+| [947](https://github.com/MetOffice/lfric_apps/pull/947) Stack upgrade [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -155,12 +155,11 @@
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
-| [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
-| [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 16
+|Number of open PRs: 17
 |:---
+| [507](https://github.com/MetOffice/lfric_core/pull/507) Stack upgrade vn3.3 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [506](https://github.com/MetOffice/lfric_core/pull/506) El-FRic agent "Fry"  [@mo-rickywong](https://github.com/mo-rickywong)
 | [505](https://github.com/MetOffice/lfric_core/pull/505) Fix to coordinates near dateline [@tommbendall](https://github.com/tommbendall)
 | [501](https://github.com/MetOffice/lfric_core/pull/501) Manage log units [@stevemullerworth](https://github.com/stevemullerworth)
