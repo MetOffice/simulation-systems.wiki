@@ -127,6 +127,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [949](https://github.com/MetOffice/lfric_apps/pull/949) Fix ESNZ Rose Stem configuration [@tinyendian](https://github.com/tinyendian)
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -156,7 +157,6 @@
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 | [610](https://github.com/MetOffice/lfric_apps/pull/610) Add checkbox to PR template about changing build/run environment [@tommbendall](https://github.com/tommbendall)
-| [603](https://github.com/MetOffice/lfric_apps/pull/603) Vertical loop blocking [@sebvdb](https://github.com/sebvdb)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 16
