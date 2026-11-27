@@ -124,6 +124,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [951](https://github.com/MetOffice/lfric_apps/pull/951) WIP Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -153,7 +154,6 @@
 | [789](https://github.com/MetOffice/lfric_apps/pull/789) Diags: clear air turbulence [@bblay-mo](https://github.com/bblay-mo)
 | [690](https://github.com/MetOffice/lfric_apps/pull/690) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [679](https://github.com/MetOffice/lfric_apps/pull/679) Update PR template with AI attribution checks [@yaswant](https://github.com/yaswant)
-| [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
