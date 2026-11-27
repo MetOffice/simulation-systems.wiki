@@ -43,10 +43,9 @@
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [12](https://github.com/MetOffice/monc/pull/12) Build MONC with CASIM and SOCRATES from git sources [@d-shipley](https://github.com/d-shipley)
-| [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -186,10 +185,9 @@
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
 ### MetOffice/monc
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
 | [12](https://github.com/MetOffice/monc/pull/12) Build MONC with CASIM and SOCRATES from git sources [@d-shipley](https://github.com/d-shipley)
-| [9](https://github.com/MetOffice/monc/pull/9) Cylc workflow for continuation runs (see Issue#8) [@d-shipley](https://github.com/d-shipley)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
