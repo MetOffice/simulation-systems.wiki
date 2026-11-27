@@ -76,9 +76,8 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [168](https://github.com/MetOffice/um/pull/168) ESNZ Rose Stem config updates [@tinyendian](https://github.com/tinyendian)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
