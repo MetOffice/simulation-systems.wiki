@@ -157,7 +157,7 @@
 | [652](https://github.com/MetOffice/lfric_apps/pull/652) Add time taken per timestep logging [@oakleybrunt](https://github.com/oakleybrunt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 19
 |:---
 | [511](https://github.com/MetOffice/lfric_core/pull/511) Fix nvfortran preprocessor and add debug math_uniform flags [@sergisiso](https://github.com/sergisiso)
 | [510](https://github.com/MetOffice/lfric_core/pull/510) WIP Core main xios3adopt rebase multi [@mo-marqh](https://github.com/mo-marqh)
@@ -169,7 +169,6 @@
 | [499](https://github.com/MetOffice/lfric_core/pull/499) Fix to cubed-sphere vector routine [@tommbendall](https://github.com/tommbendall)
 | [495](https://github.com/MetOffice/lfric_core/pull/495) Change subfolders for optimisations from site to architecture like Apps [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [493](https://github.com/MetOffice/lfric_core/pull/493) Reusing linop when convergence check is on for chebyshev solve [@mattatmet](https://github.com/mattatmet)
-| [492](https://github.com/MetOffice/lfric_core/pull/492) Makefile changes to fix nvfortran with preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
 | [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
