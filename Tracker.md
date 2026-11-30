@@ -19,9 +19,8 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [191](https://github.com/MetOffice/jules/pull/191) Added release notes for vn8.3. [@doucla](https://github.com/doucla)
 | [105](https://github.com/MetOffice/jules/pull/105) Snow cover fraction for Advancing Arctic Capabilities Programme [@RichardEssery](https://github.com/RichardEssery)
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
@@ -32,8 +31,9 @@
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [512](https://github.com/MetOffice/lfric_core/pull/512) pre-xios3-adoption I/O code improvements [@mo-marqh](https://github.com/mo-marqh)
 | [344](https://github.com/MetOffice/lfric_core/pull/344) fix build job name inconsistence from nn-bit to nnbit [@joeHickson](https://github.com/joeHickson)
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
@@ -70,8 +70,9 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [707](https://github.com/MetOffice/simulation-systems/pull/707) Update paths in Jules release notes [@ericaneininger](https://github.com/ericaneininger)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
@@ -111,9 +112,8 @@
 | [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
-| [191](https://github.com/MetOffice/jules/pull/191) Added release notes for vn8.3. [@doucla](https://github.com/doucla)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
 | [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
@@ -218,8 +218,9 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [707](https://github.com/MetOffice/simulation-systems/pull/707) Update paths in Jules release notes [@ericaneininger](https://github.com/ericaneininger)
 | [704](https://github.com/MetOffice/simulation-systems/pull/704) Clarify UM Test Release wordings [@yaswant](https://github.com/yaswant)
 | [699](https://github.com/MetOffice/simulation-systems/pull/699) release branch optional process [@mo-marqh](https://github.com/mo-marqh)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
@@ -227,8 +228,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
 | [47](https://github.com/MetOffice/socrates/pull/47) Implement hybrid SW scattering allowing direct flux only calculations for specific k-terms [@mo-jmanners](https://github.com/mo-jmanners)
 | [45](https://github.com/MetOffice/socrates/pull/45) Implement a sub-band weighted UV-index diagnostic [@mo-jmanners](https://github.com/mo-jmanners)
 | [43](https://github.com/MetOffice/socrates/pull/43) Add scheme to set Rayleigh scattering coefficients per k-term [@mo-jmanners](https://github.com/mo-jmanners)
