@@ -25,8 +25,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
@@ -133,6 +134,7 @@
 | [952](https://github.com/MetOffice/lfric_apps/pull/952) Add executable interleaving support [@oakleybrunt](https://github.com/oakleybrunt)
 | [951](https://github.com/MetOffice/lfric_apps/pull/951) Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
+| [946](https://github.com/MetOffice/lfric_apps/pull/946) Diags: mountain wave turbulence predictor [@bblay-mo](https://github.com/bblay-mo)
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -142,13 +144,12 @@
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
-| [909](https://github.com/MetOffice/lfric_apps/pull/909) Makefile changes to do preprocessing before psyclone [@sergisiso](https://github.com/sergisiso)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 | [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
-| [870](https://github.com/MetOffice/lfric_apps/pull/870) isotherm diag (claude) [@bblay-mo](https://github.com/bblay-mo)
+| [870](https://github.com/MetOffice/lfric_apps/pull/870) Diags: isotherm [@bblay-mo](https://github.com/bblay-mo)
 | [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
@@ -164,12 +165,12 @@
 |:---
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [512](https://github.com/MetOffice/lfric_core/pull/512) pre-xios3-adoption I/O code improvements [@mo-marqh](https://github.com/mo-marqh)
-| [511](https://github.com/MetOffice/lfric_core/pull/511) Fix nvfortran preprocessor and add debug math_uniform flags [@sergisiso](https://github.com/sergisiso)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
 | [506](https://github.com/MetOffice/lfric_core/pull/506) El-FRic agent "Fry"  [@mo-rickywong](https://github.com/mo-rickywong)
 | [505](https://github.com/MetOffice/lfric_core/pull/505) Fix to coordinates near dateline [@tommbendall](https://github.com/tommbendall)
 | [501](https://github.com/MetOffice/lfric_core/pull/501) Manage log units [@stevemullerworth](https://github.com/stevemullerworth)
 | [499](https://github.com/MetOffice/lfric_core/pull/499) Fix to cubed-sphere vector routine [@tommbendall](https://github.com/tommbendall)
+| [498](https://github.com/MetOffice/lfric_core/pull/498) Add W1H and W1V spaces [@tommbendall](https://github.com/tommbendall)
 | [495](https://github.com/MetOffice/lfric_core/pull/495) Change subfolders for optimisations from site to architecture like Apps [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [493](https://github.com/MetOffice/lfric_core/pull/493) Reusing linop when convergence check is on for chebyshev solve [@mattatmet](https://github.com/mattatmet)
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
@@ -229,16 +230,6 @@
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
-
-### MetOffice/socrates
-|Number of open PRs: 6
-|:---
-| [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
-| [47](https://github.com/MetOffice/socrates/pull/47) Implement hybrid SW scattering allowing direct flux only calculations for specific k-terms [@mo-jmanners](https://github.com/mo-jmanners)
-| [45](https://github.com/MetOffice/socrates/pull/45) Implement a sub-band weighted UV-index diagnostic [@mo-jmanners](https://github.com/mo-jmanners)
-| [43](https://github.com/MetOffice/socrates/pull/43) Add scheme to set Rayleigh scattering coefficients per k-term [@mo-jmanners](https://github.com/mo-jmanners)
-| [40](https://github.com/MetOffice/socrates/pull/40) Cosp add diag [@Petzi1](https://github.com/Petzi1)
-| [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
 |Number of open PRs: 1
