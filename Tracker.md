@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [29](https://github.com/MetOffice/casim/pull/29) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
@@ -78,7 +77,7 @@
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
-| [62](https://github.com/MetOffice/ukca/pull/62) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -87,9 +86,8 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
-| [29](https://github.com/MetOffice/casim/pull/29) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 | [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
 | [24](https://github.com/MetOffice/casim/pull/24) Fix hm snow positivity [@maul1609](https://github.com/maul1609)
@@ -130,7 +128,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [958](https://github.com/MetOffice/lfric_apps/pull/958) Preprocess fixes [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [957](https://github.com/MetOffice/lfric_apps/pull/957) Apps pre xios3 adoption improvements [@mo-marqh](https://github.com/mo-marqh)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [952](https://github.com/MetOffice/lfric_apps/pull/952) Add executable interleaving support [@oakleybrunt](https://github.com/oakleybrunt)
@@ -139,6 +136,7 @@
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [935](https://github.com/MetOffice/lfric_apps/pull/935) Deep restart from shallow [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
@@ -162,9 +160,8 @@
 | [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 19
 |:---
-| [514](https://github.com/MetOffice/lfric_core/pull/514) Preprocessing on import generalisation [@andrewcoughtrie](https://github.com/andrewcoughtrie)
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [512](https://github.com/MetOffice/lfric_core/pull/512) pre-xios3-adoption I/O code improvements [@mo-marqh](https://github.com/mo-marqh)
 | [511](https://github.com/MetOffice/lfric_core/pull/511) Fix nvfortran preprocessor and add debug math_uniform flags [@sergisiso](https://github.com/sergisiso)
@@ -186,9 +183,8 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 3
+|Number of open PRs: 2
 |:---
-| [78](https://github.com/MetOffice/moci/pull/78) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [50](https://github.com/MetOffice/moci/pull/50) 2025.12.1 drivers x3 port [@harry-shepherd](https://github.com/harry-shepherd)
 
@@ -196,11 +192,6 @@
 |Number of open PRs: 1
 |:---
 | [12](https://github.com/MetOffice/monc/pull/12) Build MONC with CASIM and SOCRATES from git sources [@d-shipley](https://github.com/d-shipley)
-
-### MetOffice/mule
-|Number of open PRs: 1
-|:---
-| [43](https://github.com/MetOffice/mule/pull/43) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/ngmo-environments
 |Number of open PRs: 1
@@ -230,8 +221,9 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [708](https://github.com/MetOffice/simulation-systems/pull/708) modifications to release instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [704](https://github.com/MetOffice/simulation-systems/pull/704) Clarify UM Test Release wordings [@yaswant](https://github.com/yaswant)
 | [699](https://github.com/MetOffice/simulation-systems/pull/699) release branch optional process [@mo-marqh](https://github.com/mo-marqh)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
@@ -239,9 +231,8 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 7
+|Number of open PRs: 6
 |:---
-| [53](https://github.com/MetOffice/socrates/pull/53) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
 | [47](https://github.com/MetOffice/socrates/pull/47) Implement hybrid SW scattering allowing direct flux only calculations for specific k-terms [@mo-jmanners](https://github.com/mo-jmanners)
 | [45](https://github.com/MetOffice/socrates/pull/45) Implement a sub-band weighted UV-index diagnostic [@mo-jmanners](https://github.com/mo-jmanners)
@@ -250,9 +241,8 @@
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [62](https://github.com/MetOffice/ukca/pull/62) Main to Stable 2026.11.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
