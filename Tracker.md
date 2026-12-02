@@ -173,9 +173,8 @@
 | [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 19
+|Number of open PRs: 18
 |:---
-| [519](https://github.com/MetOffice/lfric_core/pull/519) Set crayhost for specific quadrant [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
 | [506](https://github.com/MetOffice/lfric_core/pull/506) El-FRic agent "Fry"  [@mo-rickywong](https://github.com/mo-rickywong)
