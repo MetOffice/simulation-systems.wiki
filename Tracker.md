@@ -75,14 +75,25 @@
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/socrates
+|Num PRs: 1
+|:---
+| [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
+
 ### MetOffice/ukca
 |Num PRs: 1
 |:---
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
-### MetOffice/um
+### MetOffice/um_meta
 |Num PRs: 1
 |:---
+| [12](https://github.com/MetOffice/um_meta/pull/12) UM Meta main release 14.3 [@cameronbateman-mo](https://github.com/cameronbateman-mo)
+
+### MetOffice/um
+|Num PRs: 2
+|:---
+| [169](https://github.com/MetOffice/um/pull/169) changed dependencies and ran rose config-dump [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -135,6 +146,7 @@
 | [951](https://github.com/MetOffice/lfric_apps/pull/951) Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
 | [946](https://github.com/MetOffice/lfric_apps/pull/946) Diags: mountain wave turbulence predictor [@bblay-mo](https://github.com/bblay-mo)
+| [944](https://github.com/MetOffice/lfric_apps/pull/944) Native shear in BL [@iboutle](https://github.com/iboutle)
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -142,6 +154,7 @@
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
+| [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
@@ -154,11 +167,9 @@
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
-| [828](https://github.com/MetOffice/lfric_apps/pull/828) Further PSyclone pass of BL scripts [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
 | [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
-| [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
@@ -231,24 +242,20 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
-### MetOffice/socrates
-|Number of open PRs: 6
-|:---
-| [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
-| [47](https://github.com/MetOffice/socrates/pull/47) Implement hybrid SW scattering allowing direct flux only calculations for specific k-terms [@mo-jmanners](https://github.com/mo-jmanners)
-| [45](https://github.com/MetOffice/socrates/pull/45) Implement a sub-band weighted UV-index diagnostic [@mo-jmanners](https://github.com/mo-jmanners)
-| [43](https://github.com/MetOffice/socrates/pull/43) Add scheme to set Rayleigh scattering coefficients per k-term [@mo-jmanners](https://github.com/mo-jmanners)
-| [40](https://github.com/MetOffice/socrates/pull/40) Cosp add diag [@Petzi1](https://github.com/Petzi1)
-| [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
-
 ### MetOffice/ukca
 |Number of open PRs: 1
 |:---
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
-### MetOffice/um
-|Number of open PRs: 7
+### MetOffice/um_meta
+|Number of open PRs: 1
 |:---
+| [12](https://github.com/MetOffice/um_meta/pull/12) UM Meta main release 14.3 [@cameronbateman-mo](https://github.com/cameronbateman-mo)
+
+### MetOffice/um
+|Number of open PRs: 8
+|:---
+| [169](https://github.com/MetOffice/um/pull/169) changed dependencies and ran rose config-dump [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
