@@ -25,9 +25,8 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
-| [968](https://github.com/MetOffice/lfric_apps/pull/968) Set crayhost for specific quadrant [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
@@ -86,15 +85,9 @@
 |:---
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
-### MetOffice/um_meta
+### MetOffice/um
 |Num PRs: 1
 |:---
-| [12](https://github.com/MetOffice/um_meta/pull/12) UM Meta main release 14.3 [@cameronbateman-mo](https://github.com/cameronbateman-mo)
-
-### MetOffice/um
-|Num PRs: 2
-|:---
-| [169](https://github.com/MetOffice/um/pull/169) UM 14.3 main release [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -141,7 +134,6 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [968](https://github.com/MetOffice/lfric_apps/pull/968) Set crayhost for specific quadrant [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [952](https://github.com/MetOffice/lfric_apps/pull/952) Add executable interleaving support [@oakleybrunt](https://github.com/oakleybrunt)
 | [951](https://github.com/MetOffice/lfric_apps/pull/951) Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
@@ -163,7 +155,6 @@
 | [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
-| [881](https://github.com/MetOffice/lfric_apps/pull/881) Iau metadata update and macros [@mo-rickywong](https://github.com/mo-rickywong)
 | [870](https://github.com/MetOffice/lfric_apps/pull/870) Diags: isotherm [@bblay-mo](https://github.com/bblay-mo)
 | [866](https://github.com/MetOffice/lfric_apps/pull/866) adopt vernier by default [@mo-marqh](https://github.com/mo-marqh)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
@@ -171,9 +162,11 @@
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
 | [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
+| [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
+| [790](https://github.com/MetOffice/lfric_apps/pull/790) Refactor io value type [@allynt](https://github.com/allynt)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 17
 |:---
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
@@ -185,7 +178,6 @@
 | [495](https://github.com/MetOffice/lfric_core/pull/495) Change subfolders for optimisations from site to architecture like Apps [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [493](https://github.com/MetOffice/lfric_core/pull/493) Reusing linop when convergence check is on for chebyshev solve [@mattatmet](https://github.com/mattatmet)
 | [486](https://github.com/MetOffice/lfric_core/pull/486) Move mesh tools to applications directory. [@MatthewHambley](https://github.com/MatthewHambley)
-| [479](https://github.com/MetOffice/lfric_core/pull/479) Relocate message spamming  during namelist loading [@mo-rickywong](https://github.com/mo-rickywong)
 | [469](https://github.com/MetOffice/lfric_core/pull/469) Refactor io value type [@allynt](https://github.com/allynt)
 | [462](https://github.com/MetOffice/lfric_core/pull/462) Create operational timer: stopwatch [@oakleybrunt](https://github.com/oakleybrunt)
 | [443](https://github.com/MetOffice/lfric_core/pull/443) Add Zenodo DOI badge [@andrewcoughtrie](https://github.com/andrewcoughtrie)
@@ -257,15 +249,9 @@
 |:---
 | [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
-### MetOffice/um_meta
-|Number of open PRs: 1
-|:---
-| [12](https://github.com/MetOffice/um_meta/pull/12) UM Meta main release 14.3 [@cameronbateman-mo](https://github.com/cameronbateman-mo)
-
 ### MetOffice/um
-|Number of open PRs: 8
+|Number of open PRs: 7
 |:---
-| [169](https://github.com/MetOffice/um/pull/169) UM 14.3 main release [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
