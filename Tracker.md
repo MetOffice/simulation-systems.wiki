@@ -25,9 +25,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
+| [954](https://github.com/MetOffice/lfric_apps/pull/954) Further Casim global updates [@iboutle](https://github.com/iboutle)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
@@ -135,7 +136,10 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [972](https://github.com/MetOffice/lfric_apps/pull/972) Implement prognostic entrainment in CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [969](https://github.com/MetOffice/lfric_apps/pull/969) Fix dateline with native wind transport [@tommbendall](https://github.com/tommbendall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
+| [954](https://github.com/MetOffice/lfric_apps/pull/954) Further Casim global updates [@iboutle](https://github.com/iboutle)
 | [952](https://github.com/MetOffice/lfric_apps/pull/952) Add executable interleaving support [@oakleybrunt](https://github.com/oakleybrunt)
 | [951](https://github.com/MetOffice/lfric_apps/pull/951) Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
@@ -162,9 +166,6 @@
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
-| [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
-| [808](https://github.com/MetOffice/lfric_apps/pull/808) 780: Diag: dust concentration (surface and 2000-5000ft) [@bblay-mo](https://github.com/bblay-mo)
-| [807](https://github.com/MetOffice/lfric_apps/pull/807) Cosp add diag [@Petzi1](https://github.com/Petzi1)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 17
