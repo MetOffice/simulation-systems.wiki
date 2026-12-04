@@ -225,10 +225,9 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 5
+|Number of open PRs: 4
 |:---
 | [708](https://github.com/MetOffice/simulation-systems/pull/708) modifications to release instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [704](https://github.com/MetOffice/simulation-systems/pull/704) Clarify UM Test Release wordings [@yaswant](https://github.com/yaswant)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
