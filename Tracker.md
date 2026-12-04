@@ -11,12 +11,11 @@
 | [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
 | [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
-| [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
 |Num PRs: 2
@@ -115,13 +114,11 @@
 | [30](https://github.com/MetOffice/gcom/pull/30) Rose stem for Cirrus HPC [@dcaseGH](https://github.com/dcaseGH)
 
 ### MetOffice/git_playground
-|Number of open PRs: 5
+|Number of open PRs: 3
 |:---
-| [151](https://github.com/MetOffice/git_playground/pull/151) Update release template [@jennyhickson](https://github.com/jennyhickson)
 | [147](https://github.com/MetOffice/git_playground/pull/147) Test demo action bug [@yaswant](https://github.com/yaswant)
 | [146](https://github.com/MetOffice/git_playground/pull/146) Update .yamllint rules for comments and indentation settings [@yaswant](https://github.com/yaswant)
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
-| [143](https://github.com/MetOffice/git_playground/pull/143) Update release issue template [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
 |Number of open PRs: 6
@@ -136,6 +133,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [973](https://github.com/MetOffice/lfric_apps/pull/973) Avoid calculations when not really checkpointing [@stevemullerworth](https://github.com/stevemullerworth)
 | [972](https://github.com/MetOffice/lfric_apps/pull/972) Implement prognostic entrainment in CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [969](https://github.com/MetOffice/lfric_apps/pull/969) Fix dateline with native wind transport [@tommbendall](https://github.com/tommbendall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
@@ -165,11 +163,11 @@
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 | [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
 | [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
-| [811](https://github.com/MetOffice/lfric_apps/pull/811) Adding new JULES soil carbon scheme files to the extract.yaml file [@mo-arthurargles](https://github.com/mo-arthurargles)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 17
+|Number of open PRs: 18
 |:---
+| [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
 | [506](https://github.com/MetOffice/lfric_core/pull/506) El-FRic agent "Fry"  [@mo-rickywong](https://github.com/mo-rickywong)
@@ -227,11 +225,10 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
 | [708](https://github.com/MetOffice/simulation-systems/pull/708) modifications to release instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [704](https://github.com/MetOffice/simulation-systems/pull/704) Clarify UM Test Release wordings [@yaswant](https://github.com/yaswant)
-| [699](https://github.com/MetOffice/simulation-systems/pull/699) release branch optional process [@mo-marqh](https://github.com/mo-marqh)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
