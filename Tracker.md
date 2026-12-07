@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [31](https://github.com/MetOffice/casim/pull/31) Enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
@@ -24,10 +25,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
-| [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
@@ -41,11 +41,6 @@
 |Num PRs: 1
 |:---
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
-
-### MetOffice/monc
-|Num PRs: 1
-|:---
-| [12](https://github.com/MetOffice/monc/pull/12) Build MONC with CASIM and SOCRATES from git sources [@d-shipley](https://github.com/d-shipley)
 
 ### MetOffice/ngmo-environments
 |Num PRs: 1
@@ -63,22 +58,16 @@
 | [132](https://github.com/MetOffice/simit-spack/pull/132) Cray EX changes for recent release [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/SimSys_Scripts
-|Num PRs: 4
+|Num PRs: 3
 |:---
 | [267](https://github.com/MetOffice/SimSys_Scripts/pull/267) Align copyright statement across all relevant files [@yaswant](https://github.com/yaswant)
 | [266](https://github.com/MetOffice/SimSys_Scripts/pull/266) Apply ruff format across all python files [@yaswant](https://github.com/yaswant)
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
-| [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
 |Num PRs: 1
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-
-### MetOffice/socrates
-|Num PRs: 1
-|:---
-| [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/ukca
 |Num PRs: 1
@@ -92,8 +81,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [31](https://github.com/MetOffice/casim/pull/31) Enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 | [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
 | [24](https://github.com/MetOffice/casim/pull/24) Fix hm snow positivity [@maul1609](https://github.com/maul1609)
@@ -133,6 +123,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [979](https://github.com/MetOffice/lfric_apps/pull/979) CASIM enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [973](https://github.com/MetOffice/lfric_apps/pull/973) Avoid calculations when not really checkpointing [@stevemullerworth](https://github.com/stevemullerworth)
 | [972](https://github.com/MetOffice/lfric_apps/pull/972) Implement prognostic entrainment in CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [969](https://github.com/MetOffice/lfric_apps/pull/969) Fix dateline with native wind transport [@tommbendall](https://github.com/tommbendall)
@@ -146,6 +137,7 @@
 | [942](https://github.com/MetOffice/lfric_apps/pull/942) CASIM coupling to prognostic precipitation fraction used with CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [940](https://github.com/MetOffice/lfric_apps/pull/940) Apply lfric_apps code-styling script updates to the comorph convection scheme source [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [938](https://github.com/MetOffice/lfric_apps/pull/938) CoMorph microphysics changes for CASIM 2nd ice category [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [937](https://github.com/MetOffice/lfric_apps/pull/937) Improve theta dispersion correction [@tommbendall](https://github.com/tommbendall)
 | [935](https://github.com/MetOffice/lfric_apps/pull/935) Deep restart from shallow [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
@@ -161,8 +153,6 @@
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 | [870](https://github.com/MetOffice/lfric_apps/pull/870) Diags: isotherm [@bblay-mo](https://github.com/bblay-mo)
 | [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
-| [839](https://github.com/MetOffice/lfric_apps/pull/839) LFRic2LFRic : same name for destination and source meshes [@cjohnson-pi](https://github.com/cjohnson-pi)
-| [832](https://github.com/MetOffice/lfric_apps/pull/832) Add in-cloud turbulence potential on pressure levels [@zmaalick](https://github.com/zmaalick)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 18
