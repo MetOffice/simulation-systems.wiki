@@ -123,6 +123,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [981](https://github.com/MetOffice/lfric_apps/pull/981) Fix bug when calling boundary-layer implicit solver before convection [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [979](https://github.com/MetOffice/lfric_apps/pull/979) CASIM enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [973](https://github.com/MetOffice/lfric_apps/pull/973) Avoid calculations when not really checkpointing [@stevemullerworth](https://github.com/stevemullerworth)
 | [972](https://github.com/MetOffice/lfric_apps/pull/972) Implement prognostic entrainment in CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -151,12 +153,11 @@
 | [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 | [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
 | [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
-| [870](https://github.com/MetOffice/lfric_apps/pull/870) Diags: isotherm [@bblay-mo](https://github.com/bblay-mo)
-| [852](https://github.com/MetOffice/lfric_apps/pull/852) Fix another rare transport error [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 18
+|Number of open PRs: 19
 |:---
+| [521](https://github.com/MetOffice/lfric_core/pull/521) Fix unset intent(out) variables from subroutine read_mesh [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
