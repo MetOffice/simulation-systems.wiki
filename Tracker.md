@@ -7,8 +7,9 @@
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [679](https://github.com/MetOffice/fab/pull/679) fix: join shell command list into single -c script; add cwd/env support [@varshithaat13-pixel](https://github.com/varshithaat13-pixel)
 | [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
 
 ### MetOffice/git_playground
@@ -86,8 +87,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [679](https://github.com/MetOffice/fab/pull/679) fix: join shell command list into single -c script; add cwd/env support [@varshithaat13-pixel](https://github.com/varshithaat13-pixel)
 | [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
 | [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
 | [674](https://github.com/MetOffice/fab/pull/674) Create intial requirements doc for PR [@MetBenjaminWent](https://github.com/MetBenjaminWent)
@@ -129,7 +131,6 @@
 | [969](https://github.com/MetOffice/lfric_apps/pull/969) Fix dateline with native wind transport [@tommbendall](https://github.com/tommbendall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [954](https://github.com/MetOffice/lfric_apps/pull/954) Further Casim global updates [@iboutle](https://github.com/iboutle)
-| [952](https://github.com/MetOffice/lfric_apps/pull/952) Add executable interleaving support [@oakleybrunt](https://github.com/oakleybrunt)
 | [951](https://github.com/MetOffice/lfric_apps/pull/951) Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
 | [946](https://github.com/MetOffice/lfric_apps/pull/946) Diags: mountain wave turbulence predictor [@bblay-mo](https://github.com/bblay-mo)
@@ -149,6 +150,7 @@
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
+| [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
