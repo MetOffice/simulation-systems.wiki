@@ -25,9 +25,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 3
+|Num PRs: 4
 |:---
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
+| [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
@@ -68,11 +69,6 @@
 |Num PRs: 1
 |:---
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-
-### MetOffice/ukca
-|Num PRs: 1
-|:---
-| [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -123,6 +119,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
+| [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [981](https://github.com/MetOffice/lfric_apps/pull/981) Fix bug when calling boundary-layer implicit solver before convection [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [979](https://github.com/MetOffice/lfric_apps/pull/979) CASIM enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -143,16 +141,14 @@
 | [935](https://github.com/MetOffice/lfric_apps/pull/935) Deep restart from shallow [@mo-cjsmith](https://github.com/mo-cjsmith)
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
-| [923](https://github.com/MetOffice/lfric_apps/pull/923) 902 solinsol plumbing [@ajones244](https://github.com/ajones244)
+| [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
 | [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 | [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
+| [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
-| [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
-| [883](https://github.com/MetOffice/lfric_apps/pull/883) 792 snow cold start [@rsdavies](https://github.com/rsdavies)
-| [882](https://github.com/MetOffice/lfric_apps/pull/882) Take into account mesh tools move. [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
@@ -236,7 +232,7 @@
 ### MetOffice/ukca
 |Number of open PRs: 1
 |:---
-| [60](https://github.com/MetOffice/ukca/pull/60) Added solinsol to API [@ajones244](https://github.com/ajones244)
+| [66](https://github.com/MetOffice/ukca/pull/66) Add SOL/INSOL (mode setup 11) to UKCA API and LFRic RADAER list [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
 |Number of open PRs: 7
