@@ -26,12 +26,13 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 5
 |:---
+| [994](https://github.com/MetOffice/lfric_apps/pull/994) hotFix pin Socrates version [@mo-marqh](https://github.com/mo-marqh)
+| [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [981](https://github.com/MetOffice/lfric_apps/pull/981) Fix bug when calling boundary-layer implicit solver before convection [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
-| [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
-| [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -67,8 +68,9 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [712](https://github.com/MetOffice/simulation-systems/pull/712) updated stash browser instructions [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
@@ -121,6 +123,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [994](https://github.com/MetOffice/lfric_apps/pull/994) hotFix pin Socrates version [@mo-marqh](https://github.com/mo-marqh)
 | [993](https://github.com/MetOffice/lfric_apps/pull/993) linear integration fix [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
 | [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
@@ -150,7 +153,6 @@
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
-| [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
@@ -214,8 +216,9 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 4
+|Number of open PRs: 5
 |:---
+| [712](https://github.com/MetOffice/simulation-systems/pull/712) updated stash browser instructions [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [708](https://github.com/MetOffice/simulation-systems/pull/708) modifications to release instructions [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
