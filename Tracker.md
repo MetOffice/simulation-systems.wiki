@@ -121,6 +121,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [993](https://github.com/MetOffice/lfric_apps/pull/993) linear integration fix [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
 | [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
@@ -150,7 +151,6 @@
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
-| [891](https://github.com/MetOffice/lfric_apps/pull/891) Variable heat capacity c_p(T) in GungHo, behind formulation=variable_cp. [@maureenjcohen](https://github.com/maureenjcohen)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
