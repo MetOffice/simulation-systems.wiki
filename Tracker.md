@@ -26,13 +26,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [981](https://github.com/MetOffice/lfric_apps/pull/981) Fix bug when calling boundary-layer implicit solver before convection [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
-| [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -123,6 +122,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [1000](https://github.com/MetOffice/lfric_apps/pull/1000) Ex background [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
 | [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
 | [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
@@ -152,7 +152,6 @@
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
-| [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 19
