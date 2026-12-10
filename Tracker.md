@@ -88,8 +88,9 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [680](https://github.com/MetOffice/fab/pull/680) Initial attempt at a rich-based TUI w/ progress-bars. [@allynt](https://github.com/allynt)
 | [679](https://github.com/MetOffice/fab/pull/679) fix: join shell command list into single -c script; add cwd/env support [@varshithaat13-pixel](https://github.com/varshithaat13-pixel)
 | [676](https://github.com/MetOffice/fab/pull/676) Basic support for incremental builds [@t00sa](https://github.com/t00sa)
 | [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
@@ -122,7 +123,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [1000](https://github.com/MetOffice/lfric_apps/pull/1000) Ex background [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [1003](https://github.com/MetOffice/lfric_apps/pull/1003) Apply family changes to other sites  [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
 | [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
 | [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
@@ -154,8 +155,9 @@
 | [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 19
+|Number of open PRs: 20
 |:---
+| [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
 | [521](https://github.com/MetOffice/lfric_core/pull/521) Fix unset intent(out) variables from subroutine read_mesh [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
