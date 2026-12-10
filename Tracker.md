@@ -160,7 +160,7 @@
 | [521](https://github.com/MetOffice/lfric_core/pull/521) Fix unset intent(out) variables from subroutine read_mesh [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
 | [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
-| [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_modle) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
+| [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_model) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
 | [506](https://github.com/MetOffice/lfric_core/pull/506) El-FRic agent "Fry"  [@mo-rickywong](https://github.com/mo-rickywong)
 | [505](https://github.com/MetOffice/lfric_core/pull/505) Fix to coordinates near dateline [@tommbendall](https://github.com/tommbendall)
 | [501](https://github.com/MetOffice/lfric_core/pull/501) Manage log units [@stevemullerworth](https://github.com/stevemullerworth)
