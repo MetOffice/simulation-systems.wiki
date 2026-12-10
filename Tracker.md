@@ -239,8 +239,9 @@
 | [66](https://github.com/MetOffice/ukca/pull/66) Add SOL/INSOL (mode setup 11) to UKCA API and LFRic RADAER list [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um
-|Number of open PRs: 7
+|Number of open PRs: 8
 |:---
+| [176](https://github.com/MetOffice/um/pull/176) Refactor search_stash util [@yaswant](https://github.com/yaswant)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
