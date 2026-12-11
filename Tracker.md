@@ -1,8 +1,9 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [32](https://github.com/MetOffice/casim/pull/32) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
@@ -24,13 +25,12 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 5
+|Num PRs: 4
 |:---
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [981](https://github.com/MetOffice/lfric_apps/pull/981) Fix bug when calling boundary-layer implicit solver before convection [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
-| [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -71,6 +71,11 @@
 | [712](https://github.com/MetOffice/simulation-systems/pull/712) updated stash browser instructions [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
+### MetOffice/um_doc
+|Num PRs: 1
+|:---
+| [25](https://github.com/MetOffice/um_doc/pull/25) Update the UM docs to use vernier instead of drhook [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+
 ### MetOffice/um
 |Num PRs: 1
 |:---
@@ -78,8 +83,9 @@
 
 ## Open PRs (all, excluding drafts)
 ### MetOffice/casim
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [32](https://github.com/MetOffice/casim/pull/32) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [31](https://github.com/MetOffice/casim/pull/31) Enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 | [25](https://github.com/MetOffice/casim/pull/25) Sip phillips mode1 mode2 breakup [@maul1609](https://github.com/maul1609)
@@ -109,8 +115,9 @@
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [197](https://github.com/MetOffice/jules/pull/197) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
 | [137](https://github.com/MetOffice/jules/pull/137) 102 add fab script [@hiker](https://github.com/hiker)
@@ -121,6 +128,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
 | [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
 | [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
@@ -150,7 +158,6 @@
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 | [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
-| [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
@@ -224,8 +231,9 @@
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/socrates
-|Number of open PRs: 6
+|Number of open PRs: 7
 |:---
+| [56](https://github.com/MetOffice/socrates/pull/56) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [51](https://github.com/MetOffice/socrates/pull/51) Avoid very rare NaN in set_cld [@tommbendall](https://github.com/tommbendall)
 | [47](https://github.com/MetOffice/socrates/pull/47) Implement hybrid SW scattering allowing direct flux only calculations for specific k-terms [@mo-jmanners](https://github.com/mo-jmanners)
 | [45](https://github.com/MetOffice/socrates/pull/45) Implement a sub-band weighted UV-index diagnostic [@mo-jmanners](https://github.com/mo-jmanners)
@@ -234,14 +242,21 @@
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
 | [66](https://github.com/MetOffice/ukca/pull/66) Add SOL/INSOL (mode setup 11) to UKCA API and LFRic RADAER list [@ajones244](https://github.com/ajones244)
+| [64](https://github.com/MetOffice/ukca/pull/64) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
+
+### MetOffice/um_doc
+|Number of open PRs: 1
+|:---
+| [25](https://github.com/MetOffice/um_doc/pull/25) Update the UM docs to use vernier instead of drhook [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/um
-|Number of open PRs: 8
+|Number of open PRs: 9
 |:---
 | [176](https://github.com/MetOffice/um/pull/176) Refactor search_stash util [@yaswant](https://github.com/yaswant)
+| [160](https://github.com/MetOffice/um/pull/160) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
 | [102](https://github.com/MetOffice/um/pull/102) Improved lsp_subgrid calculations [@eartfr](https://github.com/eartfr)
