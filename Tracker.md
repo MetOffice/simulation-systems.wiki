@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [31](https://github.com/MetOffice/casim/pull/31) Enhancement of autoconversion and accretion by sub-grid inhomogeneity [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
