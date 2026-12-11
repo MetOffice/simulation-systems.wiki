@@ -115,8 +115,9 @@
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 7
+|Number of open PRs: 8
 |:---
+| [202](https://github.com/MetOffice/jules/pull/202) Add water transfers to hydrology [@HEBaron](https://github.com/HEBaron)
 | [197](https://github.com/MetOffice/jules/pull/197) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
@@ -129,6 +130,7 @@
 |Number of open PRs: 30
 |:---
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
+| [1004](https://github.com/MetOffice/lfric_apps/pull/1004) Get transport namelist options from config object [@tommbendall](https://github.com/tommbendall)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
 | [988](https://github.com/MetOffice/lfric_apps/pull/988) Add SolInsol (mode setup 11) option to GLOMAP-mode plumbing [@ajones244](https://github.com/ajones244)
 | [985](https://github.com/MetOffice/lfric_apps/pull/985) Solver documentation [@tommbendall](https://github.com/tommbendall)
@@ -157,7 +159,6 @@
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
-| [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
