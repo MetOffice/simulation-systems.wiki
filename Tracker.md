@@ -154,8 +154,9 @@
 | [898](https://github.com/MetOffice/lfric_apps/pull/898) Relocate configuration generation [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 20
+|Number of open PRs: 21
 |:---
+| [527](https://github.com/MetOffice/lfric_core/pull/527) Fix ex1a coretype [@mo-rickywong](https://github.com/mo-rickywong)
 | [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
 | [521](https://github.com/MetOffice/lfric_core/pull/521) Fix unset intent(out) variables from subroutine read_mesh [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
