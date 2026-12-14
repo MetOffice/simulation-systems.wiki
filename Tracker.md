@@ -39,8 +39,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [83](https://github.com/MetOffice/moci/pull/83) Add namelist input for scalar meaning utility [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ngmo-environments
@@ -142,7 +143,6 @@
 | [969](https://github.com/MetOffice/lfric_apps/pull/969) Fix dateline with native wind transport [@tommbendall](https://github.com/tommbendall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [954](https://github.com/MetOffice/lfric_apps/pull/954) Further Casim global updates [@iboutle](https://github.com/iboutle)
-| [951](https://github.com/MetOffice/lfric_apps/pull/951) Lfric apps main xios3adopt rebase [@mo-marqh](https://github.com/mo-marqh)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
 | [946](https://github.com/MetOffice/lfric_apps/pull/946) Diags: mountain wave turbulence predictor [@bblay-mo](https://github.com/bblay-mo)
 | [944](https://github.com/MetOffice/lfric_apps/pull/944) Native shear in BL [@iboutle](https://github.com/iboutle)
@@ -159,15 +159,16 @@
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
+| [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 21
 |:---
+| [528](https://github.com/MetOffice/lfric_core/pull/528) Update core to support empty meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [527](https://github.com/MetOffice/lfric_core/pull/527) Fix ex1a coretype [@mo-rickywong](https://github.com/mo-rickywong)
 | [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
 | [521](https://github.com/MetOffice/lfric_core/pull/521) Fix unset intent(out) variables from subroutine read_mesh [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
-| [513](https://github.com/MetOffice/lfric_core/pull/513) Core main xios3adopt rebase follow [@mo-marqh](https://github.com/mo-marqh)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_model) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
 | [506](https://github.com/MetOffice/lfric_core/pull/506) El-FRic agent "Fry"  [@mo-rickywong](https://github.com/mo-rickywong)
 | [505](https://github.com/MetOffice/lfric_core/pull/505) Fix to coordinates near dateline [@tommbendall](https://github.com/tommbendall)
@@ -186,8 +187,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 1
+|Number of open PRs: 2
 |:---
+| [83](https://github.com/MetOffice/moci/pull/83) Add namelist input for scalar meaning utility [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/monc
