@@ -1,9 +1,10 @@
 - [Home](Home)
 - Release Notes
-  - [2025.12.1](2025.12.1)
+  - [2026.12.1](2026.12.1)
   - [2026.11.1](2026.11.1)
   - [2026.07.1](2026.07.1)
   - [2026.03.1](2026.03.1)
+  - [2025.12.1](2025.12.1)
 - [Git Migration](Git-Migration)
 - [Develop Strategy](Develop-Strategy)
 - [Ticket Tracker](Tracker)
