@@ -122,7 +122,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [1010](https://github.com/MetOffice/lfric_apps/pull/1010) v4.0 release candidate [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [1014](https://github.com/MetOffice/lfric_apps/pull/1014) turn release flag off [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [1004](https://github.com/MetOffice/lfric_apps/pull/1004) Get transport namelist options from config object [@tommbendall](https://github.com/tommbendall)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
@@ -156,7 +156,7 @@
 ### MetOffice/lfric_core
 |Number of open PRs: 22
 |:---
-| [529](https://github.com/MetOffice/lfric_core/pull/529) v4.0 release candidate [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [532](https://github.com/MetOffice/lfric_core/pull/532) turn release flag off [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [528](https://github.com/MetOffice/lfric_core/pull/528) Update core to support empty meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [527](https://github.com/MetOffice/lfric_core/pull/527) Fix ex1a coretype [@mo-rickywong](https://github.com/mo-rickywong)
 | [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
