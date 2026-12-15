@@ -1,9 +1,8 @@
 
 ## PRs need reviewer assignment
 ### MetOffice/casim
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [32](https://github.com/MetOffice/casim/pull/32) Vernier calipering [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [28](https://github.com/MetOffice/casim/pull/28) fixing missing or incorrect airdensity factors [@paulfield2024](https://github.com/paulfield2024)
 
 ### MetOffice/fab
@@ -25,12 +24,10 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 4
+|Num PRs: 2
 |:---
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [981](https://github.com/MetOffice/lfric_apps/pull/981) Fix bug when calling boundary-layer implicit solver before convection [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
-| [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -39,10 +36,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 3
+|Num PRs: 2
 |:---
-| [84](https://github.com/MetOffice/moci/pull/84) Main to Stable 2026.12.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [83](https://github.com/MetOffice/moci/pull/83) Add namelist input for scalar meaning utility [@ericaneininger](https://github.com/ericaneininger)
+| [86](https://github.com/MetOffice/moci/pull/86) Nemofields [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ngmo-environments
@@ -72,11 +68,6 @@
 |:---
 | [712](https://github.com/MetOffice/simulation-systems/pull/712) updated stash browser instructions [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
-
-### MetOffice/um_doc
-|Num PRs: 1
-|:---
-| [25](https://github.com/MetOffice/um_doc/pull/25) Update the UM docs to use vernier instead of drhook [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/um
 |Num PRs: 1
@@ -131,6 +122,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [1010](https://github.com/MetOffice/lfric_apps/pull/1010) v4.0 release candidate [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [1004](https://github.com/MetOffice/lfric_apps/pull/1004) Get transport namelist options from config object [@tommbendall](https://github.com/tommbendall)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
@@ -160,11 +152,11 @@
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 | [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
-| [911](https://github.com/MetOffice/lfric_apps/pull/911) Clipped 3D predictor [@tommbendall](https://github.com/tommbendall)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 21
+|Number of open PRs: 22
 |:---
+| [529](https://github.com/MetOffice/lfric_core/pull/529) v4.0 release candidate [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [528](https://github.com/MetOffice/lfric_core/pull/528) Update core to support empty meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [527](https://github.com/MetOffice/lfric_core/pull/527) Fix ex1a coretype [@mo-rickywong](https://github.com/mo-rickywong)
 | [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
@@ -190,7 +182,7 @@
 ### MetOffice/moci
 |Number of open PRs: 3
 |:---
-| [84](https://github.com/MetOffice/moci/pull/84) Main to Stable 2026.12.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [86](https://github.com/MetOffice/moci/pull/86) Nemofields [@ericaneininger](https://github.com/ericaneininger)
 | [83](https://github.com/MetOffice/moci/pull/83) Add namelist input for scalar meaning utility [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
