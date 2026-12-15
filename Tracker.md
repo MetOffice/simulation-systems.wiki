@@ -39,8 +39,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 3
 |:---
+| [84](https://github.com/MetOffice/moci/pull/84) Main to Stable 2026.12.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [83](https://github.com/MetOffice/moci/pull/83) Add namelist input for scalar meaning utility [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
@@ -187,8 +188,9 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Number of open PRs: 2
+|Number of open PRs: 3
 |:---
+| [84](https://github.com/MetOffice/moci/pull/84) Main to Stable 2026.12.1 [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [83](https://github.com/MetOffice/moci/pull/83) Add namelist input for scalar meaning utility [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
