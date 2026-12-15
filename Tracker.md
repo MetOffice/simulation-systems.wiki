@@ -64,9 +64,8 @@
 | [253](https://github.com/MetOffice/SimSys_Scripts/pull/253) Support SHA-256 git hashes in reference checks [@jfrost-mo](https://github.com/jfrost-mo)
 
 ### MetOffice/simulation-systems
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [712](https://github.com/MetOffice/simulation-systems/pull/712) updated stash browser instructions [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
@@ -86,14 +85,13 @@
 | [23](https://github.com/MetOffice/casim/pull/23) Add a fab build script to CASIM [@hiker](https://github.com/hiker)
 
 ### MetOffice/fab
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
 | [680](https://github.com/MetOffice/fab/pull/680) Initial attempt at a rich-based TUI w/ progress-bars. [@allynt](https://github.com/allynt)
 | [679](https://github.com/MetOffice/fab/pull/679) fix: join shell command list into single -c script; add cwd/env support [@varshithaat13-pixel](https://github.com/varshithaat13-pixel)
 | [675](https://github.com/MetOffice/fab/pull/675) Add fabengine docs to gh-pages [@yaswant](https://github.com/yaswant)
 | [674](https://github.com/MetOffice/fab/pull/674) Create intial requirements doc for PR [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 | [672](https://github.com/MetOffice/fab/pull/672) Multi-compiler support [@james-bruten-mo](https://github.com/james-bruten-mo)
-| [609](https://github.com/MetOffice/fab/pull/609) fix: abort on analysis errors [@VatsalRaina01](https://github.com/VatsalRaina01)
 
 ### MetOffice/gcom
 |Number of open PRs: 1
@@ -122,7 +120,8 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
-| [1014](https://github.com/MetOffice/lfric_apps/pull/1014) turn release flag off [@james-bruten-mo](https://github.com/james-bruten-mo)
+| [1016](https://github.com/MetOffice/lfric_apps/pull/1016) Fixes to chemistry chunking [@tommbendall](https://github.com/tommbendall)
+| [1015](https://github.com/MetOffice/lfric_apps/pull/1015) Fix production compile that was broken at vn3.3 [@tommbendall](https://github.com/tommbendall)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [1004](https://github.com/MetOffice/lfric_apps/pull/1004) Get transport namelist options from config object [@tommbendall](https://github.com/tommbendall)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
@@ -151,12 +150,10 @@
 | [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 | [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
-| [913](https://github.com/MetOffice/lfric_apps/pull/913) Diags: maximum wind [@bblay-mo](https://github.com/bblay-mo)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
-| [532](https://github.com/MetOffice/lfric_core/pull/532) turn release flag off [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [528](https://github.com/MetOffice/lfric_core/pull/528) Update core to support empty meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [527](https://github.com/MetOffice/lfric_core/pull/527) Fix ex1a coretype [@mo-rickywong](https://github.com/mo-rickywong)
 | [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
@@ -219,9 +216,8 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 4
+|Number of open PRs: 3
 |:---
-| [712](https://github.com/MetOffice/simulation-systems/pull/712) updated stash browser instructions [@cameronbateman-mo](https://github.com/cameronbateman-mo)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
