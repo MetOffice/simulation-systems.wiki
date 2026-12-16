@@ -119,6 +119,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [1026](https://github.com/MetOffice/lfric_apps/pull/1026) Add C896 CRUN test to weekly group [@EdHone](https://github.com/EdHone)
 | [1020](https://github.com/MetOffice/lfric_apps/pull/1020) Fix production compile that was broken at vn3.3 [@tommbendall](https://github.com/tommbendall)
 | [1016](https://github.com/MetOffice/lfric_apps/pull/1016) Fixes to chemistry chunking [@tommbendall](https://github.com/tommbendall)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
@@ -148,7 +149,6 @@
 | [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 | [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
-| [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
