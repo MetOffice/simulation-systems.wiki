@@ -24,10 +24,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -134,7 +133,6 @@
 | [973](https://github.com/MetOffice/lfric_apps/pull/973) Avoid calculations when not really checkpointing [@stevemullerworth](https://github.com/stevemullerworth)
 | [972](https://github.com/MetOffice/lfric_apps/pull/972) Implement prognostic entrainment in CoMorph [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [969](https://github.com/MetOffice/lfric_apps/pull/969) Fix dateline with native wind transport [@tommbendall](https://github.com/tommbendall)
-| [955](https://github.com/MetOffice/lfric_apps/pull/955) Change the example mesh for lfric_atm to allow parallel runs [@nmnobre](https://github.com/nmnobre)
 | [954](https://github.com/MetOffice/lfric_apps/pull/954) Further Casim global updates [@iboutle](https://github.com/iboutle)
 | [950](https://github.com/MetOffice/lfric_apps/pull/950) Remove initial set of common `lfric_atm` / `linear_model` configuration variables from module scope [@mo-rickywong](https://github.com/mo-rickywong)
 | [946](https://github.com/MetOffice/lfric_apps/pull/946) Diags: mountain wave turbulence predictor [@bblay-mo](https://github.com/bblay-mo)
@@ -150,6 +148,7 @@
 | [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 | [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
+| [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
