@@ -24,9 +24,11 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 3
 |:---
+| [1022](https://github.com/MetOffice/lfric_apps/pull/1022) kgo database generation [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [977](https://github.com/MetOffice/lfric_apps/pull/977) add default rose-stem name [@james-bruten-mo](https://github.com/james-bruten-mo)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -104,10 +106,9 @@
 | [144](https://github.com/MetOffice/git_playground/pull/144) Categorical Release Notes [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/jules
-|Number of open PRs: 9
+|Number of open PRs: 8
 |:---
 | [202](https://github.com/MetOffice/jules/pull/202) Add water transfers to hydrology [@HEBaron](https://github.com/HEBaron)
-| [199](https://github.com/MetOffice/jules/pull/199) add default workflow name [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [198](https://github.com/MetOffice/jules/pull/198) Ability to specify quadrant [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [166](https://github.com/MetOffice/jules/pull/166) Jules red veg3 couple soil carbon [@mo-arthurargles](https://github.com/mo-arthurargles)
 | [162](https://github.com/MetOffice/jules/pull/162) New water table depth calculation and full hydraulic connectivity with LSH model [@nicgedney](https://github.com/nicgedney)
@@ -120,8 +121,7 @@
 |Number of open PRs: 30
 |:---
 | [1026](https://github.com/MetOffice/lfric_apps/pull/1026) Add C896 CRUN test to weekly group [@EdHone](https://github.com/EdHone)
-| [1020](https://github.com/MetOffice/lfric_apps/pull/1020) Fix production compile that was broken at vn3.3 [@tommbendall](https://github.com/tommbendall)
-| [1016](https://github.com/MetOffice/lfric_apps/pull/1016) Fixes to chemistry chunking [@tommbendall](https://github.com/tommbendall)
+| [1022](https://github.com/MetOffice/lfric_apps/pull/1022) kgo database generation [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [1004](https://github.com/MetOffice/lfric_apps/pull/1004) Get transport namelist options from config object [@tommbendall](https://github.com/tommbendall)
 | [998](https://github.com/MetOffice/lfric_apps/pull/998) Iss615/seuk config ancil new timeseries api [@ricky-lv426](https://github.com/ricky-lv426)
@@ -149,14 +149,14 @@
 | [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 | [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
+| [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
-|Number of open PRs: 22
+|Number of open PRs: 21
 |:---
 | [528](https://github.com/MetOffice/lfric_core/pull/528) Update core to support empty meshes [@mo-rickywong](https://github.com/mo-rickywong)
 | [527](https://github.com/MetOffice/lfric_core/pull/527) Fix ex1a coretype [@mo-rickywong](https://github.com/mo-rickywong)
 | [525](https://github.com/MetOffice/lfric_core/pull/525) Safe acos at poles [@tommbendall](https://github.com/tommbendall)
-| [523](https://github.com/MetOffice/lfric_core/pull/523) add default workflow name [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [521](https://github.com/MetOffice/lfric_core/pull/521) Fix unset intent(out) variables from subroutine read_mesh [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [520](https://github.com/MetOffice/lfric_core/pull/520) Move control of checkpoint times to app code [@stevemullerworth](https://github.com/stevemullerworth)
 | [508](https://github.com/MetOffice/lfric_core/pull/508) Supporting removal of initial set common lfric apps (lfric_atm, linear_model) configuration variables [@mo-rickywong](https://github.com/mo-rickywong)
@@ -207,9 +207,8 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 6
+|Number of open PRs: 5
 |:---
-| [271](https://github.com/MetOffice/SimSys_Scripts/pull/271) Refactor: cron command for git clones [@yaswant](https://github.com/yaswant)
 | [267](https://github.com/MetOffice/SimSys_Scripts/pull/267) Align copyright statement across all relevant files [@yaswant](https://github.com/yaswant)
 | [266](https://github.com/MetOffice/SimSys_Scripts/pull/266) Apply ruff format across all python files [@yaswant](https://github.com/yaswant)
 | [263](https://github.com/MetOffice/SimSys_Scripts/pull/263) Remove superlinter dependency and refactor/format the entire codebase [@yaswant](https://github.com/yaswant)
@@ -217,8 +216,9 @@
 | [231](https://github.com/MetOffice/SimSys_Scripts/pull/231) Adding new tests to UMDP3 checker. I (of many) [@r-sharp](https://github.com/r-sharp)
 
 ### MetOffice/simulation-systems
-|Number of open PRs: 3
+|Number of open PRs: 4
 |:---
+| [716](https://github.com/MetOffice/simulation-systems/pull/716) add default name tip [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [698](https://github.com/MetOffice/simulation-systems/pull/698) Update card footers for sphinx-design 0.8.0 [@Pierre-siddall](https://github.com/Pierre-siddall)
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 | [572](https://github.com/MetOffice/simulation-systems/pull/572) Update copilot instructions [@yaswant](https://github.com/yaswant)
@@ -234,9 +234,8 @@
 | [36](https://github.com/MetOffice/socrates/pull/36) 29 add fab build script [@hiker](https://github.com/hiker)
 
 ### MetOffice/ukca
-|Number of open PRs: 2
+|Number of open PRs: 1
 |:---
-| [67](https://github.com/MetOffice/ukca/pull/67) add default workflow name [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [66](https://github.com/MetOffice/ukca/pull/66) Add SOL/INSOL (mode setup 11) to UKCA API and LFRic RADAER list [@ajones244](https://github.com/ajones244)
 
 ### MetOffice/um_doc
