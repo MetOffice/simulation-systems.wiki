@@ -207,8 +207,9 @@
 | [47](https://github.com/MetOffice/simit-spack/pull/47) Adjust r2252 site url to xios (not2) + add surf dependency [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/SimSys_Scripts
-|Number of open PRs: 5
+|Number of open PRs: 6
 |:---
+| [271](https://github.com/MetOffice/SimSys_Scripts/pull/271) Refactor: cron command for git clones [@yaswant](https://github.com/yaswant)
 | [267](https://github.com/MetOffice/SimSys_Scripts/pull/267) Align copyright statement across all relevant files [@yaswant](https://github.com/yaswant)
 | [266](https://github.com/MetOffice/SimSys_Scripts/pull/266) Apply ruff format across all python files [@yaswant](https://github.com/yaswant)
 | [263](https://github.com/MetOffice/SimSys_Scripts/pull/263) Remove superlinter dependency and refactor/format the entire codebase [@yaswant](https://github.com/yaswant)
