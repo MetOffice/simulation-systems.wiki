@@ -24,8 +24,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 1
+|Num PRs: 2
 |:---
+| [1022](https://github.com/MetOffice/lfric_apps/pull/1022) kgo database generation [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
 
 ### MetOffice/lfric_core
