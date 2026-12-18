@@ -69,9 +69,8 @@
 | [651](https://github.com/MetOffice/simulation-systems/pull/651) Label Pull Request [@yaswant](https://github.com/yaswant)
 
 ### MetOffice/um
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [174](https://github.com/MetOffice/um/pull/174) add default workflow name [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [90](https://github.com/MetOffice/um/pull/90) Code upload template and process workflow [@yaswant](https://github.com/yaswant)
 
 ## Open PRs (all, excluding drafts)
@@ -244,10 +243,9 @@
 | [25](https://github.com/MetOffice/um_doc/pull/25) Update the UM docs to use vernier instead of drhook [@MetBenjaminWent](https://github.com/MetBenjaminWent)
 
 ### MetOffice/um
-|Number of open PRs: 10
+|Number of open PRs: 9
 |:---
 | [176](https://github.com/MetOffice/um/pull/176) Refactor search_stash util [@yaswant](https://github.com/yaswant)
-| [174](https://github.com/MetOffice/um/pull/174) add default workflow name [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [173](https://github.com/MetOffice/um/pull/173) Ability to specify quadrant [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [112](https://github.com/MetOffice/um/pull/112) Fix/radiation local variable initialisation [@eartfr](https://github.com/eartfr)
 | [108](https://github.com/MetOffice/um/pull/108) Fix/Add more stringent checks in include files [@eartfr](https://github.com/eartfr)
