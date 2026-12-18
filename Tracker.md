@@ -120,6 +120,7 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [1033](https://github.com/MetOffice/lfric_apps/pull/1033) Upgrade ESNZ Rose Stem config for LFRic Apps vn4.0_rc2 [@tinyendian](https://github.com/tinyendian)
 | [1026](https://github.com/MetOffice/lfric_apps/pull/1026) Add C896 CRUN test to weekly group [@EdHone](https://github.com/EdHone)
 | [1022](https://github.com/MetOffice/lfric_apps/pull/1022) kgo database generation [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
@@ -149,7 +150,6 @@
 | [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 | [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
 | [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
-| [915](https://github.com/MetOffice/lfric_apps/pull/915) Demonstrate unit testing of a physics scheme source file [@MatthewHambley](https://github.com/MatthewHambley)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
