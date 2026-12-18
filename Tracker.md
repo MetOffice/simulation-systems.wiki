@@ -27,7 +27,7 @@
 |Num PRs: 2
 |:---
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
+| [921](https://github.com/MetOffice/lfric_apps/pull/921) Document how to run LFRic jobs locally [@mike-hobson](https://github.com/mike-hobson)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -147,7 +147,7 @@
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
-| [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
+| [921](https://github.com/MetOffice/lfric_apps/pull/921) Document how to run LFRic jobs locally [@mike-hobson](https://github.com/mike-hobson)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
