@@ -26,8 +26,8 @@
 ### MetOffice/lfric_apps
 |Num PRs: 2
 |:---
-| [1022](https://github.com/MetOffice/lfric_apps/pull/1022) kgo database generation [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
+| [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -36,9 +36,8 @@
 | [255](https://github.com/MetOffice/lfric_core/pull/255) Mixed multigrid [@thomasmelvin](https://github.com/thomasmelvin)
 
 ### MetOffice/moci
-|Num PRs: 2
+|Num PRs: 1
 |:---
-| [86](https://github.com/MetOffice/moci/pull/86) Nemofields [@ericaneininger](https://github.com/ericaneininger)
 | [55](https://github.com/MetOffice/moci/pull/55) Refactor wet model drivers and controllers [@Pierre-siddall](https://github.com/Pierre-siddall)
 
 ### MetOffice/ngmo-environments
@@ -119,8 +118,10 @@
 ### MetOffice/lfric_apps
 |Number of open PRs: 30
 |:---
+| [1035](https://github.com/MetOffice/lfric_apps/pull/1035) Add an lfric_atm test using the full ASAD chemistry solver [@tommbendall](https://github.com/tommbendall)
 | [1033](https://github.com/MetOffice/lfric_apps/pull/1033) Upgrade ESNZ Rose Stem config for LFRic Apps vn4.0_rc2 [@tinyendian](https://github.com/tinyendian)
 | [1026](https://github.com/MetOffice/lfric_apps/pull/1026) Add C896 CRUN test to weekly group [@EdHone](https://github.com/EdHone)
+| [1025](https://github.com/MetOffice/lfric_apps/pull/1025) PDC Fixes [@atb1995](https://github.com/atb1995)
 | [1022](https://github.com/MetOffice/lfric_apps/pull/1022) kgo database generation [@james-bruten-mo](https://github.com/james-bruten-mo)
 | [1007](https://github.com/MetOffice/lfric_apps/pull/1007) Vn3.3 implicit stress fix [@Adrian-Lock](https://github.com/Adrian-Lock)
 | [1004](https://github.com/MetOffice/lfric_apps/pull/1004) Get transport namelist options from config object [@tommbendall](https://github.com/tommbendall)
@@ -147,8 +148,6 @@
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
 | [918](https://github.com/MetOffice/lfric_apps/pull/918) qu and qv diagnostics [@iboutle](https://github.com/iboutle)
-| [917](https://github.com/MetOffice/lfric_apps/pull/917) Easyaerosol on coarse mesh [@iboutle](https://github.com/iboutle)
-| [916](https://github.com/MetOffice/lfric_apps/pull/916) VERA diagnostics [@iboutle](https://github.com/iboutle)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
