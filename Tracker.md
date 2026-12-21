@@ -24,10 +24,9 @@
 | [43](https://github.com/MetOffice/jules/pull/43) WHAM-INFERNO integration [@OliPerkins1987](https://github.com/OliPerkins1987)
 
 ### MetOffice/lfric_apps
-|Num PRs: 2
+|Num PRs: 1
 |:---
 | [984](https://github.com/MetOffice/lfric_apps/pull/984) Fix run-time error due to unset k=0 values in bimodal cloud-scheme diagnostics [@MichaelWhitall](https://github.com/MichaelWhitall)
-| [921](https://github.com/MetOffice/lfric_apps/pull/921) Document how to run LFRic jobs locally [@mike-hobson](https://github.com/mike-hobson)
 
 ### MetOffice/lfric_core
 |Num PRs: 2
@@ -119,6 +118,7 @@
 |Number of open PRs: 30
 |:---
 | [1035](https://github.com/MetOffice/lfric_apps/pull/1035) Add an lfric_atm test using the full ASAD chemistry solver [@tommbendall](https://github.com/tommbendall)
+| [1034](https://github.com/MetOffice/lfric_apps/pull/1034) Better fix for Socrates compile flags [@tommbendall](https://github.com/tommbendall)
 | [1033](https://github.com/MetOffice/lfric_apps/pull/1033) Upgrade ESNZ Rose Stem config for LFRic Apps vn4.0_rc2 [@tinyendian](https://github.com/tinyendian)
 | [1026](https://github.com/MetOffice/lfric_apps/pull/1026) Add C896 CRUN test to weekly group [@EdHone](https://github.com/EdHone)
 | [1025](https://github.com/MetOffice/lfric_apps/pull/1025) PDC Fixes [@atb1995](https://github.com/atb1995)
@@ -147,7 +147,6 @@
 | [934](https://github.com/MetOffice/lfric_apps/pull/934) CoMorph transport and detrainment of CASIM number concentrations [@MichaelWhitall](https://github.com/MichaelWhitall)
 | [926](https://github.com/MetOffice/lfric_apps/pull/926) Documentation of coordinate systems [@tommbendall](https://github.com/tommbendall)
 | [924](https://github.com/MetOffice/lfric_apps/pull/924) Another means of substepping tracers [@tommbendall](https://github.com/tommbendall)
-| [921](https://github.com/MetOffice/lfric_apps/pull/921) Document how to run LFRic jobs locally [@mike-hobson](https://github.com/mike-hobson)
 
 ### MetOffice/lfric_core
 |Number of open PRs: 22
